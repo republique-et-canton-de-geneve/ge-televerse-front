@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { getApiBaseUrl } from '../utils/config';
 
 // Fire-and-forget DELETE on tab close so the backend releases the
 // "one session per originator IP" slot immediately instead of waiting for
@@ -22,7 +23,7 @@ import { useEffect } from 'react';
 const useBeforeUnloadCleanup = (token) => {
     useEffect(() => {
         if (!token) return undefined;
-        const baseUrl = process.env.API_BASE_URL || '/api';
+        const baseUrl = getApiBaseUrl();
         // pagehide en plus de beforeunload : les navigateurs mobiles omettent
         // souvent beforeunload. Garde anti-doublon (les deux peuvent partir),
         // levée sur pageshow (retour depuis le bfcache).

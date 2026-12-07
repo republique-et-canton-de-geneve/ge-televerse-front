@@ -28,9 +28,11 @@ import PdfPreview from './PdfPreview';
 import StatusView from './StatusView';
 import SuccessScreen from './SuccessScreen';
 import SessionExpiryDialog from './SessionExpiryDialog';
+import RenameFileDialog, { deriveDefaultFileName } from './RenameFileDialog';
 import Alert from './Alert';
 import Onboarding from './Onboarding';
 import { announce } from './Announcer';
+import { getApiBaseUrl } from '../utils/config';
 
 const UploadPage = ({ token, allowMultiple = true }) => {
     const { t, i18n } = useTranslation();
@@ -45,6 +47,12 @@ const UploadPage = ({ token, allowMultiple = true }) => {
     const shouldStartOnboarding = useMemo(() => {
         const searchParams = new URLSearchParams(window.location.search);
         return searchParams.get('showOnboarding') === 'true';
+    }, []);
+
+    // Lecture du paramètre injecté par le Web Component <ge-televerse rename-file>
+    const shouldRenameFile = useMemo(() => {
+        const searchParams = new URLSearchParams(window.location.search);
+        return searchParams.get('renameFile') === 'true';
     }, []);
 
     // Une fois un statut terminal atteint, le composant reste monté sur son
@@ -94,7 +102,7 @@ const UploadPage = ({ token, allowMultiple = true }) => {
     // sur pageshow (retour depuis le bfcache).
     useEffect(() => {
         if (!isSecondary || !token || !live) return undefined;
-        const baseUrl = process.env.API_BASE_URL || '/api';
+        const baseUrl = getApiBaseUrl();
         let sent = false;
         const handleUnload = () => {
             if (sent) return;
@@ -113,9 +121,9 @@ const UploadPage = ({ token, allowMultiple = true }) => {
     }, [isSecondary, token, live]);
 
     const finalize = useMutation({
-        mutationFn: () => finalizeSession(token),
+        mutationFn: (fileName) => finalizeSession(token, fileName),
         onMutate: () => setFinalizing(),
-        onSuccess: (data) => {
+        onSuccess: (data, customFileName) => {
             setFinalized();
             // openerOrigin is captured by useOpenerHandshake when the host replies
             // to our 'televerse-ready'. The completion carries the documentId, so we
@@ -127,6 +135,7 @@ const UploadPage = ({ token, allowMultiple = true }) => {
                     type: 'televerse-complete',
                     callbackId,
                     documentId: data.documentId,
+                    fileName: customFileName || 'document.pdf',
                 }, openerOrigin);
             }
         },
@@ -189,12 +198,13 @@ const UploadPage = ({ token, allowMultiple = true }) => {
     const [editingPageId, setEditingPageId] = useState(null);
     const [previewOpen, setPreviewOpen] = useState(false);
     const [expiryOpen, setExpiryOpen] = useState(false);
+    const [renameOpen, setRenameOpen] = useState(false);
     // Un dialogue modal ouvert doit rendre le reste de la page inatteignable —
     // pas seulement invisible : sans cela, la tabulation et le curseur virtuel
     // d'un lecteur d'écran continuent de parcourir les boutons masqués sous
     // l'overlay. `inert` sur le <main> les neutralise d'un coup ; les dialogues
     // eux-mêmes sont portés dans <body>, donc hors de sa portée.
-    const modalOpen = Boolean(editingPageId) || previewOpen || expiryOpen;
+    const modalOpen = Boolean(editingPageId) || previewOpen || expiryOpen || renameOpen;
 
     const handleFileSelected = (file) => upload.mutateAsync(file);
     const handleReorder = (fromIndex, toIndex) => reorderMutation.mutate({ fromIndex, toIndex });
@@ -203,6 +213,8 @@ const UploadPage = ({ token, allowMultiple = true }) => {
     const handlePreview = () => setPreviewOpen(true);
 
     const completedCount = pages.filter((p) => p.status === 'complete').length;
+    const defaultFileName = useMemo(() => deriveDefaultFileName(pages), [pages]);
+    const initialFinalizeName = defaultFileName !== 'document' ? `${defaultFileName}.pdf` : null;
     const hasUploading = pages.some((p) => p.status === 'uploading');
     const isFinalizing = status === 'finalizing';
     // « Fusion en cours » remplace tout le bloc d'actions : l'annonce passe par
@@ -469,7 +481,7 @@ const UploadPage = ({ token, allowMultiple = true }) => {
                                     id="save-btn"
                                     variant="filled"
                                     disabled={!canFinalize}
-                                    onClick={() => finalize.mutate()}
+                                    onClick={() => (shouldRenameFile ? setRenameOpen(true) : finalize.mutate(initialFinalizeName))}
                                 >
                                     {t('upload.save')}
                                 </M3eButton>
@@ -557,6 +569,22 @@ const UploadPage = ({ token, allowMultiple = true }) => {
 
             {previewOpen && createPortal(
                 <PdfPreview token={token} onClose={() => setPreviewOpen(false)} />,
+                document.body,
+            )}
+
+            {renameOpen && createPortal(
+                <RenameFileDialog
+                    defaultFileName={defaultFileName}
+                    onClose={() => setRenameOpen(false)}
+                    onSkip={() => {
+                        setRenameOpen(false);
+                        finalize.mutate(initialFinalizeName);
+                    }}
+                    onConfirm={(customFileName) => {
+                        setRenameOpen(false);
+                        finalize.mutate(customFileName);
+                    }}
+                />,
                 document.body,
             )}
 

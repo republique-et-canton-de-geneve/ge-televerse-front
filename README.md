@@ -161,6 +161,30 @@ Le [`Dockerfile`](Dockerfile) de ce dépôt est une **image de développement**,
 nginx publique. Ce n'est pas le livrable déployé : l'image de production part d'une
 base durcie et est construite par la chaîne d'intégration interne.
 
+### Lancer en conteneur avec SSL activé et configurer SERVER_NAME, API_BASE_URL
+
+Générer un certificat auto-signé pour le `SERVER_NAME` exposé et sa clé privée dans le répertoire /ssl
+```bash
+mkdir ssl
+
+openssl req -x509 -nodes -days 3650 \
+-newkey rsa:2048 \
+-keyout ./ssl/privkey.pem \
+-out ./ssl/fullchain.pem \
+-subj "/C=CH/ST=Geneva/L=Geneva/O=MyApp/CN=localhost" \
+-addext "subjectAltName=DNS:localhost,IP:127.0.0.1"
+```
+Puis démarrer le conteneur en montant ce répertoire et en fournissant les variables `SERVER_NAME` et `API_BASE_URL`
+
+```bash
+docker run --rm \
+  -p 443:8443 \
+  -e SERVER_NAME=frontend.example.com \
+  -e API_BASE_URL=https://backend.example.com/api \
+  -v "./ssl:/etc/nginx/ssl:ro" \
+  ge-televerse-front:dev
+```
+
 ## Configuration
 
 | Variable d'environnement | Description | Défaut |

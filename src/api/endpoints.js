@@ -134,10 +134,10 @@ const FINALIZE_TIMEOUT_MS = 150_000;
 // Le même code signale une autre finalisation de la session déjà en cours (double
 // clic, second onglet) : le rejeu obtient le documentId une fois celle-ci terminée
 // — une finalisation rejouée sur une session finalisée rend le même documentId.
-export const finalizeSession = async (token) => {
+export const finalizeSession = async (token, fileName) => {
     const { data } = await withBusyRetry(() => api.post(
         `/sessions/${token}/finalize`,
-        null,
+        { fileName: fileName || undefined },
         { timeout: FINALIZE_TIMEOUT_MS },
     ));
     return data;

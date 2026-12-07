@@ -81,6 +81,14 @@ body {
 :root {
   --m3e-button-shape-pressed-morph: var(--md-sys-shape-corner-full);
   --m3e-icon-button-shape-pressed-morph: var(--md-sys-shape-corner-full);
+  --m3e-outlined-button-label-text-color: var(--md-sys-color-primary);
+  --m3e-outlined-button-hover-label-text-color: var(--md-sys-color-primary);
+  --m3e-outlined-button-focus-label-text-color: var(--md-sys-color-primary);
+  --m3e-outlined-button-pressed-label-text-color: var(--md-sys-color-primary);
+  --m3e-outlined-button-outline-color: var(--md-sys-color-outline);
+  --m3e-outlined-button-hover-state-layer-color: var(--md-sys-color-primary);
+  --m3e-outlined-button-focus-state-layer-color: var(--md-sys-color-primary);
+  --m3e-outlined-button-pressed-state-layer-color: var(--md-sys-color-primary);
 }
 
 // M3E ne peint que le `.base` interne de <m3e-snackbar> ; l'hôte, lui, garde le
@@ -1352,6 +1360,56 @@ m3e-snackbar {
   &__actions {
     display: flex;
     justify-content: flex-end;
+  }
+}
+
+// ===== Rename File Dialog =====
+
+.rename-file-dialog {
+  --m3e-dialog-header-font-size: var(--md-sys-typescale-label-large-size, 16px);
+  --m3e-dialog-header-line-height: var(--md-sys-typescale-label-large-line-height, 22px);
+  --m3e-dialog-header-font-weight: 500;
+  --m3e-dialog-content-font-size: var(--md-sys-typescale-label-medium-size, 14px);
+  --m3e-dialog-content-line-height: var(--md-sys-typescale-label-medium-line-height, 20px);
+  --m3e-dialog-content-font-weight: 500;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: var(--md-sys-spacings-xs);
+
+    m3e-icon {
+      --m3e-icon-size: 20px;
+      color: var(--md-sys-color-on-surface-variant);
+      flex-shrink: 0;
+    }
+  }
+
+  &__description {
+    margin-bottom: var(--md-sys-spacings-md);
+  }
+
+  &__field {
+    width: 100%;
+    --m3e-form-field-width: 100%;
+
+    &--error {
+      --m3e-outlined-form-field-outline-color: var(--md-sys-color-error);
+      --m3e-outlined-form-field-focus-outline-color: var(--md-sys-color-error);
+      --m3e-outlined-form-field-hover-outline-color: var(--md-sys-color-error);
+    }
+
+    input {
+      user-select: text;
+      -webkit-user-select: text;
+    }
+  }
+
+  &__error {
+    margin-top: var(--md-sys-spacings-2xs, 4px);
+    font-size: var(--md-sys-typescale-body-small-size, 12px);
+    line-height: var(--md-sys-typescale-body-small-line-height, 16px);
+    color: var(--md-sys-color-error);
   }
 }
 

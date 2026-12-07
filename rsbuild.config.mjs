@@ -68,10 +68,7 @@ export default defineConfig({
             // Drapeau du bouchon MSW (`yarn start`). Figé à la compilation :
             // c'est ce qui permet à `startMocks` de sortir immédiatement et au
             // bundle de production de ne pas emporter msw.
-            'process.env.MOCK_API': JSON.stringify(process.env.MOCK_API || 'false'),
-            // Figée au démarrage de la commande : `API_BASE_URL=… yarn start`
-            // vise un autre hôte sans toucher au code.
-            'process.env.API_BASE_URL': JSON.stringify(process.env.API_BASE_URL || '/api'),
+            'process.env.MOCK_API': JSON.stringify(process.env.MOCK_API || 'false')
         },
     },
 

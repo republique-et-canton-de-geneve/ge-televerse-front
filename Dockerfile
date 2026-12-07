@@ -22,15 +22,20 @@ FROM nginxinc/nginx-unprivileged:alpine
 # Spécification explicite pour satisfaire l'analyse statique KICS (CWE-250)
 USER 101
 
+# default values for variables used in template nginx.conf.template
+ENV SERVER_NAME=localhost
+
 # Le port 8080 et l'utilisateur non privilégié (uid 101) viennent de l'image de
 # base : rien à faire ici pour tourner sans root.
-COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+RUN rm /etc/nginx/conf.d/default.conf
+COPY ./docker/nginx.conf.template /etc/nginx/templates/default.conf.template
+COPY --chmod=755 ./docker/40-generate-config.sh /docker-entrypoint.d/40-generate-config.sh
 
 # Sortie de `yarn build`. Elle contient les deux entrées : l'application à la
 # racine et la page de démonstration sous demo/.
-COPY build/ /usr/share/nginx/html/
+COPY ./build/ /usr/share/nginx/html/
 
-EXPOSE 8080
+EXPOSE 8080 8443
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
     CMD wget --quiet --spider http://127.0.0.1:8080/ || exit 1

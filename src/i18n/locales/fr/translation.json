@@ -160,6 +160,16 @@
     "startNew": "Démarrer une nouvelle session",
     "createFailed": "Impossible de créer la session"
   },
+  "renameDialog": {
+    "title": "Veuillez donner un nom à ce document",
+    "description": "Vérifiez le nom de votre document et modifiez-le si besoin : un nom précis facilite son identification et son traitement",
+    "inputLabel": "Nom du document",
+    "skip": "Ignorer",
+    "confirm": "Valider",
+    "errorInvalidChars": "Caractères non autorisés : . / \\ : * ? \" ' < > |",
+    "errorInvalidName": "Veuillez saisir un nom de fichier valide.",
+    "errorTooLong": "Le nom du fichier ne doit pas dépasser 100 caractères."
+  },
   "sessionExpiry": {
     "title": "Votre session va bientôt expirer",
     "question": "Souhaitez-vous rester sur cette page ?",

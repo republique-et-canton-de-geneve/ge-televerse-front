@@ -1148,7 +1148,7 @@ const $5e4f263f2dad39fc$export$8613d1ca9052b22e = {
     F: $5e4f263f2dad39fc$var$Z
 }, $5e4f263f2dad39fc$var$B = $5e4f263f2dad39fc$var$t.litHtmlPolyfillSupport;
 var $5e4f263f2dad39fc$var$_litHtmlVersions;
-$5e4f263f2dad39fc$var$B === null || $5e4f263f2dad39fc$var$B === void 0 ? void 0 : $5e4f263f2dad39fc$var$B($5e4f263f2dad39fc$var$S, $5e4f263f2dad39fc$var$k), (($5e4f263f2dad39fc$var$_litHtmlVersions = ($5e4f263f2dad39fc$var$_t = $5e4f263f2dad39fc$var$t).litHtmlVersions) !== null && $5e4f263f2dad39fc$var$_litHtmlVersions !== void 0 ? $5e4f263f2dad39fc$var$_litHtmlVersions : $5e4f263f2dad39fc$var$_t.litHtmlVersions = []).push("3.3.3");
+$5e4f263f2dad39fc$var$B === null || $5e4f263f2dad39fc$var$B === void 0 ? void 0 : $5e4f263f2dad39fc$var$B($5e4f263f2dad39fc$var$S, $5e4f263f2dad39fc$var$k), (($5e4f263f2dad39fc$var$_litHtmlVersions = ($5e4f263f2dad39fc$var$_t = $5e4f263f2dad39fc$var$t).litHtmlVersions) !== null && $5e4f263f2dad39fc$var$_litHtmlVersions !== void 0 ? $5e4f263f2dad39fc$var$_litHtmlVersions : $5e4f263f2dad39fc$var$_t.litHtmlVersions = []).push("3.3.2");
 const $5e4f263f2dad39fc$export$b3890eb0ae9dca99 = (t, i, s)=>{
     var _s_renderBefore;
     const e = (_s_renderBefore = s === null || s === void 0 ? void 0 : s.renderBefore) !== null && _s_renderBefore !== void 0 ? _s_renderBefore : i;
@@ -1521,7 +1521,7 @@ class $553f6b5191b9868b$export$befdefbdce210f91 {
 
 
 
-let $2795e4e0258f7c7d$var$_ = (t)=>t, $2795e4e0258f7c7d$var$t, $2795e4e0258f7c7d$var$t1, $2795e4e0258f7c7d$var$t2, $2795e4e0258f7c7d$var$t3, $2795e4e0258f7c7d$var$t4, $2795e4e0258f7c7d$var$t5, $2795e4e0258f7c7d$var$t6, $2795e4e0258f7c7d$var$t7, $2795e4e0258f7c7d$var$t8, $2795e4e0258f7c7d$var$t9, $2795e4e0258f7c7d$var$t10, $2795e4e0258f7c7d$var$t11, $2795e4e0258f7c7d$var$t12, $2795e4e0258f7c7d$var$t13, $2795e4e0258f7c7d$var$t14, $2795e4e0258f7c7d$var$t15, $2795e4e0258f7c7d$var$t16, $2795e4e0258f7c7d$var$t17, $2795e4e0258f7c7d$var$t18, $2795e4e0258f7c7d$var$t19, $2795e4e0258f7c7d$var$t20, $2795e4e0258f7c7d$var$t21, $2795e4e0258f7c7d$var$t22, $2795e4e0258f7c7d$var$t23, $2795e4e0258f7c7d$var$t24, $2795e4e0258f7c7d$var$t25, $2795e4e0258f7c7d$var$t26, $2795e4e0258f7c7d$var$t27;
+let $2795e4e0258f7c7d$var$_ = (t)=>t, $2795e4e0258f7c7d$var$t, $2795e4e0258f7c7d$var$t1, $2795e4e0258f7c7d$var$t2, $2795e4e0258f7c7d$var$t3, $2795e4e0258f7c7d$var$t4, $2795e4e0258f7c7d$var$t5, $2795e4e0258f7c7d$var$t6, $2795e4e0258f7c7d$var$t7, $2795e4e0258f7c7d$var$t8, $2795e4e0258f7c7d$var$t9, $2795e4e0258f7c7d$var$t10, $2795e4e0258f7c7d$var$t11, $2795e4e0258f7c7d$var$t12, $2795e4e0258f7c7d$var$t13, $2795e4e0258f7c7d$var$t14, $2795e4e0258f7c7d$var$t15, $2795e4e0258f7c7d$var$t16, $2795e4e0258f7c7d$var$t17, $2795e4e0258f7c7d$var$t18, $2795e4e0258f7c7d$var$t19, $2795e4e0258f7c7d$var$t20, $2795e4e0258f7c7d$var$t21, $2795e4e0258f7c7d$var$t22, $2795e4e0258f7c7d$var$t23, $2795e4e0258f7c7d$var$t24, $2795e4e0258f7c7d$var$t25;
 var $2795e4e0258f7c7d$var$_AnimationLoopController_frameId, $2795e4e0258f7c7d$var$_AnimationLoopController_lastTime, $2795e4e0258f7c7d$var$_AnimationLoopController_running, $2795e4e0258f7c7d$var$_AnimationLoopController_callback, $2795e4e0258f7c7d$var$_AnimationLoopController_loop;
 /** A `ReactiveController` used to execute a function in an animation loop. */ class $2795e4e0258f7c7d$export$643e6927a51c9d90 {
     /** @inheritdoc */ hostDisconnected() {
@@ -1566,16 +1566,14 @@ var $2795e4e0258f7c7d$var$_MonitorControllerBase_host, $2795e4e0258f7c7d$var$_Mo
     /** The targets being observed. */ get targets() {
         return (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").values();
     }
-    /** Whether one or more targets are being monitored. */ get hasTargets() {
-        return (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").size > 0;
-    }
     /** @inheritdoc */ hostConnected() {
         var __classPrivateFieldGet1;
         // Target defaults to host unless explicitly null.
         if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_target, "f") !== null) this.observe((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_target, "f")) !== null && __classPrivateFieldGet1 !== void 0 ? __classPrivateFieldGet1 : (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_host, "f"));
     }
     /** @inheritdoc */ hostDisconnected() {
-        this.unobserveAll();
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").forEach((x)=>this.unobserve(x));
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").clear();
     }
     /**
    * Starts observing the specified element.
@@ -1599,10 +1597,6 @@ var $2795e4e0258f7c7d$var$_MonitorControllerBase_host, $2795e4e0258f7c7d$var$_Mo
         if (!(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").delete(target)) return;
         this._unobserve(target);
     }
-    /** Stops observing all targets. */ unobserveAll() {
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").forEach((x)=>this.unobserve(x));
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MonitorControllerBase_targets, "f").clear();
-    }
     /**
    * Initializes the `MonitorControllerBase` base class values when called by a derived class.
    * @param {ReactiveControllerHost & HTMLElement} host The host element to which this controller will be added.
@@ -1617,37 +1611,6 @@ var $2795e4e0258f7c7d$var$_MonitorControllerBase_host, $2795e4e0258f7c7d$var$_Mo
     }
 }
 $2795e4e0258f7c7d$var$_MonitorControllerBase_host = new WeakMap(), $2795e4e0258f7c7d$var$_MonitorControllerBase_target = new WeakMap(), $2795e4e0258f7c7d$var$_MonitorControllerBase_targets = new WeakMap();
-var $2795e4e0258f7c7d$var$_ClickOutsideController_instances, $2795e4e0258f7c7d$var$_ClickOutsideController_callback, $2795e4e0258f7c7d$var$_ClickOutsideController_documentClickHandler, $2795e4e0258f7c7d$var$_ClickOutsideController_listening, $2795e4e0258f7c7d$var$_ClickOutsideController_handleDocumentClick;
-/** A `ReactiveController` used to monitor whether the user clicks outside all observed elements. */ class $2795e4e0258f7c7d$export$bf69ce3f9b7a2eb8 extends $2795e4e0258f7c7d$var$MonitorControllerBase {
-    /** @inheritdoc */ _observe() {
-        if (!(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_listening, "f")) {
-            document.addEventListener("click", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_documentClickHandler, "f"));
-            (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_listening, true, "f");
-        }
-    }
-    /** @inheritdoc */ _unobserve() {
-        if (!this.hasTargets && (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_listening, "f")) {
-            document.removeEventListener("click", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_documentClickHandler, "f"));
-            (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_listening, false, "f");
-        }
-    }
-    /**
-   * Initializes a new instance of this class.
-   * @param {ReactiveControllerHost & HTMLElement} host The host element to which this controller will be added.
-   * @param {FocusControllerOptions} options Options used to configure this controller.
-   */ constructor(host, options){
-        super(host, options);
-        $2795e4e0258f7c7d$var$_ClickOutsideController_instances.add(this);
-        /** @private */ $2795e4e0258f7c7d$var$_ClickOutsideController_callback.set(this, void 0);
-        /** @private */ $2795e4e0258f7c7d$var$_ClickOutsideController_documentClickHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_instances, "m", $2795e4e0258f7c7d$var$_ClickOutsideController_handleDocumentClick).call(this, e));
-        /** @private */ $2795e4e0258f7c7d$var$_ClickOutsideController_listening.set(this, false);
-        (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_callback, options.callback, "f");
-    }
-}
-$2795e4e0258f7c7d$var$_ClickOutsideController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_ClickOutsideController_documentClickHandler = new WeakMap(), $2795e4e0258f7c7d$var$_ClickOutsideController_listening = new WeakMap(), $2795e4e0258f7c7d$var$_ClickOutsideController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_ClickOutsideController_handleDocumentClick = function _ClickOutsideController_handleDocumentClick(e) {
-    const composedPath = e.composedPath();
-    if (!composedPath.some((x)=>x instanceof HTMLElement && this.isObserving(x))) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ClickOutsideController_callback, "f").call(this, composedPath);
-};
 /**
  * Computes a CSS size expression (var(), %, rem, calc(), etc.) relative to the given host element.
  * @param {HTMLElement} host - The element whose coordinate system and CSS variables should be used to resolve the expression.
@@ -2005,38 +1968,10 @@ function $2795e4e0258f7c7d$var$normalizePointSets(sets) {
  */ function $2795e4e0258f7c7d$export$bd65317e0df81807(paths, maxPoints) {
     return $2795e4e0258f7c7d$var$normalizePointSets(paths.map((x)=>$2795e4e0258f7c7d$var$samplePath(x, maxPoints))).map((x)=>$2795e4e0258f7c7d$var$pointsToPercentClipPath(x));
 }
-let $2795e4e0258f7c7d$var$_cachedScrollbarWidth = null;
-let $2795e4e0258f7c7d$var$_cachedThinScrollbarWidth = null;
-/**
- * Computes the width of a scrollbar.
- * @param {boolean} [thin=false] Whether to get the width of a thin scrollbar.
- * @returns {number} The width of a scrollbar.
- */ function $2795e4e0258f7c7d$export$ace028f8da1a6300(thin = false) {
-    if (thin) {
-        if ($2795e4e0258f7c7d$var$_cachedThinScrollbarWidth !== null) return $2795e4e0258f7c7d$var$_cachedThinScrollbarWidth;
-    }
-    if ($2795e4e0258f7c7d$var$_cachedScrollbarWidth !== null) return $2795e4e0258f7c7d$var$_cachedScrollbarWidth;
-    const outer = document.createElement("div");
-    outer.style.visibility = "hidden";
-    outer.style.overflow = "scroll";
-    if (thin) outer.style.scrollbarWidth = "thin";
-    outer.style.width = "100px";
-    outer.style.position = "absolute";
-    outer.style.top = "-9999px";
-    document.body.appendChild(outer);
-    const inner = document.createElement("div");
-    inner.style.width = "100%";
-    outer.appendChild(inner);
-    let scrollbarWidth;
-    if (thin) scrollbarWidth = $2795e4e0258f7c7d$var$_cachedThinScrollbarWidth = outer.offsetWidth - inner.offsetWidth;
-    else scrollbarWidth = $2795e4e0258f7c7d$var$_cachedScrollbarWidth = outer.offsetWidth - inner.offsetWidth;
-    outer.remove();
-    return scrollbarWidth;
-}
 /**
  * Gets the text content of a given node, including slotted content.
  * @param {Node} node The node for which to get text content.
- * @param {boolean} [trim = false] Whether to trim content.
+ * @param {boolean} [trim = false] A value indicating whether to trim content.
  * @returns {string} The text content of `node`.
  */ function $2795e4e0258f7c7d$export$132e79e4118a78e0(node, trim = false) {
     let textContent = "";
@@ -2218,12 +2153,6 @@ var $2795e4e0258f7c7d$var$_VelocityTracker_samples, $2795e4e0258f7c7d$var$_Veloc
 }
 $2795e4e0258f7c7d$var$_VelocityTracker_samples = new WeakMap(), $2795e4e0258f7c7d$var$_VelocityTracker_windowMs = new WeakMap();
 /**
- * Determines whether an update is pending for an element and waits for it to complete.
- * @param {LitElement} el The element for which to wait for update.
- */ async function $2795e4e0258f7c7d$export$cb0ee25752f495a9(el) {
-    if (el.isUpdatePending) await el.updateComplete;
-}
-/**
  * Determines whether an element is a custom element and waits for it to be upgraded.
  * @param {Element} el The element for which to wait for upgrade.
  */ async function $2795e4e0258f7c7d$export$6796da3dcba2f2eb(el) {
@@ -2236,19 +2165,44 @@ $2795e4e0258f7c7d$var$_VelocityTracker_samples = new WeakMap(), $2795e4e0258f7c7
     if (el instanceof ctor) return;
     await Promise.resolve();
 }
-var $2795e4e0258f7c7d$var$_FocusController_instances, $2795e4e0258f7c7d$var$_a, $2795e4e0258f7c7d$var$_FocusController_touch, $2795e4e0258f7c7d$var$_FocusController_callback, $2795e4e0258f7c7d$var$_FocusController_filter, $2795e4e0258f7c7d$var$_FocusController_keyDownHandler, $2795e4e0258f7c7d$var$_FocusController_focusInHandler, $2795e4e0258f7c7d$var$_FocusController_focusOutHandler, $2795e4e0258f7c7d$var$_FocusController_touchStartHandler, $2795e4e0258f7c7d$var$_FocusController_touchEndHandler, $2795e4e0258f7c7d$var$_FocusController_hadKeydown, $2795e4e0258f7c7d$var$_FocusController_handleKeyDown, $2795e4e0258f7c7d$var$_FocusController_handleFocusIn, $2795e4e0258f7c7d$var$_FocusController_handleFocusOut;
+var $2795e4e0258f7c7d$var$_FocusController_instances, $2795e4e0258f7c7d$var$_FocusController_touch, $2795e4e0258f7c7d$var$_FocusController_callback, $2795e4e0258f7c7d$var$_FocusController_keyDownHandler, $2795e4e0258f7c7d$var$_FocusController_focusInHandler, $2795e4e0258f7c7d$var$_FocusController_focusOutHandler, $2795e4e0258f7c7d$var$_FocusController_touchStartHandler, $2795e4e0258f7c7d$var$_FocusController_touchEndHandler, $2795e4e0258f7c7d$var$_FocusController_hadKeydown, $2795e4e0258f7c7d$var$_FocusController_windowKeyDownHandler, $2795e4e0258f7c7d$var$_FocusController_windowPointerDownHandler, $2795e4e0258f7c7d$var$_FocusController_handleKeyDown, $2795e4e0258f7c7d$var$_FocusController_handleFocusIn, $2795e4e0258f7c7d$var$_FocusController_handleFocusOut;
 /** A `ReactiveController` used to monitor the focused state of one or more elements. */ class $2795e4e0258f7c7d$export$766c876d58dec02e extends $2795e4e0258f7c7d$var$MonitorControllerBase {
-    /** @inheritdoc */ _observe(target) {
+    /** @inheritdoc */ hostConnected() {
+        var _window, _window1;
+        super.hostConnected();
+        (_window = window) === null || _window === void 0 ? void 0 : _window.addEventListener("keydown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_windowKeyDownHandler, "f"), {
+            capture: true,
+            passive: true
+        });
+        (_window1 = window) === null || _window1 === void 0 ? void 0 : _window1.addEventListener("pointerdown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_windowPointerDownHandler, "f"), {
+            capture: true
+        });
+    }
+    /** @inheritdoc */ hostDisconnected() {
+        var _window, _window1;
+        super.hostDisconnected();
+        (_window = window) === null || _window === void 0 ? void 0 : _window.removeEventListener("keydown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_windowKeyDownHandler, "f"), {
+            capture: true
+        });
+        (_window1 = window) === null || _window1 === void 0 ? void 0 : _window1.removeEventListener("pointerdown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_windowPointerDownHandler, "f"), {
+            capture: true
+        });
+    }
+    /**
+   * Starts observing the specified element.
+   * @param {HTMLElement} target The element to start observing.
+   */ _observe(target) {
         target.addEventListener("keydown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_keyDownHandler, "f"));
         target.addEventListener("focusin", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_focusInHandler, "f"));
         target.addEventListener("focusout", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_focusOutHandler, "f"));
-        target.addEventListener("touchstart", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_touchStartHandler, "f"), {
-            passive: true
-        });
+        target.addEventListener("touchstart", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_touchStartHandler, "f"));
         target.addEventListener("touchend", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_touchEndHandler, "f"));
         target.addEventListener("touchcancel", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_touchEndHandler, "f"));
     }
-    /** @inheritdoc */ _unobserve(target) {
+    /**
+   * Stops observing the specified element.
+   * @param {HTMLElement} target The element to stop observing.
+   */ _unobserve(target) {
         target.removeEventListener("keydown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_keyDownHandler, "f"));
         target.removeEventListener("focusin", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_focusInHandler, "f"));
         target.removeEventListener("focusout", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_focusOutHandler, "f"));
@@ -2265,62 +2219,48 @@ var $2795e4e0258f7c7d$var$_FocusController_instances, $2795e4e0258f7c7d$var$_a, 
         $2795e4e0258f7c7d$var$_FocusController_instances.add(this);
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_touch.set(this, false);
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_callback.set(this, void 0);
-        /** @private */ $2795e4e0258f7c7d$var$_FocusController_filter.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_keyDownHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_instances, "m", $2795e4e0258f7c7d$var$_FocusController_handleKeyDown).call(this, e));
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_focusInHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_instances, "m", $2795e4e0258f7c7d$var$_FocusController_handleFocusIn).call(this, e));
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_focusOutHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_instances, "m", $2795e4e0258f7c7d$var$_FocusController_handleFocusOut).call(this, e));
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_touchStartHandler.set(this, ()=>(0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_FocusController_touch, true, "f"));
         /** @private */ $2795e4e0258f7c7d$var$_FocusController_touchEndHandler.set(this, ()=>(0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_FocusController_touch, false, "f"));
+        /** @private */ $2795e4e0258f7c7d$var$_FocusController_hadKeydown.set(this, false);
+        /** @private */ $2795e4e0258f7c7d$var$_FocusController_windowKeyDownHandler.set(this, ()=>(0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_FocusController_hadKeydown, true, "f"));
+        /** @private */ $2795e4e0258f7c7d$var$_FocusController_windowPointerDownHandler.set(this, ()=>(0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_FocusController_hadKeydown, false, "f"));
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_FocusController_callback, options.callback, "f");
-        (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_FocusController_filter, options.filter, "f");
     }
 }
-$2795e4e0258f7c7d$var$_a = $2795e4e0258f7c7d$export$766c876d58dec02e, $2795e4e0258f7c7d$var$_FocusController_touch = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_filter = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_keyDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_focusInHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_focusOutHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_touchStartHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_touchEndHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_FocusController_handleKeyDown = function _FocusController_handleKeyDown(e) {
-    var __classPrivateFieldGet1;
-    if ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_filter, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e)) return;
+$2795e4e0258f7c7d$var$_FocusController_touch = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_keyDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_focusInHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_focusOutHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_touchStartHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_touchEndHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_hadKeydown = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_windowKeyDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_windowPointerDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_FocusController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_FocusController_handleKeyDown = function _FocusController_handleKeyDown(e) {
     const target = e.currentTarget;
     if (target.matches(":focus-within")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_instances, "m", $2795e4e0258f7c7d$var$_FocusController_handleFocusIn).call(this, e);
 }, $2795e4e0258f7c7d$var$_FocusController_handleFocusIn = function _FocusController_handleFocusIn(e) {
-    var __classPrivateFieldGet1;
-    if ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_filter, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e)) return;
     if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_touch, "f")) return;
     const target = e.currentTarget;
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_callback, "f").call(this, true, target.matches(":focus-visible") || (0, $ee430606400354b3$export$d5dcaf168c640c35)($2795e4e0258f7c7d$var$_a, $2795e4e0258f7c7d$var$_a, "f", $2795e4e0258f7c7d$var$_FocusController_hadKeydown) || $2795e4e0258f7c7d$export$23294f3699b537b1(), target);
+    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_callback, "f").call(this, true, target.matches(":focus-visible") || (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_hadKeydown, "f") || $2795e4e0258f7c7d$export$23294f3699b537b1(), target);
 }, $2795e4e0258f7c7d$var$_FocusController_handleFocusOut = function _FocusController_handleFocusOut(e) {
-    var __classPrivateFieldGet1;
-    if ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_filter, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e)) return;
     if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_touch, "f")) return;
     (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_FocusController_callback, "f").call(this, false, false, e.currentTarget);
-};
-(()=>{
-    if (typeof window !== "undefined") {
-        window.addEventListener("keydown", ()=>(0, $ee430606400354b3$export$d40a35129aaff81f)($2795e4e0258f7c7d$var$_a, $2795e4e0258f7c7d$var$_a, true, "f", $2795e4e0258f7c7d$var$_FocusController_hadKeydown), {
-            capture: true,
-            passive: true
-        });
-        window.addEventListener("pointerdown", ()=>(0, $ee430606400354b3$export$d40a35129aaff81f)($2795e4e0258f7c7d$var$_a, $2795e4e0258f7c7d$var$_a, false, "f", $2795e4e0258f7c7d$var$_FocusController_hadKeydown), {
-            capture: true
-        });
-    }
-})();
-/** @private */ $2795e4e0258f7c7d$var$_FocusController_hadKeydown = {
-    value: false
 };
 var $2795e4e0258f7c7d$var$_HoverController_instances, $2795e4e0258f7c7d$var$_HoverController_callback, $2795e4e0258f7c7d$var$_HoverController_startDelays, $2795e4e0258f7c7d$var$_HoverController_endDelays, $2795e4e0258f7c7d$var$_HoverController_pointerInHandler, $2795e4e0258f7c7d$var$_HoverController_pointerLeaveHandler, $2795e4e0258f7c7d$var$_HoverController_clearDelays, $2795e4e0258f7c7d$var$_HoverController_clearStartDelay, $2795e4e0258f7c7d$var$_HoverController_clearEndDelay, $2795e4e0258f7c7d$var$_HoverController_handlePointerEnter, $2795e4e0258f7c7d$var$_HoverController_handlePointerLeave;
 /** A `ReactiveController` used to monitor the hover state of one or more elements. */ class $2795e4e0258f7c7d$export$e97521e950437f92 extends $2795e4e0258f7c7d$var$MonitorControllerBase {
     /** Clears any hover delays for all targets. */ clearDelays() {
         for (const target of this.targets)(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_instances, "m", $2795e4e0258f7c7d$var$_HoverController_clearDelays).call(this, target);
     }
-    /** @inheritdoc */ _observe(target) {
+    /**
+   * Starts observing the specified element.
+   * @param {HTMLElement} target The element to start observing.
+   */ _observe(target) {
         target.addEventListener("pointerenter", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_pointerInHandler, "f"));
         target.addEventListener("pointerleave", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_pointerLeaveHandler, "f"));
         target.addEventListener("touchend", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_pointerLeaveHandler, "f"));
     }
-    /** @inheritdoc */ _unobserve(target) {
+    /**
+   * Stops observing the specified element.
+   * @param {HTMLElement} target The element to stop observing.
+   */ _unobserve(target) {
         target.removeEventListener("pointerenter", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_pointerInHandler, "f"));
         target.removeEventListener("pointerleave", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_pointerLeaveHandler, "f"));
         target.removeEventListener("touchend", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_pointerLeaveHandler, "f"));
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_HoverController_instances, "m", $2795e4e0258f7c7d$var$_HoverController_clearDelays).call(this, target);
     }
     /**
    * Initializes a new instance of this class.
@@ -2421,12 +2361,18 @@ var $2795e4e0258f7c7d$var$_IntersectionController_callback, $2795e4e0258f7c7d$va
         if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_observer, "f") && !(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_skipInitial, "f") && (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_unobservedUpdate, "f")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_callback, "f").call(this, [], (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_observer, "f"));
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_IntersectionController_unobservedUpdate, false, "f");
     }
-    /** @inheritdoc */ _observe(target) {
+    /**
+   * Starts observing the specified element.
+   * @param {HTMLElement} target The element to start observing.
+   */ _observe(target) {
         var __classPrivateFieldGet1;
         (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.observe(target);
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_IntersectionController_unobservedUpdate, true, "f");
     }
-    /** @inheritdoc */ _unobserve(target) {
+    /**
+   * Stops observing the specified element.
+   * @param {HTMLElement} target The element to stop observing.
+   */ _unobserve(target) {
         var __classPrivateFieldGet1;
         (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_IntersectionController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.unobserve(target);
     }
@@ -2456,14 +2402,20 @@ var $2795e4e0258f7c7d$var$_IntersectionController_callback, $2795e4e0258f7c7d$va
 $2795e4e0258f7c7d$var$_IntersectionController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_IntersectionController_skipInitial = new WeakMap(), $2795e4e0258f7c7d$var$_IntersectionController_observer = new WeakMap(), $2795e4e0258f7c7d$var$_IntersectionController_unobservedUpdate = new WeakMap();
 var $2795e4e0258f7c7d$var$_LongPressController_instances, $2795e4e0258f7c7d$var$_LongPressController_callback, $2795e4e0258f7c7d$var$_LongPressController_threshold, $2795e4e0258f7c7d$var$_LongPressController_pressedTargets, $2795e4e0258f7c7d$var$_LongPressController_pressedTimeouts, $2795e4e0258f7c7d$var$_LongPressController_touchStartHandler, $2795e4e0258f7c7d$var$_LongPressController_touchEndOrCancelHandler, $2795e4e0258f7c7d$var$_LongPressController_handleTouchStart, $2795e4e0258f7c7d$var$_LongPressController_handleTouchEndOrCancel;
 /** A `ReactiveController` used to detect a long press gesture. */ class $2795e4e0258f7c7d$export$e8716f94d74321da extends $2795e4e0258f7c7d$var$MonitorControllerBase {
-    /** @inheritdoc */ _observe(target) {
+    /**
+   * Starts observing the specified element.
+   * @param {HTMLElement} target The element to start observing.
+   */ _observe(target) {
         target.addEventListener("touchstart", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_LongPressController_touchStartHandler, "f"), {
             passive: true
         });
         target.addEventListener("touchend", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_LongPressController_touchEndOrCancelHandler, "f"));
         target.addEventListener("touchcancel", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_LongPressController_touchEndOrCancelHandler, "f"));
     }
-    /** @inheritdoc */ _unobserve(target) {
+    /**
+   * Stops observing the specified element.
+   * @param {HTMLElement} target The element to stop observing.
+   */ _unobserve(target) {
         target.removeEventListener("touchstart", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_LongPressController_touchStartHandler, "f"));
         target.removeEventListener("touchend", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_LongPressController_touchEndOrCancelHandler, "f"));
         target.removeEventListener("touchcancel", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_LongPressController_touchEndOrCancelHandler, "f"));
@@ -2508,7 +2460,7 @@ $2795e4e0258f7c7d$var$_LongPressController_callback = new WeakMap(), $2795e4e025
         }
     }
 };
-var $2795e4e0258f7c7d$var$_MutationController_instances, $2795e4e0258f7c7d$var$_MutationController_callback, $2795e4e0258f7c7d$var$_MutationController_skipInitial, $2795e4e0258f7c7d$var$_MutationController_config, $2795e4e0258f7c7d$var$_MutationController_observer, $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate, $2795e4e0258f7c7d$var$_MutationController_slotListeners, $2795e4e0258f7c7d$var$_MutationController_observedSlotted, $2795e4e0258f7c7d$var$_MutationController_disconnect, $2795e4e0258f7c7d$var$_MutationController_attachSlotListener, $2795e4e0258f7c7d$var$_MutationController_detachSlotListener, $2795e4e0258f7c7d$var$_MutationController_onSlotChange;
+var $2795e4e0258f7c7d$var$_MutationController_callback, $2795e4e0258f7c7d$var$_MutationController_skipInitial, $2795e4e0258f7c7d$var$_MutationController_config, $2795e4e0258f7c7d$var$_MutationController_observer, $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate;
 /**
  * A `ReactiveController` that integrates a `MutationObserver` with an element's reactive update lifecycle
  * to detect arbitrary changes to DOM, including nodes being added or removed and attributes changing.
@@ -2521,22 +2473,19 @@ var $2795e4e0258f7c7d$var$_MutationController_instances, $2795e4e0258f7c7d$var$_
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate, false, "f");
     }
     /** @inheritdoc */ hostDisconnected() {
+        var __classPrivateFieldGet1;
         super.hostDisconnected();
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_disconnect).call(this);
+        (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.disconnect();
     }
     /** @inheritdoc */ _observe(target) {
-        if (target instanceof HTMLSlotElement) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_attachSlotListener).call(this, target);
-        else {
-            var __classPrivateFieldGet1;
-            (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.observe(target, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_config, "f"));
-            (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate, true, "f");
-        }
+        var __classPrivateFieldGet1;
+        (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.observe(target, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_config, "f"));
+        (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate, true, "f");
     }
     /** @inheritdoc */ _unobserve() {
-        var __classPrivateFieldGet1;
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_disconnect).call(this);
-        for (const target of this.targets)if (target instanceof HTMLSlotElement) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_attachSlotListener).call(this, target);
-        else (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.observe(target, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_config, "f"));
+        var __classPrivateFieldGet1, __classPrivateFieldGet2;
+        (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.disconnect();
+        for (const target of this.targets)(__classPrivateFieldGet2 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet2 === void 0 ? void 0 : __classPrivateFieldGet2.observe(target, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_config, "f"));
     }
     /**
    * Initializes a new instance of the `MutationController` class.
@@ -2544,14 +2493,11 @@ var $2795e4e0258f7c7d$var$_MutationController_instances, $2795e4e0258f7c7d$var$_
    * @param {MutationControllerOptions} options Options used to configure this controller.
    */ constructor(host, options){
         super(host, options);
-        $2795e4e0258f7c7d$var$_MutationController_instances.add(this);
         /** @private */ $2795e4e0258f7c7d$var$_MutationController_callback.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_MutationController_skipInitial.set(this, false);
         /** @private */ $2795e4e0258f7c7d$var$_MutationController_config.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_MutationController_observer.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate.set(this, true);
-        /** @private */ $2795e4e0258f7c7d$var$_MutationController_slotListeners.set(this, new Map());
-        /** @private */ $2795e4e0258f7c7d$var$_MutationController_observedSlotted.set(this, new Map());
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_callback, options.callback, "f");
         var _options_skipInitial;
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_skipInitial, (_options_skipInitial = options.skipInitial) !== null && _options_skipInitial !== void 0 ? _options_skipInitial : false, "f");
@@ -2564,37 +2510,8 @@ var $2795e4e0258f7c7d$var$_MutationController_instances, $2795e4e0258f7c7d$var$_
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_observer, new MutationObserver((records, observer)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_callback, "f").call(this, records, observer)), "f");
     }
 }
-$2795e4e0258f7c7d$var$_MutationController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_skipInitial = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_config = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_observer = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_slotListeners = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_observedSlotted = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_MutationController_disconnect = function _MutationController_disconnect() {
-    var __classPrivateFieldGet1;
-    (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.disconnect();
-    for (const [slot] of (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_slotListeners, "f"))(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_detachSlotListener).call(this, slot);
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_slotListeners, "f").clear();
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observedSlotted, "f").clear();
-}, $2795e4e0258f7c7d$var$_MutationController_attachSlotListener = function _MutationController_attachSlotListener(slot) {
-    if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_slotListeners, "f").has(slot)) return;
-    const handler = ()=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_onSlotChange).call(this, slot);
-    slot.addEventListener("slotchange", handler);
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_slotListeners, "f").set(slot, ()=>slot.removeEventListener("slotchange", handler));
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_instances, "m", $2795e4e0258f7c7d$var$_MutationController_onSlotChange).call(this, slot);
-}, $2795e4e0258f7c7d$var$_MutationController_detachSlotListener = function _MutationController_detachSlotListener(slot) {
-    const remover = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_slotListeners, "f").get(slot);
-    if (remover) {
-        remover();
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_slotListeners, "f").delete(slot);
-    }
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observedSlotted, "f").delete(slot);
-}, $2795e4e0258f7c7d$var$_MutationController_onSlotChange = function _MutationController_onSlotChange(slot) {
-    var __classPrivateFieldGet1, __classPrivateFieldGet2, __classPrivateFieldGet3;
-    (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.disconnect();
-    const slotted = slot.assignedElements({
-        flatten: true
-    });
-    (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observedSlotted, "f").set(slot, slotted);
-    for (const el of slotted)(__classPrivateFieldGet2 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet2 === void 0 ? void 0 : __classPrivateFieldGet2.observe(el, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_config, "f"));
-    for (const target of this.targets)if (!(target instanceof HTMLSlotElement)) (__classPrivateFieldGet3 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_observer, "f")) === null || __classPrivateFieldGet3 === void 0 ? void 0 : __classPrivateFieldGet3.observe(target, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_MutationController_config, "f"));
-    (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate, true, "f");
-};
-var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_PressedController_capture, $2795e4e0258f7c7d$var$_PressedController_callback, $2795e4e0258f7c7d$var$_PressedController_filter, $2795e4e0258f7c7d$var$_PressedController_isPressedKey, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, $2795e4e0258f7c7d$var$_PressedController_minPressedDuration, $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler, $2795e4e0258f7c7d$var$_PressedController_pointerUpHandler, $2795e4e0258f7c7d$var$_PressedController_touchEndHandler, $2795e4e0258f7c7d$var$_PressedController_keyDownHandler, $2795e4e0258f7c7d$var$_PressedController_keyUpHandler, $2795e4e0258f7c7d$var$_PressedController_handlePointerDown, $2795e4e0258f7c7d$var$_PressedController_handlePointerUp, $2795e4e0258f7c7d$var$_PressedController_handleTouchEnd, $2795e4e0258f7c7d$var$_PressedController_handleKeyDown, $2795e4e0258f7c7d$var$_PressedController_handleKeyUp, $2795e4e0258f7c7d$var$_PressedController_clearPressedTargets, $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout;
+$2795e4e0258f7c7d$var$_MutationController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_skipInitial = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_config = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_observer = new WeakMap(), $2795e4e0258f7c7d$var$_MutationController_unobservedUpdate = new WeakMap();
+var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_PressedController_capture, $2795e4e0258f7c7d$var$_PressedController_callback, $2795e4e0258f7c7d$var$_PressedController_isPressedKey, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, $2795e4e0258f7c7d$var$_PressedController_minPressedDuration, $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler, $2795e4e0258f7c7d$var$_PressedController_pointerUpHandler, $2795e4e0258f7c7d$var$_PressedController_touchEndHandler, $2795e4e0258f7c7d$var$_PressedController_keyDownHandler, $2795e4e0258f7c7d$var$_PressedController_keyUpHandler, $2795e4e0258f7c7d$var$_PressedController_handlePointerDown, $2795e4e0258f7c7d$var$_PressedController_handlePointerUp, $2795e4e0258f7c7d$var$_PressedController_handleTouchEnd, $2795e4e0258f7c7d$var$_PressedController_handleKeyDown, $2795e4e0258f7c7d$var$_PressedController_handleKeyUp, $2795e4e0258f7c7d$var$_PressedController_clearPressedTargets;
 /** A `ReactiveController` used to monitor the pressed state of one or more elements. */ class $2795e4e0258f7c7d$export$1351ab2eef382c23 extends $2795e4e0258f7c7d$var$MonitorControllerBase {
     /** @inheritdoc */ hostConnected() {
         document.addEventListener("pointerup", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pointerUpHandler, "f"), {
@@ -2619,11 +2536,12 @@ var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_P
             capture: (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_capture, "f")
         });
         super.hostDisconnected();
-        for (const id of (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").values())clearTimeout(id);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").clear();
         (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").clear();
     }
-    /** @inheritdoc */ _observe(target) {
+    /**
+   * Starts observing the specified element.
+   * @param {HTMLElement} target The element to start observing.
+   */ _observe(target) {
         target.addEventListener("pointerdown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler, "f"), {
             capture: (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_capture, "f")
         });
@@ -2636,7 +2554,10 @@ var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_P
             });
         }
     }
-    /** @inheritdoc */ _unobserve(target) {
+    /**
+   * Stops observing the specified element.
+   * @param {HTMLElement} target The element to stop observing.
+   */ _unobserve(target) {
         target.removeEventListener("pointerdown", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler, "f"), {
             capture: (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_capture, "f")
         });
@@ -2648,8 +2569,6 @@ var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_P
                 capture: (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_capture, "f")
             });
         }
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout).call(this, target);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").delete(target);
     }
     /**
    * Initializes a new instance of this class.
@@ -2660,10 +2579,8 @@ var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_P
         $2795e4e0258f7c7d$var$_PressedController_instances.add(this);
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_capture.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_callback.set(this, void 0);
-        /** @private */ $2795e4e0258f7c7d$var$_PressedController_filter.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_isPressedKey.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_pressedTargets.set(this, new Map());
-        /** @private */ $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts.set(this, new Map());
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_minPressedDuration.set(this, void 0);
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_handlePointerDown).call(this, e));
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_pointerUpHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_handlePointerUp).call(this, e));
@@ -2672,23 +2589,21 @@ var $2795e4e0258f7c7d$var$_PressedController_instances, $2795e4e0258f7c7d$var$_P
         /** @private */ $2795e4e0258f7c7d$var$_PressedController_keyUpHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_handleKeyUp).call(this, e));
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_PressedController_capture, options.capture, "f");
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_PressedController_callback, options.callback, "f");
-        (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_PressedController_filter, options.filter, "f");
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_PressedController_isPressedKey, options.isPressedKey, "f");
         var _options_minPressedDuration;
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_PressedController_minPressedDuration, (_options_minPressedDuration = options.minPressedDuration) !== null && _options_minPressedDuration !== void 0 ? _options_minPressedDuration : 0, "f");
     }
 }
-$2795e4e0258f7c7d$var$_PressedController_capture = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_filter = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_isPressedKey = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_pressedTargets = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_minPressedDuration = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_pointerUpHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_touchEndHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_keyDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_keyUpHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_PressedController_handlePointerDown = function _PressedController_handlePointerDown(e) {
-    var __classPrivateFieldGet1;
-    if ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_filter, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e)) return;
+$2795e4e0258f7c7d$var$_PressedController_capture = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_isPressedKey = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_pressedTargets = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_minPressedDuration = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_pointerDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_pointerUpHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_touchEndHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_keyDownHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_keyUpHandler = new WeakMap(), $2795e4e0258f7c7d$var$_PressedController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_PressedController_handlePointerDown = function _PressedController_handlePointerDown(e) {
     if (e.pointerType === "mouse" && e.button > 1) return;
     for (const target of e.composedPath())if (target instanceof HTMLElement && this.isObserving(target)) {
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout).call(this, target);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").set(target, performance.now());
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, true, {
-            x: e.x,
-            y: e.y
-        }, target);
+        if (!(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").has(target)) {
+            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").set(target, performance.now());
+            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, true, {
+                x: e.x,
+                y: e.y
+            }, target);
+        }
         break;
     }
 }, $2795e4e0258f7c7d$var$_PressedController_handlePointerUp = function _PressedController_handlePointerUp(e) {
@@ -2699,14 +2614,12 @@ $2795e4e0258f7c7d$var$_PressedController_capture = new WeakMap(), $2795e4e0258f7
     var _e_changedTouches__clientX, _e_changedTouches__clientY;
     (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_clearPressedTargets).call(this, (_e_changedTouches__clientX = (_e_changedTouches_ = e.changedTouches[0]) === null || _e_changedTouches_ === void 0 ? void 0 : _e_changedTouches_.clientX) !== null && _e_changedTouches__clientX !== void 0 ? _e_changedTouches__clientX : 0, (_e_changedTouches__clientY = (_e_changedTouches_1 = e.changedTouches[0]) === null || _e_changedTouches_1 === void 0 ? void 0 : _e_changedTouches_1.clientY) !== null && _e_changedTouches__clientY !== void 0 ? _e_changedTouches__clientY : 0);
 }, $2795e4e0258f7c7d$var$_PressedController_handleKeyDown = function _PressedController_handleKeyDown(e) {
-    var __classPrivateFieldGet1, __classPrivateFieldGet2;
-    if ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_filter, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e)) return;
+    var __classPrivateFieldGet1;
     if (e.target !== e.currentTarget) return;
     const target = e.currentTarget;
-    if ((__classPrivateFieldGet2 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_isPressedKey, "f")) === null || __classPrivateFieldGet2 === void 0 ? void 0 : __classPrivateFieldGet2.call(this, e.key)) {
+    if ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_isPressedKey, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e.key)) {
         if (e.key === " ") e.preventDefault();
-        if (!e.repeat) {
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout).call(this, target);
+        if (!(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").has(target)) {
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").set(target, performance.now());
             const bounds = target.getBoundingClientRect();
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, true, {
@@ -2717,20 +2630,17 @@ $2795e4e0258f7c7d$var$_PressedController_capture = new WeakMap(), $2795e4e0258f7
     }
 }, $2795e4e0258f7c7d$var$_PressedController_handleKeyUp = function _PressedController_handleKeyUp(e) {
     var __classPrivateFieldGet1;
-    if (e.target !== e.currentTarget) return;
-    const target = e.currentTarget;
+    const target = e.target;
     if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").has(target) && ((__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_isPressedKey, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this, e.key))) {
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout).call(this, target);
         const remainingTime = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_minPressedDuration, "f") - (performance.now() - (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").get(target));
         const bounds = target.getBoundingClientRect();
-        if (remainingTime > 0) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").set(target, setTimeout(()=>{
+        if (remainingTime > 0) setTimeout(()=>{
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").delete(target);
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").delete(target);
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, false, {
                 x: bounds.x + bounds.width / 2,
                 y: bounds.y + bounds.height / 2
             }, target);
-        }, remainingTime));
+        }, remainingTime);
         else {
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").delete(target);
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, false, {
@@ -2741,16 +2651,14 @@ $2795e4e0258f7c7d$var$_PressedController_capture = new WeakMap(), $2795e4e0258f7
     }
 }, $2795e4e0258f7c7d$var$_PressedController_clearPressedTargets = function _PressedController_clearPressedTargets(x, y) {
     for (const target of (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f")){
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_instances, "m", $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout).call(this, target[0]);
         const remainingTime = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_minPressedDuration, "f") - (performance.now() - target[1]);
-        if (remainingTime > 0) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").set(target[0], setTimeout(()=>{
+        if (remainingTime > 0) setTimeout(()=>{
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").delete(target[0]);
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").delete(target[0]);
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, false, {
                 x: x,
                 y: y
             }, target[0]);
-        }, remainingTime));
+        }, remainingTime);
         else {
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_pressedTargets, "f").delete(target[0]);
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_callback, "f").call(this, false, {
@@ -2759,12 +2667,6 @@ $2795e4e0258f7c7d$var$_PressedController_capture = new WeakMap(), $2795e4e0258f7
             }, target[0]);
         }
     }
-}, $2795e4e0258f7c7d$var$_PressedController_clearReleaseTimeout = function _PressedController_clearReleaseTimeout(target) {
-    const id = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").get(target);
-    if (id !== undefined) {
-        clearTimeout(id);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_PressedController_releaseTimeouts, "f").delete(target);
-    }
 };
 var $2795e4e0258f7c7d$var$_ResizeController_callback, $2795e4e0258f7c7d$var$_ResizeController_skipInitial, $2795e4e0258f7c7d$var$_ResizeController_config, $2795e4e0258f7c7d$var$_ResizeController_observer, $2795e4e0258f7c7d$var$_ResizeController_unobservedUpdate;
 /** A `ReactiveController` used to monitor when an element is resized. */ class $2795e4e0258f7c7d$export$8ba29cfbcbd8efc8 extends $2795e4e0258f7c7d$var$MonitorControllerBase {
@@ -2772,12 +2674,18 @@ var $2795e4e0258f7c7d$var$_ResizeController_callback, $2795e4e0258f7c7d$var$_Res
         if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_observer, "f") && !(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_skipInitial, "f") && (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_unobservedUpdate, "f")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_callback, "f").call(this, [], (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_observer, "f"));
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_ResizeController_unobservedUpdate, false, "f");
     }
-    /** @inheritdoc */ _observe(target) {
+    /**
+   * Starts observing the specified element.
+   * @param {HTMLElement} target The element to start observing.
+   */ _observe(target) {
         var __classPrivateFieldGet1;
         (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.observe(target, (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_config, "f"));
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_ResizeController_unobservedUpdate, true, "f");
     }
-    /** @inheritdoc */ _unobserve(target) {
+    /**
+   * Stops observing the specified element.
+   * @param {HTMLElement} target The element to stop observing.
+   */ _unobserve(target) {
         var __classPrivateFieldGet1;
         (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ResizeController_observer, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.unobserve(target);
     }
@@ -2841,7 +2749,7 @@ $2795e4e0258f7c7d$var$_ResizeController_callback = new WeakMap(), $2795e4e0258f7
         return descriptor;
     };
 }
-var $2795e4e0258f7c7d$var$_ScrollController_instances, $2795e4e0258f7c7d$var$_ScrollController_debounce, $2795e4e0258f7c7d$var$_ScrollController_callback, $2795e4e0258f7c7d$var$_ScrollController_scrollHandler, $2795e4e0258f7c7d$var$_ScrollController_scrollContainers, $2795e4e0258f7c7d$var$_ScrollController_getShadowScrollContainer, $2795e4e0258f7c7d$var$_ScrollController_isScrollable, $2795e4e0258f7c7d$var$_ScrollController_getScrollContainers, $2795e4e0258f7c7d$var$_ScrollController_handleScroll;
+var $2795e4e0258f7c7d$var$_ScrollController_instances, $2795e4e0258f7c7d$var$_ScrollController_debounce, $2795e4e0258f7c7d$var$_ScrollController_callback, $2795e4e0258f7c7d$var$_ScrollController_scrollHandler, $2795e4e0258f7c7d$var$_ScrollController_scrollContainers, $2795e4e0258f7c7d$var$_ScrollController_getScrollContainers, $2795e4e0258f7c7d$var$_ScrollController_handleScroll;
 /** A `ReactiveController` used to monitor when a scroll event is emitted from a scrollable ancestor. */ class $2795e4e0258f7c7d$export$fe3286d8cd36b08 extends $2795e4e0258f7c7d$var$MonitorControllerBase {
     /**
    * Returns the scrollable ancestors for a target element currently being observed by this controller.
@@ -2883,26 +2791,12 @@ var $2795e4e0258f7c7d$var$_ScrollController_instances, $2795e4e0258f7c7d$var$_Sc
         (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_ScrollController_callback, options.callback, "f");
     }
 }
-$2795e4e0258f7c7d$var$_ScrollController_debounce = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_scrollHandler = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_scrollContainers = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_ScrollController_getShadowScrollContainer = function _ScrollController_getShadowScrollContainer(element) {
-    const root = element.shadowRoot;
-    if (!root) return null;
-    const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT);
-    let node = walker.currentNode;
-    while(node){
-        if (node instanceof Element && (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ScrollController_instances, "m", $2795e4e0258f7c7d$var$_ScrollController_isScrollable).call(this, node)) return node;
-        node = walker.nextNode();
-    }
-    return null;
-}, $2795e4e0258f7c7d$var$_ScrollController_isScrollable = function _ScrollController_isScrollable(element) {
-    const style = getComputedStyle(element);
-    return /(auto|scroll)/.test(style.overflow + style.overflowY + style.overflowX);
-}, $2795e4e0258f7c7d$var$_ScrollController_getScrollContainers = function _ScrollController_getScrollContainers(element) {
+$2795e4e0258f7c7d$var$_ScrollController_debounce = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_callback = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_scrollHandler = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_scrollContainers = new WeakMap(), $2795e4e0258f7c7d$var$_ScrollController_instances = new WeakSet(), $2795e4e0258f7c7d$var$_ScrollController_getScrollContainers = function _ScrollController_getScrollContainers(element) {
     const ancestors = new Array();
-    const shadowScrollContainer = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ScrollController_instances, "m", $2795e4e0258f7c7d$var$_ScrollController_getShadowScrollContainer).call(this, element);
-    if (shadowScrollContainer) ancestors.push(shadowScrollContainer);
     let ancestor = element;
     while(ancestor){
-        if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_ScrollController_instances, "m", $2795e4e0258f7c7d$var$_ScrollController_isScrollable).call(this, ancestor)) ancestors.push(ancestor);
+        const style = getComputedStyle(ancestor);
+        if (/(auto|scroll)/.test(style.overflow + style.overflowY + style.overflowX)) ancestors.push(ancestor);
         ancestor = ancestor.parentElement;
     }
     return ancestors;
@@ -3011,47 +2905,6 @@ $2795e4e0258f7c7d$var$_ScrollLockController_locked = new WeakMap(), $2795e4e0258
         return value.join(" ");
     }
 };
-/** Converts a time string (24h "HH:mm" or "HH:mm:ss",
- *  or 12h "h:mm am/pm" or "h:mm:ss am/pm")
- *  to and from a { hour, minute, second } object.
- */ const $2795e4e0258f7c7d$export$2f6f7d7dbbe1f46f = {
-    fromAttribute (value) {
-        if (!value) return null;
-        value = value.trim().toLowerCase();
-        // 24‑hour: "HH:mm" or "HH:mm:ss"
-        let m = /^([01]\d|2[0-3]):([0-5]\d)(?::([0-5]\d))?$/.exec(value);
-        if (m) return {
-            hour: Number(m[1]),
-            minute: Number(m[2]),
-            second: m[3] !== undefined ? Number(m[3]) : 0
-        };
-        // 12‑hour: "h:mm am/pm" or "h:mm:ss am/pm"
-        m = /^(\d{1,2}):([0-5]\d)(?::([0-5]\d))?\s*(am|pm)$/.exec(value);
-        if (m) {
-            const h = Number(m[1]);
-            const min = Number(m[2]);
-            const sec = m[3] !== undefined ? Number(m[3]) : 0;
-            const period = m[4];
-            if (h < 1 || h > 12) return null;
-            const base = h % 12; // 12 → 0
-            const hour = period === "pm" ? base + 12 : base;
-            return {
-                hour: hour,
-                minute: min,
-                second: sec
-            };
-        }
-        return null;
-    },
-    toAttribute (value) {
-        if (!value) return null;
-        const hh = String(value.hour).padStart(2, "0");
-        const mm = String(value.minute).padStart(2, "0");
-        var _value_second;
-        const ss = String((_value_second = value.second) !== null && _value_second !== void 0 ? _value_second : 0).padStart(2, "0");
-        return `${hh}:${mm}:${ss}`; // always serialize as 24‑hour with seconds
-    }
-};
 const $2795e4e0258f7c7d$var$important = "important";
 // The leading space is important
 const $2795e4e0258f7c7d$var$importantFlag = " !" + $2795e4e0258f7c7d$var$important;
@@ -3153,7 +3006,7 @@ const $2795e4e0258f7c7d$var$_customState = Symbol("_customState");
             /** @private */ this[_a] = new Set();
         }
     }
-    /** @internal */ _AttachInternals.formAssociated = formAssociated;
+    /** Indicates that this custom element participates in form submission, validation, and form state restoration. */ _AttachInternals.formAssociated = formAssociated;
     return _AttachInternals;
 }
 /**
@@ -3175,8 +3028,6 @@ const $2795e4e0258f7c7d$var$_customState = Symbol("_customState");
  * @param {string} state The custom state to add.
  */ function $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(element, state) {
     var _element_internals, _element_internals1;
-    // Avoid style recalculation when element already has state.
-    if ($2795e4e0258f7c7d$export$6bae5520ca265d22(element, state)) return;
     // Since flushing custom state doesn't flush in Safari (affecting all iOS browsers),
     // a copy of custom state is retained locally so components can correctly read after write.
     if ($2795e4e0258f7c7d$var$_customState in element) element[$2795e4e0258f7c7d$var$_customState].add(state);
@@ -3208,19 +3059,6 @@ const $2795e4e0258f7c7d$var$_customState = Symbol("_customState");
  */ function $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(element, state, value) {
     if (value) $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(element, state);
     else $2795e4e0258f7c7d$export$eda34dc61103d62e(element, state);
-}
-/**
- * Convenience function used to add custom state for an element based on an enumerated value.
- *
- * For each value in `values`, a custom state named `--${value}` is updated.
- * The state matching `value` is added; all others are removed.
- *
- * @template T extends string
- * @param {AttachInternalsMixin} element The element for which to set custom state.
- * @param {T} value The current value of the enumeration.
- * @param {readonly T[]} values The possible values of the enumeration.
- */ function $2795e4e0258f7c7d$export$14685f959036e909(element, value, ...values) {
-    values.forEach((x)=>$2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(element, `--${x}`, x === value));
 }
 /**
  * Determines whether a value is a `CheckedMixin`.
@@ -3371,7 +3209,7 @@ const $2795e4e0258f7c7d$var$_customState = Symbol("_customState");
 /**
  * Determines whether a value is a `DirtyMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `DirtyMixin`.
+ * @returns A value indicating whether `value` is a `DirtyMixin`.
  */ function $2795e4e0258f7c7d$export$4aa7c2a4145afbb9(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "dirty", "pristine", "markAsDirty", "markAsPristine");
 }
@@ -3385,7 +3223,7 @@ const $2795e4e0258f7c7d$var$_eventHandler$2 = Symbol("_eventHandler");
     var _a;
     class _Dirty extends base {
         /** Whether the user has modified the value of the element. */ get dirty() {
-            return $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "--dirty");
+            return $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "-dirty");
         }
         /** Whether the user has not modified the value of the element. */ get pristine() {
             return !this.dirty;
@@ -3400,10 +3238,10 @@ const $2795e4e0258f7c7d$var$_eventHandler$2 = Symbol("_eventHandler");
             this.removeEventListener("change", this[$2795e4e0258f7c7d$var$_eventHandler$2]);
         }
         /** Marks the element as pristine. */ markAsPristine() {
-            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--dirty");
+            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-dirty");
         }
         /** Marks the element as dirty. */ markAsDirty() {
-            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--dirty");
+            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-dirty");
         }
         constructor(){
             super(...arguments);
@@ -3416,7 +3254,7 @@ const $2795e4e0258f7c7d$var$_eventHandler$2 = Symbol("_eventHandler");
 /**
  * Determines whether a value is a `TouchedMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `TouchedMixin`.
+ * @returns A value indicating whether `value` is a `TouchedMixin`.
  */ function $2795e4e0258f7c7d$export$d3eb229ee36277a6(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "touched", "untouched", "markAsTouched", "markAsUntouched");
 }
@@ -3430,7 +3268,7 @@ const $2795e4e0258f7c7d$var$_eventHandler$1 = Symbol("_eventHandler");
     var _a;
     class _Touched extends base {
         /** Whether the user has interacted when the element. */ get touched() {
-            return $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "--touched");
+            return $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "-touched");
         }
         /** Whether the user has not interacted when the element. */ get untouched() {
             return !this.touched;
@@ -3449,10 +3287,10 @@ const $2795e4e0258f7c7d$var$_eventHandler$1 = Symbol("_eventHandler");
             });
         }
         /** Marks the element as touched. */ markAsTouched() {
-            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--touched");
+            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-touched");
         }
         /** Marks the element as untouched. */ markAsUntouched() {
-            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--touched");
+            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-touched");
         }
         constructor(){
             super(...arguments);
@@ -3512,7 +3350,7 @@ const $2795e4e0258f7c7d$var$_eventHandler$1 = Symbol("_eventHandler");
 };
 const $2795e4e0258f7c7d$var$_DensityToken = {
     /** Base density multiplier. */ scale: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-density-scale, 0)"),
-    /** Spatial unit used to scale component dimensions based on density. */ size: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-density-size, 4px)")
+    /** Spatial unit used to scale component dimensions based on density. */ size: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-density-size, 0.25rem)")
 };
 /** Design tokens that control density. */ const $2795e4e0258f7c7d$var$DensityToken = (0, $f4c2afb688ab0db2$export$71511d61b312f219)((0, $352bf379245fbc9f$export$71511d61b312f219)({}, $2795e4e0258f7c7d$var$_DensityToken), {
     /**
@@ -3521,13 +3359,6 @@ const $2795e4e0258f7c7d$var$_DensityToken = {
    * @returns {CSSResult} A CSS `calc` used to calculate a dimension based on density.
    */ calc (minScale) {
         return (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(max(${minScale}, ${$2795e4e0258f7c7d$var$_DensityToken.scale}) * ${$2795e4e0258f7c7d$var$_DensityToken.size})`);
-    },
-    /**
-   * Creates a CSS `calc` that calculates a dimension based on half density.
-   * @param {number} minScale The minimum supported scale.
-   * @returns {CSSResult} A CSS `calc` used to calculate a dimension based on half density.
-   */ calcHalf (minScale) {
-        return (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(max(${minScale}, ${$2795e4e0258f7c7d$var$_DensityToken.scale}) * (${$2795e4e0258f7c7d$var$_DensityToken.size} / 2))`);
     }
 });
 const $2795e4e0258f7c7d$var$UMBRA_COLOR = `color-mix(in srgb, var(--m3e-elevation-color, ${$2795e4e0258f7c7d$var$ColorToken.shadow}) 20%, transparent)`;
@@ -3625,47 +3456,6 @@ function $2795e4e0258f7c7d$var$elevation(z) {
     /** Level 4 elevation. */ level4: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-elevation-level4, ${$2795e4e0258f7c7d$var$elevation(8)})`),
     /** Level 5 elevation. */ level5: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-elevation-level5, ${$2795e4e0258f7c7d$var$elevation(12)})`)
 };
-function $2795e4e0258f7c7d$var$space(unit) {
-    return (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-measurement-space${unit}, ${8 * (unit / 100)}px)`);
-}
-/** Design tokens that control measurements. */ const $2795e4e0258f7c7d$var$MeasurementToken = {
-    /** Zero spacing. */ space0: $2795e4e0258f7c7d$var$space(0),
-    /** 2dp spacing. */ space25: $2795e4e0258f7c7d$var$space(25),
-    /** 4dp spacing. */ space50: $2795e4e0258f7c7d$var$space(50),
-    /** 6dp spacing. */ space75: $2795e4e0258f7c7d$var$space(75),
-    /** 8dp spacing. */ space100: $2795e4e0258f7c7d$var$space(100),
-    /** 10dp spacing. */ space125: $2795e4e0258f7c7d$var$space(125),
-    /** 12dp spacing. */ space150: $2795e4e0258f7c7d$var$space(150),
-    /** 14dp spacing. */ space175: $2795e4e0258f7c7d$var$space(175),
-    /** 16dp spacing. */ space200: $2795e4e0258f7c7d$var$space(200),
-    /** 18dp spacing. */ space225: $2795e4e0258f7c7d$var$space(225),
-    /** 20dp spacing. */ space250: $2795e4e0258f7c7d$var$space(250),
-    /** 24dp spacing. */ space300: $2795e4e0258f7c7d$var$space(300),
-    /** 26dp spacing. */ space325: $2795e4e0258f7c7d$var$space(325),
-    /** 28dp spacing. */ space350: $2795e4e0258f7c7d$var$space(350),
-    /** 30dp spacing. */ space375: $2795e4e0258f7c7d$var$space(375),
-    /** 32dp spacing. */ space400: $2795e4e0258f7c7d$var$space(400),
-    /** 34dp spacing. */ space425: $2795e4e0258f7c7d$var$space(425),
-    /** 36dp spacing. */ space450: $2795e4e0258f7c7d$var$space(450),
-    /** 38dp spacing. */ space475: $2795e4e0258f7c7d$var$space(475),
-    /** 40dp spacing. */ space500: $2795e4e0258f7c7d$var$space(500),
-    /** 42dp spacing. */ space525: $2795e4e0258f7c7d$var$space(525),
-    /** 44dp spacing. */ space550: $2795e4e0258f7c7d$var$space(550),
-    /** 46dp spacing. */ space575: $2795e4e0258f7c7d$var$space(575),
-    /** 48dp spacing. */ space600: $2795e4e0258f7c7d$var$space(600),
-    /** 50dp spacing. */ space625: $2795e4e0258f7c7d$var$space(625),
-    /** 52dp spacing. */ space650: $2795e4e0258f7c7d$var$space(650),
-    /** 54dp spacing. */ space675: $2795e4e0258f7c7d$var$space(675),
-    /** 56dp spacing. */ space700: $2795e4e0258f7c7d$var$space(700),
-    /** 58dp spacing. */ space725: $2795e4e0258f7c7d$var$space(725),
-    /** 60dp spacing. */ space750: $2795e4e0258f7c7d$var$space(750),
-    /** 62dp spacing. */ space775: $2795e4e0258f7c7d$var$space(775),
-    /** 64dp spacing. */ space800: $2795e4e0258f7c7d$var$space(800),
-    /** 66dp spacing. */ space825: $2795e4e0258f7c7d$var$space(825),
-    /** 68dp spacing. */ space850: $2795e4e0258f7c7d$var$space(850),
-    /** 70dp spacing. */ space875: $2795e4e0258f7c7d$var$space(875),
-    /** 72dp spacing. */ space900: $2795e4e0258f7c7d$var$space(900)
-};
 const $2795e4e0258f7c7d$var$EasingToken = {
     /** Emphasized transition. */ emphasized: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-motion-easing-emphasized, cubic-bezier(0.2, 0.0, 0, 1.0))"),
     /** Decelerated emphasized transition. */ emphasizedDecelerate: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-motion-easing-emphasized-decelerate, cubic-bezier(0.05, 0.7, 0.1, 1.0))"),
@@ -3712,25 +3502,25 @@ const $2795e4e0258f7c7d$var$DurationToken = {
 };
 const $2795e4e0258f7c7d$var$CornerValue = {
     /** No rounding. */ none: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-none, 0)"),
-    /** Extra small rounded corner. */ extraSmall: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-small, 4px)"),
-    /** Small rounded corner. */ small: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-small, 8px)"),
-    /** Medium rounded corner. */ medium: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-medium, 12px)"),
-    /** Large rounded corner. */ large: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-large, 16px)"),
-    /** Increased large rounded corner. */ largeIncreased: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-large-increased, 20px)"),
-    /** Extra large rounded corner. */ extraLarge: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-large, 28px)"),
-    /** Increased extra large rounded corner. */ extraLargeIncreased: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-large-increased, 32px)"),
-    /** Extra extra large rounded corner. */ extraExtraLarge: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-extra-large, 48px)")
+    /** Extra small rounded corner. */ extraSmall: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-small, 0.25rem)"),
+    /** Small rounded corner. */ small: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-small, 0.5rem)"),
+    /** Medium rounded corner. */ medium: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-medium, 0.75rem)"),
+    /** Large rounded corner. */ large: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-large, 1rem)"),
+    /** Increased large rounded corner. */ largeIncreased: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-large-increased, 1.25rem)"),
+    /** Extra large rounded corner. */ extraLarge: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-large, 1.75rem)"),
+    /** Increased extra large rounded corner. */ extraLargeIncreased: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-large-increased, 2rem)"),
+    /** Extra extra large rounded corner. */ extraExtraLarge: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-value-extra-extra-large, 3rem)")
 };
 /** Design tokens that control shape. */ const $2795e4e0258f7c7d$var$ShapeToken = {
     corner: {
-        /** Fully rounded symmetric shape. */ full: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-full, 9999px)"),
+        /** Fully rounded symmetric shape. */ full: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--md-sys-shape-corner-full, 624.9375rem)"),
         /** Extra large rounded asymmetric shape directed towards the top. */ extraLargeTop: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-extra-large-top, ${$2795e4e0258f7c7d$var$CornerValue.extraLarge} ${$2795e4e0258f7c7d$var$CornerValue.extraLarge} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.none})`),
         /** Extra large rounded symmetric shape. */ extraLarge: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-extra-large, ${$2795e4e0258f7c7d$var$CornerValue.extraLarge})`),
         /** Extra large rounded asymmetric shape directed towards the end. */ extraLargeEnd: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.extraLarge} ${$2795e4e0258f7c7d$var$CornerValue.extraLarge} ${$2795e4e0258f7c7d$var$CornerValue.none}`),
         /** Extra large rounded asymmetric shape directed towards the start. */ extraLargeStart: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`${$2795e4e0258f7c7d$var$CornerValue.extraLarge} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.extraLarge}`),
         /** Large rounded asymmetric shape directed towards the top. */ largeTop: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-large-top, ${$2795e4e0258f7c7d$var$CornerValue.large} ${$2795e4e0258f7c7d$var$CornerValue.large} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.none})`),
         /** Large rounded asymmetric shape directed towards the end. */ largeEnd: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-large-end, ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.large} ${$2795e4e0258f7c7d$var$CornerValue.large} ${$2795e4e0258f7c7d$var$CornerValue.none})`),
-        /** Large rounded asymmetric shape directed towards the start. */ largeStart: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-large-start, ${$2795e4e0258f7c7d$var$CornerValue.large} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.large})`),
+        /** Large rounded asymmetric shape directed towards the start. */ largeStart: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-large-end, ${$2795e4e0258f7c7d$var$CornerValue.large} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.large})`),
         /** Large rounded symmetric shape. */ large: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-large, ${$2795e4e0258f7c7d$var$CornerValue.large})`),
         /** Medium rounded symmetric shape. */ medium: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--md-sys-shape-corner-medium, ${$2795e4e0258f7c7d$var$CornerValue.medium})`),
         /** Medium rounded asymmetric shape directed towards the top. */ mediumTop: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`${$2795e4e0258f7c7d$var$CornerValue.medium} ${$2795e4e0258f7c7d$var$CornerValue.medium} ${$2795e4e0258f7c7d$var$CornerValue.none} ${$2795e4e0258f7c7d$var$CornerValue.none}`),
@@ -3971,8 +3761,7 @@ const $2795e4e0258f7c7d$var$CornerValue = {
     /** Design tokens that control state layer. */ state: $2795e4e0258f7c7d$var$StateToken,
     /** Design tokens that control typescale. */ typescale: $2795e4e0258f7c7d$var$TypescaleToken,
     /** Design tokens that control scrollbars. */ scrollbar: $2795e4e0258f7c7d$var$ScrollbarToken,
-    /** Design tokens that control density. */ density: $2795e4e0258f7c7d$var$DensityToken,
-    /** Design tokens that control measurement. */ measurement: $2795e4e0258f7c7d$var$MeasurementToken
+    /** Design tokens that control density. */ density: $2795e4e0258f7c7d$var$DensityToken
 };
 /**
  * Determines whether a value is a `DisabledMixin`.
@@ -3986,13 +3775,12 @@ const $2795e4e0258f7c7d$var$CornerValue = {
  * @template T The type of the base class.
  * @param {T} base The base class.
  * @param {boolean} [reflect=true] Whether the disabled property is reflected as an attribute.
- * @param {boolean} [supportsAria=true] Whether ARIA is supported.
  * @returns {Constructor<DisabledMixin> & T} A constructor that implements `DisabledMixin`.
- */ function $2795e4e0258f7c7d$export$9a986b15f53d6d10(base, reflect = true, supportsAria = true) {
+ */ function $2795e4e0258f7c7d$export$9a986b15f53d6d10(base, reflect = true) {
     class _DisabledMixin extends base {
         /** @inheritdoc */ update(changedProperties) {
             super.update(changedProperties);
-            if (changedProperties.has("disabled") && supportsAria && this.role && this.role !== "none" && this.role !== "presentation") this.ariaDisabled = this.disabled ? "true" : null;
+            if (changedProperties.has("disabled") && this.role && this.role !== "none" && this.role !== "presentation") this.ariaDisabled = this.disabled ? "true" : null;
         }
         constructor(){
             super(...arguments);
@@ -4086,7 +3874,7 @@ const $2795e4e0258f7c7d$var$_suppressedEventHandler = Symbol("_suppressedEventHa
 /**
  * Determines whether a value is a `LabelledMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `LabelledMixin`.
+ * @returns A value indicating whether `value` is a `LabelledMixin`.
  */ function $2795e4e0258f7c7d$export$a6465328056f6fec(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "labels") && $2795e4e0258f7c7d$export$6a3f3fc42130ef44(value);
 }
@@ -4119,7 +3907,7 @@ const $2795e4e0258f7c7d$var$_eventHandler = Symbol("_eventHandler");
         /** @internal */ [(_a = $2795e4e0258f7c7d$var$_eventHandler, $2795e4e0258f7c7d$export$f553cf48211bbbff)]() {
             const focusable = this.hasAttribute("tabindex");
             const disabled = $2795e4e0258f7c7d$export$8db646b38f27adce(this) && this.disabled || $2795e4e0258f7c7d$export$ef6ef51d21411889(this) && this.disabledInteractive;
-            const invalid = $2795e4e0258f7c7d$export$d3eb229ee36277a6(this) && this.touched && (this.ariaInvalid || $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "--invalid"));
+            const invalid = $2795e4e0258f7c7d$export$d3eb229ee36277a6(this) && this.touched && (this.ariaInvalid || $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "-invalid"));
             var _this_labels;
             for (const label of (_this_labels = this.labels) !== null && _this_labels !== void 0 ? _this_labels : []){
                 label.style.userSelect = focusable ? "none" : "";
@@ -4144,7 +3932,7 @@ const $2795e4e0258f7c7d$var$_eventHandler = Symbol("_eventHandler");
 /**
  * Determines whether a value is a `FormAssociatedMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `FormAssociatedMixin`.
+ * @returns A value indicating whether `value` is a `FormAssociatedMixin`.
  */ function $2795e4e0258f7c7d$export$28d2767d6d5fa3c4(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "disabled", "form", "name") && $2795e4e0258f7c7d$export$a6465328056f6fec(value) && $2795e4e0258f7c7d$export$6a3f3fc42130ef44(value);
 }
@@ -4235,7 +4023,6 @@ const $2795e4e0258f7c7d$var$_formDisabled = Symbol("_formDisabled");
     return _FormAssociatedMixin;
 }
 /** A symbol through which a "Form Associated" custom element validates its current state. */ const $2795e4e0258f7c7d$export$a22775fa5e2eebd9 = Symbol("validate");
-/** A symbol through which a "Form Associated" custom element provides default validation messages. */ const $2795e4e0258f7c7d$export$a9858d9550adf522 = Symbol("defaultValidationMessages");
 /**
  * Determines whether a value is a `ConstraintValidationMixin`.
  * @param {unknown} value The value to test.
@@ -4245,14 +4032,13 @@ const $2795e4e0258f7c7d$var$_formDisabled = Symbol("_formDisabled");
 }
 const $2795e4e0258f7c7d$var$_updateValidity = Symbol("_updateValidity");
 const $2795e4e0258f7c7d$var$_validityMessage = Symbol("_validityMessage");
-const $2795e4e0258f7c7d$var$_validationMessages = Symbol("_validationMessages");
 /**
  * Mixin to augment an element with "Form Associated" behavior that supports constraint validation.
  * @template T The type of the base class.
  * @param {T} base The base class.
  * @returns {Constructor<ConstraintValidationMixin> & T} A constructor that implements `ConstraintValidationMixin`.
  */ function $2795e4e0258f7c7d$export$c75eeb9200041a45(base) {
-    var _a;
+    var __ConstraintValidation_instances, __ConstraintValidation_getNativeMessage;
     class _ConstraintValidation extends base {
         /** Whether the element is a submittable element that is a candidate for constraint validation. */ get willValidate() {
             return this[$2795e4e0258f7c7d$export$e368aba7747330f2].willValidate;
@@ -4265,27 +4051,7 @@ const $2795e4e0258f7c7d$var$_validationMessages = Symbol("_validationMessages");
             this[$2795e4e0258f7c7d$var$_updateValidity]();
             return this[$2795e4e0258f7c7d$export$e368aba7747330f2].validationMessage;
         }
-        /** Default validation messages mapped to individual error types. */ get [(_a = $2795e4e0258f7c7d$var$_validationMessages, $2795e4e0258f7c7d$export$a9858d9550adf522)]() {
-            return {
-                valueMissing: "This field is required.",
-                typeMismatch: "The value is not in the correct format.",
-                patternMismatch: "The value does not match the required pattern.",
-                tooLong: "The value is too long.",
-                tooShort: "The value is too short.",
-                rangeUnderflow: "The value is too small.",
-                rangeOverflow: "The value is too large.",
-                stepMismatch: "The value is not a valid step.",
-                badInput: "The value is invalid.",
-                customError: "The value is invalid."
-            };
-        }
-        /** Validation messages mapped to individual error types. */ set validationMessages(value) {
-            this[$2795e4e0258f7c7d$var$_validationMessages] = value;
-        }
-        get validationMessages() {
-            return (0, $352bf379245fbc9f$export$71511d61b312f219)({}, this[$2795e4e0258f7c7d$export$a9858d9550adf522], this[$2795e4e0258f7c7d$var$_validationMessages]);
-        }
-        /** @internal */ [$2795e4e0258f7c7d$export$a22775fa5e2eebd9]() {
+        /** @internal */ [(__ConstraintValidation_instances = new WeakSet(), $2795e4e0258f7c7d$export$a22775fa5e2eebd9)]() {
             return this[$2795e4e0258f7c7d$var$_validityMessage] ? {
                 customError: true
             } : undefined;
@@ -4325,35 +4091,86 @@ const $2795e4e0258f7c7d$var$_validationMessages = Symbol("_validationMessages");
             var _this_updateLabels, _this;
             if ((0, $c7d93c12585fc7f5$export$6acf61af03e62db) || !this.isConnected) return;
             const validity = this[$2795e4e0258f7c7d$export$a22775fa5e2eebd9]();
-            const validityMessage = (validity === null || validity === void 0 ? void 0 : validity.customError) ? this[$2795e4e0258f7c7d$var$_validityMessage] || this._getValidityMessage(validity) : this._getValidityMessage(validity);
-            const invalid = !!validityMessage;
+            const invalid = validity && Object.keys(validity).some((x)=>validity[x] === true);
+            let validityMessage = (validity === null || validity === void 0 ? void 0 : validity.customError) ? this[$2795e4e0258f7c7d$var$_validityMessage] : "";
+            if (validity && !validityMessage) validityMessage = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, __ConstraintValidation_instances, "m", __ConstraintValidation_getNativeMessage).call(this, validity);
             this[$2795e4e0258f7c7d$export$e368aba7747330f2].setValidity(validity, validityMessage);
             this.ariaInvalid = invalid ? "true" : null;
-            $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "--invalid", invalid === true);
+            $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "-invalid", invalid === true);
             if ($2795e4e0258f7c7d$export$a6465328056f6fec(this)) (_this_updateLabels = (_this = this)[$2795e4e0258f7c7d$export$f553cf48211bbbff]) === null || _this_updateLabels === void 0 ? void 0 : _this_updateLabels.call(_this);
-        }
-        /** @private */ _getValidityMessage(flags) {
-            if (flags) {
-                const msgs = this.validationMessages;
-                for(const key in flags)if (flags[key]) {
-                    const msg = msgs[key];
-                    if (typeof msg === "string") return msg;
-                    if (typeof msg === "function") return msg(this);
-                }
-            }
-            return "";
         }
         constructor(){
             super(...arguments);
-            this[_a] = {};
+            __ConstraintValidation_instances.add(this);
         }
     }
-    (0, $ee430606400354b3$export$29e00dfd3077644b)([
-        (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-            type: Object
-        })
-    ], _ConstraintValidation.prototype, "validationMessages", null);
+    __ConstraintValidation_getNativeMessage = function __ConstraintValidation_getNativeMessage(flags) {
+        const input = document.createElement("input");
+        // Default to text input unless overridden
+        input.type = "text";
+        // Simulate constraints and values based on flags
+        if (flags.valueMissing) {
+            input.required = true;
+            input.value = ""; // triggers valueMissing
+        }
+        if (flags.typeMismatch) {
+            input.type = "email";
+            input.value = "not-an-email"; // triggers typeMismatch
+        }
+        if (flags.patternMismatch) {
+            input.pattern = "[0-9]{4}";
+            input.value = "abcd"; // triggers patternMismatch
+        }
+        if (flags.tooShort) {
+            input.minLength = 5;
+            input.value = "abc"; // triggers tooShort
+        }
+        if (flags.tooLong) {
+            input.maxLength = 2;
+            input.value = "abcdef"; // triggers tooLong
+        }
+        if (flags.rangeUnderflow) {
+            input.type = "number";
+            input.min = "10";
+            input.value = "5"; // triggers rangeUnderflow
+        }
+        if (flags.rangeOverflow) {
+            input.type = "number";
+            input.max = "5";
+            input.value = "10"; // triggers rangeOverflow
+        }
+        if (flags.stepMismatch) {
+            input.type = "number";
+            input.step = "2";
+            input.value = "3"; // triggers stepMismatch
+        }
+        if (flags.badInput) {
+            input.type = "number";
+            input.value = "abc"; // triggers badInput
+        }
+        input.setCustomValidity("");
+        input.checkValidity();
+        return input.validationMessage;
+    };
     return _ConstraintValidation;
+}
+/**
+ * Mixin that adds support for custom event attributes.
+ * @template T The type of base class from which to inherit.
+ * @param {T} base The base class from which to inherit.
+ * @param {string[]} types The types of event attributes.
+ * @returns {T} A class extending `base` that supports custom event attributes.
+ */ function $2795e4e0258f7c7d$export$2e969398e322bb5e(base, ...types) {
+    class _EventAttribute extends base {
+        /** @internal */ dispatchEvent(event) {
+            if (types.includes(event.type)) {
+                const eventAttribute = this.getAttribute(`on${event.type}`);
+                if (eventAttribute) new Function("e", `${eventAttribute};`).call(this, event);
+            }
+            return super.dispatchEvent(event);
+        }
+    }
+    return _EventAttribute;
 }
 const $2795e4e0258f7c7d$var$_tabindex = Symbol("_tabindex");
 /**
@@ -4621,13 +4438,12 @@ const $2795e4e0258f7c7d$var$_clickHandler = Symbol("_clickHandler");
  * Mixin to augment an element with behavior that supports functioning as a link.
  * @template T The type of the base class.
  * @param {T} base The base class.
- * @param {boolean} [disableClick=false] Whether to disable the default click handler.
  * @returns {Constructor<LinkButtonMixin>} A constructor that implements `LinkButtonMixin`.
- */ function $2795e4e0258f7c7d$export$29d11c0fe2fc51d8(base, disableClick = false) {
+ */ function $2795e4e0258f7c7d$export$29d11c0fe2fc51d8(base) {
     var __LinkButtonMixin_instances, __LinkButtonMixin_handleLinkPointerDown, __LinkButtonMixin_handleLinkFocus, __LinkButtonMixin_handleLinkBlur, _a;
     class _LinkButtonMixin extends base {
         /**
-     * Whether the `target` of the link button will be downloaded,
+     * A value indicating whether the `target` of the link button will be downloaded,
      * optionally specifying the new name of the file.
      * @default null
      */ get download() {
@@ -4643,12 +4459,12 @@ const $2795e4e0258f7c7d$var$_clickHandler = Symbol("_clickHandler");
         }
         /** @inheritdoc */ connectedCallback() {
             super.connectedCallback();
-            if (!disableClick) this.addEventListener("click", this[$2795e4e0258f7c7d$var$_clickHandler]);
+            this.addEventListener("click", this[$2795e4e0258f7c7d$var$_clickHandler]);
             if (this.hasAttribute("href") && this.role === "button") this.role = "link";
         }
         /** @inheritdoc */ disconnectedCallback() {
             super.disconnectedCallback();
-            if (!disableClick) this.removeEventListener("click", this[$2795e4e0258f7c7d$var$_clickHandler]);
+            this.removeEventListener("click", this[$2795e4e0258f7c7d$var$_clickHandler]);
         }
         /** @internal */ [(__LinkButtonMixin_instances = new WeakSet(), _a = $2795e4e0258f7c7d$var$_clickHandler, $2795e4e0258f7c7d$export$6118a8e97d251010)]() {
             const disabled = $2795e4e0258f7c7d$export$8db646b38f27adce(this) && this.disabled;
@@ -4696,9 +4512,15 @@ const $2795e4e0258f7c7d$var$_clickHandler = Symbol("_clickHandler");
         }
     }
     __LinkButtonMixin_handleLinkPointerDown = function __LinkButtonMixin_handleLinkPointerDown(e) {
-        if (e.button !== 2) // Preventing default cancel's link activation but will not cancel click.
-        e.preventDefault();
-        else e.target.removeAttribute("aria-hidden");
+        if (e.button !== 2) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            this.dispatchEvent(new MouseEvent("click", {
+                bubbles: true,
+                cancelable: true,
+                view: window
+            }));
+        } else e.target.removeAttribute("aria-hidden");
     }, __LinkButtonMixin_handleLinkFocus = function __LinkButtonMixin_handleLinkFocus(e) {
         e.target.blur();
         this.focus();
@@ -4724,7 +4546,7 @@ const $2795e4e0258f7c7d$var$_clickHandler = Symbol("_clickHandler");
 /**
  * Determines whether a value is a `ReadOnlyMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `ReadOnlyMixin`.
+ * @returns A value indicating whether `value` is a `ReadOnlyMixin`.
  */ function $2795e4e0258f7c7d$export$4204e5f5cae6a57a(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "readOnly");
 }
@@ -4732,7 +4554,7 @@ const $2795e4e0258f7c7d$var$_clickHandler = Symbol("_clickHandler");
  * Mixin to augment an element with behavior that supports a read-only state.
  * @template T The type of the base class.
  * @param {T} base The base class.
- * @param {boolean} reflect Whether the read-only state is reflected as an attribute. The default value is `true`.
+ * @param {boolean} reflect A value indicating whether the read-only state is reflected as an attribute. The default value is `true`.
  * @returns {Constructor<ReadOnlyMixin> & T} A constructor that implements `ReadOnlyMixin`.
  */ function $2795e4e0258f7c7d$export$f9d9eb730174736(base, reflect = true) {
     class _ReadOnlyMixin extends base {
@@ -4743,7 +4565,7 @@ const $2795e4e0258f7c7d$var$_clickHandler = Symbol("_clickHandler");
         constructor(){
             super(...arguments);
             /**
-       * Whether the element is read-only.
+       * A value indicating whether the element is read-only.
        * @default false
        */ this.readOnly = false;
         }
@@ -4786,7 +4608,7 @@ const $2795e4e0258f7c7d$var$_wasConnected = Symbol("_wasConnected");
 /**
  * Determines whether a value is a `RequiredMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `RequiredMixin`.
+ * @returns A value indicating whether `value` is a `RequiredMixin`.
  */ function $2795e4e0258f7c7d$export$9cd74388a5907c0e(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "required", "optional");
 }
@@ -4794,16 +4616,15 @@ const $2795e4e0258f7c7d$var$_wasConnected = Symbol("_wasConnected");
  * Mixin to augment an element with behavior that supports a required state.
  * @template T The type of the base class.
  * @param {T} base The base class.
- * @param {boolean} [supportsAria=true] Whether ARIA is supported.
  * @returns {Constructor<RequiredMixin> & T} A constructor that implements `RequiredMixin`.
- */ function $2795e4e0258f7c7d$export$1788c381af06add2(base, supportsAria = true) {
+ */ function $2795e4e0258f7c7d$export$1788c381af06add2(base) {
     class _RequiredMixin extends base {
         /** Whether a value is not required for the element. */ get optional() {
             return !this.required;
         }
         /** @inheritdoc */ update(changedProperties) {
             super.update(changedProperties);
-            if (changedProperties.has("required") && supportsAria) this.ariaRequired = `${this.required}`;
+            if (changedProperties.has("required")) this.ariaRequired = `${this.required}`;
         }
         constructor(){
             super(...arguments);
@@ -4824,7 +4645,7 @@ const $2795e4e0258f7c7d$var$_wasConnected = Symbol("_wasConnected");
 /**
  * Determines whether a value is a `RequiredConstraintValidationMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `RequiredConstraintValidationMixin`.
+ * @returns A value indicating whether `value` is a `RequiredConstraintValidationMixin`.
  */ function $2795e4e0258f7c7d$export$54d36338059db51b(value) {
     return $2795e4e0258f7c7d$export$9cd74388a5907c0e(value) && $2795e4e0258f7c7d$export$f10b21c67db60ec2(value);
 }
@@ -4866,21 +4687,17 @@ const $2795e4e0258f7c7d$var$_wasConnected = Symbol("_wasConnected");
     }
     return _RoleMixin;
 }
-/** A symbol used to define the function called to resume animation. */ const $2795e4e0258f7c7d$export$6a16bd88582773fd = Symbol("resumeAnimation");
 /**
  * Mixin to augment an element with behavior that suppresses initial animations.
  * @template T The type of the base class.
  * @param {T} base The base class.
- * @returns {Constructor<SuppressInitialAnimationMixin> & T} A constructor that implements initial animation suppression.
+ * @returns {T} A constructor that implements initial animation suppression.
  */ function $2795e4e0258f7c7d$export$7478c9754756300(base) {
     class _SuppressInitialAnimation extends base {
         connectedCallback() {
             super.connectedCallback();
-            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--no-animate");
-            this[$2795e4e0258f7c7d$export$6a16bd88582773fd]();
-        }
-        /** @internal */ [$2795e4e0258f7c7d$export$6a16bd88582773fd]() {
-            requestAnimationFrame(()=>$2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--no-animate"));
+            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-no-animate");
+            requestAnimationFrame(()=>$2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-no-animate"));
         }
     }
     return _SuppressInitialAnimation;
@@ -4888,7 +4705,7 @@ const $2795e4e0258f7c7d$var$_wasConnected = Symbol("_wasConnected");
 /**
  * Determines whether a value is a `VerticalMixin`.
  * @param {unknown} value The value to test.
- * @returns Whether `value` is a `VerticalMixin`.
+ * @returns A value indicating whether `value` is a `VerticalMixin`.
  */ function $2795e4e0258f7c7d$export$e19221ce99b6a135(value) {
     return $2795e4e0258f7c7d$export$b3cfaccc1b88e6cb(value, "vertical");
 }
@@ -4946,14 +4763,7 @@ var $2795e4e0258f7c7d$var$_ActionElementBase_clickHandler;
 }
 $2795e4e0258f7c7d$var$_ActionElementBase_clickHandler = new WeakMap();
 /** The styles of the element. */ $2795e4e0258f7c7d$export$f87b6e31e5c1d231.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t2 || ($2795e4e0258f7c7d$var$t2 = $2795e4e0258f7c7d$var$_`:host { display: contents; } ::slotted(.material-icons) { font-size: inherit !important; }`));
-/**
- * Determines whether a value is a `CollapsibleOrientation`.
- * @param {unknown} value The value to test.
- * @returns Whether `value` is a `CollapsibleOrientation`.
- */ function $2795e4e0258f7c7d$export$bac15b66c2c4213b(value) {
-    return value === "vertical" || value === "horizontal" || value === "both";
-}
-/* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */ var $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_slotChanged, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_applyOrientation, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_handleSlotChange, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_autoSize, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_actualSize;
+/* eslint-disable @typescript-eslint/no-unsafe-declaration-merging */ var $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_slotChanged, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_handleSlotChange, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_autoSize, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_actualSize;
 /**
  * A container used to expand and collapse content.
  *
@@ -4969,28 +4779,17 @@ $2795e4e0258f7c7d$var$_ActionElementBase_clickHandler = new WeakMap();
  * @slot - Renders the collapsible content.
  *
  * @attr open - Whether content is visible.
- * @attr orientation - Orientation of collapsible content.
- * @attr no-animate - Whether to disable animation.
  *
- * @fires opening - Dispatched when the collapsible begins to open.
- * @fires opened - Dispatched when the collapsible has opened.
- * @fires closing - Dispatched when the collapsible begins to close.
- * @fires closed - Dispatched when the collapsible has closed.
+ * @fires opening - Emitted when the collapsible begins to open.
+ * @fires opened - Emitted when the collapsible has opened.
+ * @fires closing - Emitted when the collapsible begins to close.
+ * @fires closed - Emitted when the collapsible has closed.
  *
  * @cssprop --m3e-collapsible-animation-duration - The duration of the expand / collapse animation.
- */ let $2795e4e0258f7c7d$export$5dbbfb77a67b0a06 = class M3eCollapsibleElement extends $2795e4e0258f7c7d$export$282c9fa792fbac93((0, $08f2bff00ea64ee4$export$3f2f9f5909897157)) {
-    /** @inheritdoc */ connectedCallback() {
-        super.connectedCallback();
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_applyOrientation).call(this);
-    }
-    /** @inheritdoc */ willUpdate(_changedProperties) {
-        super.willUpdate(_changedProperties);
-        if (_changedProperties.has("orientation")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_applyOrientation).call(this);
-    }
+ */ let $2795e4e0258f7c7d$export$5dbbfb77a67b0a06 = class M3eCollapsibleElement extends $2795e4e0258f7c7d$export$2e969398e322bb5e($2795e4e0258f7c7d$export$282c9fa792fbac93((0, $08f2bff00ea64ee4$export$3f2f9f5909897157)), "opening", "opened", "closing", "closed") {
     /** @inheritdoc */ update(changedProperties) {
         super.update(changedProperties);
-        const noAnimate = this.noAnimate || changedProperties.has("orientation") && !changedProperties.has("open");
-        $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--no-animate");
+        $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-no-animate");
         if (!(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_slotChanged, "f")) {
             if (this.open) {
                 (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened, true, "f");
@@ -5002,45 +4801,45 @@ $2795e4e0258f7c7d$var$_ActionElementBase_clickHandler = new WeakMap();
         this.toggleAttribute("inert", !this.open);
         if (this.open) {
             (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened, true, "f");
-            if (!(noAnimate || $2795e4e0258f7c7d$export$ff7706047246b98b())) {
+            if (!$2795e4e0258f7c7d$export$ff7706047246b98b()) {
                 (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_autoSize).call(this);
-                $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "--overflows", this.orientation === "vertical" ? this.clientHeight < this.scrollHeight : this.orientation === "horizontal" ? this.clientWidth < this.scrollWidth : this.clientHeight < this.scrollHeight || this.clientWidth < this.scrollWidth);
+                $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "-overflows", this.clientHeight < this.scrollHeight);
                 (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize).call(this);
             }
-            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--closing");
-            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--opening");
+            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-closing");
+            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-opening");
             this.dispatchEvent(new Event("opening"));
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize).call(this);
-            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--no-animate");
+            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-no-animate");
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_actualSize).call(this);
-            if (noAnimate || $2795e4e0258f7c7d$export$ff7706047246b98b()) {
+            if ($2795e4e0258f7c7d$export$ff7706047246b98b()) {
                 (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_autoSize).call(this);
-                $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--opening");
+                $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-opening");
                 this.dispatchEvent(new Event("opened"));
             } else this.addEventListener("transitionend", ()=>{
                 if (this.open) {
                     (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_autoSize).call(this);
-                    $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--opening");
+                    $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-opening");
                     this.dispatchEvent(new Event("opened"));
                 }
             }, {
                 once: true
             });
         } else {
-            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--opening");
-            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--closing");
+            $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-opening");
+            $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-closing");
             this.dispatchEvent(new Event("closing"));
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_actualSize).call(this);
-            if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened, "f")) $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--no-animate");
-            if (noAnimate || $2795e4e0258f7c7d$export$ff7706047246b98b()) {
+            if ((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened, "f")) $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-no-animate");
+            if ($2795e4e0258f7c7d$export$ff7706047246b98b()) {
                 (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize).call(this);
-                $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--closing");
+                $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-closing");
                 this.dispatchEvent(new Event("closed"));
             } else requestAnimationFrame(()=>{
                 (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize).call(this);
                 this.addEventListener("transitionend", ()=>{
                     if (!this.open) {
-                        $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--closing");
+                        $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-closing");
                         this.dispatchEvent(new Event("closed"));
                     }
                 }, {
@@ -5061,87 +4860,30 @@ $2795e4e0258f7c7d$var$_ActionElementBase_clickHandler = new WeakMap();
      * Whether content is visible.
      * @default false
      */ this.open = false;
-        /**
-     * Orientation of collapsible content.
-     * @default "vertical"
-     */ this.orientation = "vertical";
-        /**
-     * Whether to disable animation.
-     * @default false
-     */ this.noAnimate = false;
     }
 };
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_slotChanged = new WeakMap();
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_hasOpened = new WeakMap();
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_instances = new WeakSet();
-$2795e4e0258f7c7d$var$_M3eCollapsibleElement_applyOrientation = function _M3eCollapsibleElement_applyOrientation() {
-    if (!$2795e4e0258f7c7d$export$bac15b66c2c4213b(this.orientation)) this.orientation = "horizontal";
-    $2795e4e0258f7c7d$export$14685f959036e909(this, this.orientation, "both", "horizontal", "vertical");
-};
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_handleSlotChange = function _M3eCollapsibleElement_handleSlotChange() {
     (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_M3eCollapsibleElement_slotChanged, true, "f");
 };
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_autoSize = function _M3eCollapsibleElement_autoSize() {
-    switch(this.orientation){
-        case "vertical":
-            this.style.height = "auto";
-            break;
-        case "horizontal":
-            this.style.width = "auto";
-            break;
-        case "both":
-            this.style.height = this.style.width = "auto";
-            break;
-    }
+    this.style.height = "auto";
 };
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_clearSize = function _M3eCollapsibleElement_clearSize() {
-    switch(this.orientation){
-        case "vertical":
-            this.style.height = "";
-            break;
-        case "horizontal":
-            this.style.width = "";
-            break;
-        case "both":
-            this.style.height = this.style.width = "";
-            break;
-    }
+    this.style.height = "";
 };
 $2795e4e0258f7c7d$var$_M3eCollapsibleElement_actualSize = function _M3eCollapsibleElement_actualSize() {
-    switch(this.orientation){
-        case "vertical":
-            this.style.height = `${this.scrollHeight}px`;
-            break;
-        case "horizontal":
-            this.style.width = `${this.scrollWidth}px`;
-            break;
-        case "both":
-            this.style.height = `${this.scrollHeight}px`;
-            this.style.width = `${this.scrollWidth}px`;
-            break;
-    }
+    this.style.height = `${this.scrollHeight}px`;
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$5dbbfb77a67b0a06.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t4 || ($2795e4e0258f7c7d$var$t4 = $2795e4e0258f7c7d$var$_`:host { display: block; overflow: hidden; } :host([hidden]) { display: none; } :host(:is(:state(--vertical), :--vertical)) { height: 0px; transition: ${0}; } :host(:is(:state(--horizontal), :--horizontal)) { width: 0px; transition: ${0}; } :host([orientation="both"]) { height: 0px; width: 0px; transition: ${0}; } :host(:not(:is(:state(--closing), :--closing)):not([open])) { visibility: hidden; } :host(:is(:state(--vertical), :--vertical):not([open])) { min-height: unset !important; padding-top: 0px !important; padding-bottom: 0px !important; } :host(:is(:state(--horizontal), :--horizontal):not([open])) { min-width: unset !important; padding-left: 0px !important; padding-right: 0px !important; } :host([orientation="both"]:not([open])) { min-height: unset !important; min-width: unset !important; padding: 0px !important; } :host([no-animate]), :host(:is(:state(--no-animate), :--no-animate)) { transition-duration: 0ms; } :host(:is(:state(--vertical), :--vertical):is(:state(--opening), :--opening)), :host(:is(:state(--vertical), :--vertical):is(:state(--closing), :--closing)) { overflow-y: hidden !important; } :host(:is(:state(--horizontal), :--horizontal):is(:state(--opening), :--opening)), :host(:is(:state(--horizontal), :--horizontal):is(:state(--closing), :--closing)) { overflow-x: hidden !important; } :host([orientation="both"]:is(:state(--opening), :--opening)), :host([orientation="both"]:is(:state(--closing), :--closing)) { overflow-y: hidden !important; overflow-x: hidden !important; } :host(:is(:state(--overflows), :--overflows)) { scrollbar-gutter: stable; } ::slotted(*) { --m3e-collapsible-animation-duration: initial; } @media (prefers-reduced-motion) { :host { transition: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`visibility var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
+/** The styles of the element. */ $2795e4e0258f7c7d$export$5dbbfb77a67b0a06.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t4 || ($2795e4e0258f7c7d$var$t4 = $2795e4e0258f7c7d$var$_`:host { display: block; height: 0px; overflow: hidden; transition: ${0}; } :host(:not(:state(-closing)):not([open])) { visibility: hidden; } :host(:not([open])) { min-height: unset !important; padding-top: 0px !important; padding-bottom: 0px !important; } :host(:state(-no-animate)) { transition-duration: 0ms; } :host(:state(-opening)), :host(:state(-closing)) { overflow-y: hidden !important; } :host(:state(-overflows)) { scrollbar-gutter: stable; } ::slotted(*) { --m3e-collapsible-animation-duration: initial; } @media (prefers-reduced-motion) { :host { transition: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`visibility var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
           ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
         height var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
           ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
         padding-top var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
           ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
         padding-bottom var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`visibility var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
-        width var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
-        padding-left var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
-        padding-right var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`visibility var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
-        width var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
-        height var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
-          ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
-        padding var(--m3e-collapsible-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})
           ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard}`));
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
@@ -5149,29 +4891,9 @@ $2795e4e0258f7c7d$var$_M3eCollapsibleElement_actualSize = function _M3eCollapsib
         reflect: true
     })
 ], $2795e4e0258f7c7d$export$5dbbfb77a67b0a06.prototype, "open", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        reflect: true,
-        useDefault: true
-    })
-], $2795e4e0258f7c7d$export$5dbbfb77a67b0a06.prototype, "orientation", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        attribute: "no-animate",
-        type: Boolean,
-        reflect: true
-    })
-], $2795e4e0258f7c7d$export$5dbbfb77a67b0a06.prototype, "noAnimate", void 0);
 $2795e4e0258f7c7d$export$5dbbfb77a67b0a06 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-collapsible")
 ], $2795e4e0258f7c7d$export$5dbbfb77a67b0a06);
-/**
- * Determines whether a value is an `ElevationLevel`.
- * @param {unknown} value The value to test.
- * @returns Whether `value` is an `ElevationLevel`.
- */ function $2795e4e0258f7c7d$export$43d4ac3c28272df5(value) {
-    return value === 0 || value === 1 || value === 2 || value === 3 || value === 4 || value === 5;
-}
 /**
  * Component design tokens that control the `M3eElevationElement`.
  * @internal
@@ -5261,10 +4983,6 @@ var $2795e4e0258f7c7d$var$_M3eElevationElement_instances, $2795e4e0258f7c7d$var$
         (_this__shadow2 = this._shadow) === null || _this__shadow2 === void 0 ? void 0 : _this__shadow2.classList.toggle("pressed", false);
         (_this__shadow3 = this._shadow) === null || _this__shadow3 === void 0 ? void 0 : _this__shadow3.classList.toggle("resting", false);
     }
-    /** @inheritdoc */ willUpdate(_changedProperties) {
-        super.willUpdate(_changedProperties);
-        if (_changedProperties.has("level") && this.level !== null && !$2795e4e0258f7c7d$export$43d4ac3c28272df5(this.level)) this.level = null;
-    }
     /** @inheritdoc */ updated(_changedProperties) {
         super.updated(_changedProperties);
         if (_changedProperties.has("disabled") && this.disabled) {
@@ -5322,7 +5040,7 @@ $2795e4e0258f7c7d$var$_M3eElevationElement_handlePressedChange = function _M3eEl
     var _this__shadow;
     if (!this.disabled) (_this__shadow = this._shadow) === null || _this__shadow === void 0 ? void 0 : _this__shadow.classList.toggle("pressed", pressed);
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$b8d84cf1103e360e.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t6 || ($2795e4e0258f7c7d$var$t6 = $2795e4e0258f7c7d$var$_`:host { display: block; } :host([hidden]) { display: none; } :host, .shadow { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; } .shadow.resting, .shadow.focus, .shadow.pressed { will-change: box-shadow; transition: ${0}; } .shadow.hover { will-change: box-shadow; transition: ${0}; } .shadow { box-shadow: ${0}; } .shadow.focus { box-shadow: ${0}; } .shadow.hover { box-shadow: ${0}; } .shadow.pressed { box-shadow: ${0}; } :host([level="0"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="1"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="2"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="3"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="4"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="5"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level]) .shadow { --m3e-elevation-focus-level: ${0}; --m3e-elevation-pressed-level: ${0}; } @media (prefers-reduced-motion) { .shadow.resting, .shadow.pressed, .shadow.focus, .shadow.hover { transition: none; } } @media (forced-colors: active) { .shadow { display: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`box-shadow ${$2795e4e0258f7c7d$var$ElevationToken.settleDuration} ${$2795e4e0258f7c7d$var$ElevationToken.settleEasing};`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`box-shadow ${$2795e4e0258f7c7d$var$ElevationToken.liftDuration} ${$2795e4e0258f7c7d$var$ElevationToken.liftEasing};`), $2795e4e0258f7c7d$var$ElevationToken.level, $2795e4e0258f7c7d$var$ElevationToken.focusLevel, $2795e4e0258f7c7d$var$ElevationToken.hoverLevel, $2795e4e0258f7c7d$var$ElevationToken.pressedLevel, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level0, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level1, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level1, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level2, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level2, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level3, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level3, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level4, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level4, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level5, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level5, $2795e4e0258f7c7d$var$ElevationToken.level, $2795e4e0258f7c7d$var$ElevationToken.level, $2795e4e0258f7c7d$var$ElevationToken.level);
+/** The styles of the element. */ $2795e4e0258f7c7d$export$b8d84cf1103e360e.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t6 || ($2795e4e0258f7c7d$var$t6 = $2795e4e0258f7c7d$var$_`:host { display: block; } :host, .shadow { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; } .shadow.resting, .shadow.focus, .shadow.pressed { will-change: box-shadow; transition: ${0}; } .shadow.hover { will-change: box-shadow; transition: ${0}; } .shadow { box-shadow: ${0}; } .shadow.focus { box-shadow: ${0}; } .shadow.hover { box-shadow: ${0}; } .shadow.pressed { box-shadow: ${0}; } :host([level="0"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="1"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="2"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="3"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="4"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level="5"]) .shadow { --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; } :host([level]) .shadow { --m3e-elevation-focus-level: ${0}; --m3e-elevation-pressed-level: ${0}; } @media (prefers-reduced-motion) { .shadow.resting, .shadow.pressed, .shadow.focus, .shadow.hover { transition: none; } } @media (forced-colors: active) { .shadow { display: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`box-shadow ${$2795e4e0258f7c7d$var$ElevationToken.settleDuration} ${$2795e4e0258f7c7d$var$ElevationToken.settleEasing};`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`box-shadow ${$2795e4e0258f7c7d$var$ElevationToken.liftDuration} ${$2795e4e0258f7c7d$var$ElevationToken.liftEasing};`), $2795e4e0258f7c7d$var$ElevationToken.level, $2795e4e0258f7c7d$var$ElevationToken.focusLevel, $2795e4e0258f7c7d$var$ElevationToken.hoverLevel, $2795e4e0258f7c7d$var$ElevationToken.pressedLevel, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level0, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level1, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level1, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level2, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level2, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level3, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level3, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level4, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level4, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level5, $2795e4e0258f7c7d$export$b6ce77d07cd22443.elevation.level5, $2795e4e0258f7c7d$var$ElevationToken.level, $2795e4e0258f7c7d$var$ElevationToken.level, $2795e4e0258f7c7d$var$ElevationToken.level);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $f34c39adfc319163$export$2fa187e846a241c4)(".shadow")
 ], $2795e4e0258f7c7d$export$b8d84cf1103e360e.prototype, "_shadow", void 0);
@@ -5335,8 +5053,7 @@ $2795e4e0258f7c7d$var$_M3eElevationElement_handlePressedChange = function _M3eEl
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
         type: Number,
-        reflect: true,
-        useDefault: true
+        reflect: true
     })
 ], $2795e4e0258f7c7d$export$b8d84cf1103e360e.prototype, "level", void 0);
 $2795e4e0258f7c7d$export$b8d84cf1103e360e = (0, $ee430606400354b3$export$29e00dfd3077644b)([
@@ -5449,7 +5166,7 @@ $2795e4e0258f7c7d$var$_M3eFocusRingElement_handleFocusChange = function _M3eFocu
         else this.hide();
     }
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$961832a2da773570.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t8 || ($2795e4e0258f7c7d$var$t8 = $2795e4e0258f7c7d$var$_`:host { display: block; position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; outline: none; } :host([hidden]) { display: none; } .outline { contain: layout style; position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; z-index: 1; outline-color: ${0}; outline-width: ${0}; visibility: ${0}; } .outline.visible { outline-style: solid; } :host(:not([inward])) .outline { outline-offset: ${0}; } :host([inward]) .outline { outline-offset: calc(${0} - ${0}); } :host(:not([inward])) .outline.visible { animation: grow-shrink ${0}; } :host([inward]) .outline.visible { animation: shrink-grow ${0}; } @keyframes grow-shrink { 50% { outline-width: calc(${0} * ${0}); } } @keyframes shrink-grow { 50% { outline-offset: calc( ${0} - calc(${0} * ${0}) ); outline-width: calc(${0} * ${0}); } } @media (prefers-reduced-motion) { :host(:not([inward])) .outline.visible, :host([inward]) .outline.visible { animation: none; } } @media (forced-colors: active) { .outline { outline-color: Highlight; } }`), $2795e4e0258f7c7d$var$FocusRingToken.color, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.visibility, $2795e4e0258f7c7d$var$FocusRingToken.outwardOffset, $2795e4e0258f7c7d$var$FocusRingToken.inwardOffset, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.duration, $2795e4e0258f7c7d$var$FocusRingToken.duration, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor, $2795e4e0258f7c7d$var$FocusRingToken.inwardOffset, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor);
+/** The styles of the element. */ $2795e4e0258f7c7d$export$961832a2da773570.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t8 || ($2795e4e0258f7c7d$var$t8 = $2795e4e0258f7c7d$var$_`:host { display: block; position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; outline: none; } .outline { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; z-index: 1; outline-color: ${0}; outline-width: ${0}; visibility: ${0}; } .outline.visible { outline-style: solid; } :host(:not([inward])) .outline { outline-offset: ${0}; } :host([inward]) .outline { outline-offset: calc(${0} - ${0}); } :host(:not([inward])) .outline.visible { animation: grow-shrink ${0}; } :host([inward]) .outline.visible { animation: shrink-grow ${0}; } @keyframes grow-shrink { 50% { outline-width: calc(${0} * ${0}); } } @keyframes shrink-grow { 50% { outline-offset: calc( ${0} - calc(${0} * ${0}) ); outline-width: calc(${0} * ${0}); } } @media (prefers-reduced-motion) { :host(:not([inward])) .outline.visible, :host([inward]) .outline.visible { animation: none; } } @media (forced-colors: active) { .outline { outline-color: Highlight; } }`), $2795e4e0258f7c7d$var$FocusRingToken.color, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.visibility, $2795e4e0258f7c7d$var$FocusRingToken.outwardOffset, $2795e4e0258f7c7d$var$FocusRingToken.inwardOffset, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.duration, $2795e4e0258f7c7d$var$FocusRingToken.duration, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor, $2795e4e0258f7c7d$var$FocusRingToken.inwardOffset, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $f34c39adfc319163$export$2fa187e846a241c4)(".outline")
 ], $2795e4e0258f7c7d$export$961832a2da773570.prototype, "_outline", void 0);
@@ -5483,9 +5200,9 @@ $2795e4e0258f7c7d$export$961832a2da773570 = (0, $ee430606400354b3$export$29e00df
  *
  * @tag m3e-pseudo-checkbox
  *
- * @attr checked - Whether the element is checked.
- * @attr disabled - Whether the element is disabled.
- * @attr indeterminate - Whether the element's checked state is indeterminate.
+ * @attr checked - A value indicating whether the element is checked.
+ * @attr disabled - A value indicating whether the element is disabled.
+ * @attr indeterminate - A value indicating whether the element's checked state is indeterminate.
  *
  * @cssprop --m3e-checkbox-icon-size - Size of the checkbox icon.
  * @cssprop --m3e-checkbox-container-shape - Border radius of the checkbox container.
@@ -5510,7 +5227,7 @@ $2795e4e0258f7c7d$export$961832a2da773570 = (0, $ee430606400354b3$export$29e00df
         return 0, $5e4f263f2dad39fc$export$45b790e32b2810ee;
     }
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$dc19991764abe2ea.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t11 || ($2795e4e0258f7c7d$var$t11 = $2795e4e0258f7c7d$var$_`:host { display: inline-block; vertical-align: middle; width: var(--m3e-checkbox-icon-size, 18px); height: var(--m3e-checkbox-icon-size, 18px); border-radius: var(--m3e-checkbox-container-shape, 2px); box-sizing: border-box; flex: none; contain: layout style paint; line-height: 0; } :host([hidden]) { display: none; } :host(:not([checked]):not([indeterminate])) { border-width: var(--m3e-checkbox-unselected-outline-thickness, 2px); border-style: solid; } :host(:not([disabled])[checked]), :host(:not([disabled])[indeterminate]) { background-color: var(--m3e-checkbox-selected-container-color, ${0}); color: var(--m3e-checkbox-selected-icon-color, ${0}); } :host(:not([disabled]):not([checked]):not([indeterminate])) { border-color: var(--m3e-checkbox-unselected-outline-color, ${0}); } :host([disabled]:not([checked]):not([indeterminate])) { border-color: color-mix( in srgb, var(--m3e-checkbox-unselected-disabled-outline-color, ${0}) var(--m3e-checkbox-unselected-disabled-outline-opacity, 38%), transparent ); } :host([disabled][checked]), :host([disabled][indeterminate]) { background-color: color-mix( in srgb, var(--m3e-checkbox-selected-disabled-container-color, ${0}) var(--m3e-checkbox-selected-disabled-container-opacity, 38%), transparent ); color: color-mix( in srgb, var(--m3e-checkbox-selected-disabled-icon-color, ${0}) var(--m3e-checkbox-selected-disabled-icon-opacity, 100%), transparent ); } svg { pointer-events: none; } @media (forced-colors: active) { :host(:not([disabled])[checked]), :host(:not([disabled])[indeterminate]) { border-color: Highlight; background-color: Highlight; color: HighlightText; } :host(:not([disabled]):not([checked]):not([indeterminate])) { border-color: CanvasText; background: Canvas; } :host([disabled]:not([checked]):not([indeterminate])) { border-color: GrayText; background-color: Canvas; } :host([disabled][checked]), :host([disabled][indeterminate]) { background-color: GrayText; color: Canvas; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.primary, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onPrimary, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurfaceVariant, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.surface);
+/** The styles of the element. */ $2795e4e0258f7c7d$export$dc19991764abe2ea.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t11 || ($2795e4e0258f7c7d$var$t11 = $2795e4e0258f7c7d$var$_`:host { display: inline-block; vertical-align: middle; width: var(--m3e-checkbox-icon-size, 1.125rem); height: var(--m3e-checkbox-icon-size, 1.125rem); border-radius: var(--m3e-checkbox-container-shape, 2px); box-sizing: border-box; flex: none; } :host(:not([checked]):not([indeterminate])) { border-width: var(--m3e-checkbox-unselected-outline-thickness, 2px); border-style: solid; } :host(:not([disabled])[checked]), :host(:not([disabled])[indeterminate]) { background-color: var(--m3e-checkbox-selected-container-color, ${0}); color: var(--m3e-checkbox-selected-icon-color, ${0}); } :host(:not([disabled]):not([checked]):not([indeterminate])) { border-color: var(--m3e-checkbox-unselected-outline-color, ${0}); } :host([disabled]:not([checked]):not([indeterminate])) { border-color: color-mix( in srgb, var(--m3e-checkbox-unselected-disabled-outline-color, ${0}) var(--m3e-checkbox-unselected-disabled-outline-opacity, 38%), transparent ); } :host([disabled][checked]), :host([disabled][indeterminate]) { background-color: color-mix( in srgb, var(--m3e-checkbox-selected-disabled-container-color, ${0}) var(--m3e-checkbox-selected-disabled-container-opacity, 38%), transparent ); color: color-mix( in srgb, var(--m3e-checkbox-selected-disabled-icon-color, ${0}) var(--m3e-checkbox-selected-disabled-icon-opacity, 100%), transparent ); } svg { pointer-events: none; } @media (forced-colors: active) { :host(:not([disabled])[checked]), :host(:not([disabled])[indeterminate]) { border-color: Highlight; background-color: Highlight; color: HighlightText; } :host(:not([disabled]):not([checked]):not([indeterminate])) { border-color: CanvasText; background: Canvas; } :host([disabled]:not([checked]):not([indeterminate])) { border-color: GrayText; background-color: Canvas; } :host([disabled][checked]), :host([disabled][indeterminate]) { background-color: GrayText; color: Canvas; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.primary, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onPrimary, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurfaceVariant, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.surface);
 $2795e4e0258f7c7d$export$dc19991764abe2ea = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-pseudo-checkbox")
 ], $2795e4e0258f7c7d$export$dc19991764abe2ea);
@@ -5529,8 +5246,8 @@ $2795e4e0258f7c7d$export$dc19991764abe2ea = (0, $ee430606400354b3$export$29e00df
  *
  * @tag m3e-pseudo-radio
  *
- * @attr checked - Whether the element is checked.
- * @attr disabled - Whether the element is disabled.
+ * @attr checked - A value indicating whether the element is checked.
+ * @attr disabled - A value indicating whether the element is disabled.
  *
  * @cssprop --m3e-radio-icon-size - Size of the radio icon.
  * @cssprop --m3e-radio-unselected-icon-color - Color of the unselected radio icon.
@@ -5545,7 +5262,7 @@ $2795e4e0258f7c7d$export$dc19991764abe2ea = (0, $ee430606400354b3$export$29e00df
         return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t12 || ($2795e4e0258f7c7d$var$t12 = $2795e4e0258f7c7d$var$_`<svg class="icon" viewBox="0 0 20 20"><mask id="cutout2"><rect width="100%" height="100%" fill="white"></rect><circle cx="10" cy="10" r="8" fill="black"></circle></mask><circle class="outer circle" cx="10" cy="10" r="10" mask="url(#cutout2)"></circle><circle class="inner circle" cx="10" cy="10" r="5"></circle></svg>`));
     }
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$75c468e60a2d8343.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t13 || ($2795e4e0258f7c7d$var$t13 = $2795e4e0258f7c7d$var$_`:host { display: inline-block; vertical-align: middle; box-sizing: border-box; width: var(--m3e-radio-icon-size, 20px); height: var(--m3e-radio-icon-size, 20px); flex: none; contain: layout style paint; line-height: 0; } :host([hidden]) { display: none; } .circle { fill: currentColor; } :host(:not([checked])) .circle.inner { opacity: 0; } :host(:not([checked])) { color: var(--m3e-radio-unselected-icon-color, ${0}); } :host([checked]) { color: var(--m3e-radio-selected-icon-color, ${0}); } :host([disabled]) { color: color-mix(in srgb, var(--m3e-radio-disabled-icon-color, ${0}) 38%, transparent); } @media (forced-colors: active) { :host { border-radius: 50%; } :host(:not([checked])) { color: CanvasText; background-color: Canvas; } :host([checked]) { color: HighlightText; background-color: Highlight; } :host([disabled]) { color: GrayText; background-color: Canvas; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurfaceVariant, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.primary, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface);
+/** The styles of the element. */ $2795e4e0258f7c7d$export$75c468e60a2d8343.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t13 || ($2795e4e0258f7c7d$var$t13 = $2795e4e0258f7c7d$var$_`:host { display: inline-block; vertical-align: middle; box-sizing: border-box; width: var(--m3e-radio-icon-size, 1.25rem); height: var(--m3e-radio-icon-size, 1.25rem); flex: none; } .circle { fill: currentColor; } :host(:not([checked])) .circle.inner { opacity: 0; } :host(:not([checked])) { color: var(--m3e-radio-unselected-icon-color, ${0}); } :host([checked]) { color: var(--m3e-radio-selected-icon-color, ${0}); } :host([disabled]) { color: color-mix(in srgb, var(--m3e-radio-disabled-icon-color, ${0}) 38%, transparent); } @media (forced-colors: active) { :host { border-radius: 50%; } :host(:not([checked])) { color: CanvasText; background-color: Canvas; } :host([checked]) { color: HighlightText; background-color: Highlight; } :host([disabled]) { color: GrayText; background-color: Canvas; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurfaceVariant, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.primary, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface);
 $2795e4e0258f7c7d$export$75c468e60a2d8343 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-pseudo-radio")
 ], $2795e4e0258f7c7d$export$75c468e60a2d8343);
@@ -5555,10 +5272,11 @@ $2795e4e0258f7c7d$export$75c468e60a2d8343 = (0, $ee430606400354b3$export$29e00df
  */ const $2795e4e0258f7c7d$var$RippleToken = {
     color: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-color, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface})`),
     opacity: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-opacity, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.state.pressedStateLayerOpacity})`),
-    enterDuration: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-enter-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.long1})`),
-    exitDuration: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-exit-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium3})`)
+    enterDuration: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-enter-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.long4})`),
+    exitDuration: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-exit-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.short2})`),
+    scaleFactor: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-ripple-scale-factor, 2.5)`)
 };
-var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, $2795e4e0258f7c7d$var$_M3eRippleElement_pressedController, $2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple, $2795e4e0258f7c7d$var$_M3eRippleElement_handleAnimationEnd, $2795e4e0258f7c7d$var$_M3eRippleElement_handlePressedChange;
+var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, $2795e4e0258f7c7d$var$_M3eRippleElement_pressedController, $2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple, $2795e4e0258f7c7d$var$_M3eRippleElement_handleAnimationEnd, $2795e4e0258f7c7d$var$_M3eRippleElement_handlePressedChange;
 /**
  * Connects user input to screen reactions using ripples.
  *
@@ -5596,9 +5314,11 @@ var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3
  * @cssprop --m3e-ripple-enter-duration - The duration for the enter animation (expansion from point of contact).
  * @cssprop --m3e-ripple-exit-duration - The duration for the exit animation (fade-out).
  * @cssprop --m3e-ripple-opacity - The opacity of the ripple.
+ * @cssprop --m3e-ripple-scale-factor - The factor by which to scale the ripple.
+ * @cssprop --m3e-ripple-shape - The shape of the ripple.
  */ let $2795e4e0258f7c7d$export$4ab7a510e6d61011 = class M3eRippleElement extends $2795e4e0258f7c7d$export$ccf21c713b2bbcbb($2795e4e0258f7c7d$export$46919bad18fb2f76((0, $08f2bff00ea64ee4$export$3f2f9f5909897157), "none")) {
     /** Whether the ripple is currently visible to the user. */ get visible() {
-        return (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f").size > 0;
+        return (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f") !== null;
     }
     /**
    * Launches a manual ripple.
@@ -5606,6 +5326,8 @@ var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3
    * @param {number} y The y-coordinate, relative to the viewport, at which to present the ripple.
    * @param {boolean} [persistent=false] Whether the ripple will persist until hidden.
    */ show(x, y, persistent = false) {
+        var _this_shadowRoot;
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple).call(this);
         const bounds = this.getBoundingClientRect();
         if (this.centered) {
             x = bounds.left + bounds.width / 2;
@@ -5619,30 +5341,24 @@ var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3
         }
         const offsetX = x - bounds.left;
         const offsetY = y - bounds.top;
-        const ripple = document.createElement("div");
-        ripple.classList.add("ripple");
-        if (persistent) ripple.classList.add("persistent");
-        ripple.style.left = `${offsetX - radius}px`;
-        ripple.style.top = `${offsetY - radius}px`;
-        ripple.style.width = `${radius * 2}px`;
-        ripple.style.height = `${radius * 2}px`;
-        ripple.addEventListener("animationend", ()=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eRippleElement_handleAnimationEnd).call(this, ripple, persistent), {
+        (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, document.createElement("div"), "f");
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").classList.add("ripple");
+        if (persistent) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").classList.add("persistent");
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").style.left = `${offsetX - radius}px`;
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").style.top = `${offsetY - radius}px`;
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").style.width = `${radius * 2}px`;
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").style.height = `${radius * 2}px`;
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").addEventListener("animationend", ()=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eRippleElement_handleAnimationEnd).call(this, persistent), {
             once: true
         });
-        ripple.addEventListener("transitionend", (e)=>{
-            if (e.propertyName === "opacity") (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple).call(this, ripple);
-        }, {
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f").addEventListener("transitionend", ()=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple).call(this), {
             once: true
         });
-        if (!this.shadowRoot) {
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f").delete(ripple);
-            return;
-        }
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f").add(ripple);
-        this.shadowRoot.appendChild(ripple);
+        (_this_shadowRoot = this.shadowRoot) === null || _this_shadowRoot === void 0 ? void 0 : _this_shadowRoot.appendChild((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f"));
     }
     /** Manually hides the ripple. */ hide() {
-        for (const ripple of (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f"))ripple.classList.add("exit");
+        var __classPrivateFieldGet1;
+        (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.classList.add("exit");
     }
     /** @inheritdoc */ attach(control) {
         super.attach(control);
@@ -5667,10 +5383,10 @@ var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3
     constructor(){
         super(...arguments);
         $2795e4e0258f7c7d$var$_M3eRippleElement_instances.add(this);
-        /** @private */ $2795e4e0258f7c7d$var$_M3eRippleElement_ripples.set(this, new Set());
+        /** @private */ $2795e4e0258f7c7d$var$_M3eRippleElement_ripple.set(this, null);
         /** @private */ $2795e4e0258f7c7d$var$_M3eRippleElement_pressedController.set(this, new $2795e4e0258f7c7d$export$1351ab2eef382c23(this, {
             target: null,
-            minPressedDuration: 0,
+            minPressedDuration: 150,
             isPressedKey: (key)=>key === " ",
             callback: (pressed, { x: x, y: y })=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_instances, "m", $2795e4e0258f7c7d$var$_M3eRippleElement_handlePressedChange).call(this, pressed, x, y)
         }));
@@ -5694,21 +5410,18 @@ var $2795e4e0258f7c7d$var$_M3eRippleElement_instances, $2795e4e0258f7c7d$var$_M3
      */ this.radius = null;
     }
 };
-$2795e4e0258f7c7d$var$_M3eRippleElement_ripples = new WeakMap();
+$2795e4e0258f7c7d$var$_M3eRippleElement_ripple = new WeakMap();
 $2795e4e0258f7c7d$var$_M3eRippleElement_pressedController = new WeakMap();
 $2795e4e0258f7c7d$var$_M3eRippleElement_instances = new WeakSet();
-$2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple = function _M3eRippleElement_destroyRipple(ripple) {
-    if (ripple) {
-        ripple.remove();
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f").delete(ripple);
-    } else {
-        for (const r of (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f"))r.remove();
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripples, "f").clear();
-    }
+$2795e4e0258f7c7d$var$_M3eRippleElement_destroyRipple = function _M3eRippleElement_destroyRipple() {
+    var __classPrivateFieldGet1;
+    (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.remove();
+    (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, null, "f");
 };
-$2795e4e0258f7c7d$var$_M3eRippleElement_handleAnimationEnd = function _M3eRippleElement_handleAnimationEnd(ripple, persistent) {
-    if (persistent) ripple.classList.add("pressed");
-    else ripple.classList.add("exit");
+$2795e4e0258f7c7d$var$_M3eRippleElement_handleAnimationEnd = function _M3eRippleElement_handleAnimationEnd(persistent) {
+    var __classPrivateFieldGet1;
+    if (persistent) (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eRippleElement_ripple, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.classList.add("pressed");
+    else this.hide();
 };
 $2795e4e0258f7c7d$var$_M3eRippleElement_handlePressedChange = function _M3eRippleElement_handlePressedChange(pressed, x, y) {
     if (!this.disabled) {
@@ -5716,8 +5429,7 @@ $2795e4e0258f7c7d$var$_M3eRippleElement_handlePressedChange = function _M3eRippl
         else this.hide();
     }
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$4ab7a510e6d61011.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t14 || ($2795e4e0258f7c7d$var$t14 = $2795e4e0258f7c7d$var$_`:host { display: block; position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; } :host([hidden]) { display: none; } :host(:not([unbounded])) { overflow: hidden; } :host(:not([unbounded])) .ripple { contain: layout style paint; } :host([unbounded]) .ripple { contain: layout style; } .ripple { display: block; position: absolute; inset: 0; pointer-events: none; transform: scale(0); opacity: ${0}; border-radius: 50%; filter: blur(20px); background-color: ${0}; transition: ${0}; will-change: transform, background-color, opacity; animation: ripple ${0} linear; } .ripple.persistent.pressed { transform: scale(4); } .ripple.exit { transition: ${0}; opacity: 0; } @keyframes ripple { to { transform: scale(4); } } @media (prefers-reduced-motion) { .ripple { transform: scale(4); animation-duration: 90ms; } .ripple:not(.exit), .ripple.exit { transition-duration: 10ms; } } @media (forced-colors: active) { .ripple { display: none; } }`), $2795e4e0258f7c7d$var$RippleToken.opacity, $2795e4e0258f7c7d$var$RippleToken.color, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.short1} ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard}`), $2795e4e0258f7c7d$var$RippleToken.enterDuration, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`opacity ${$2795e4e0258f7c7d$var$RippleToken.exitDuration} cubic-bezier(0, 0, 0.2, 0.1),
-        background-color ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.short1} ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard}`));
+/** The styles of the element. */ $2795e4e0258f7c7d$export$4ab7a510e6d61011.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t14 || ($2795e4e0258f7c7d$var$t14 = $2795e4e0258f7c7d$var$_`:host { display: block; position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; } :host(:not([unbounded])) { overflow: hidden; } .ripple { display: block; position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; transform: scale(0); border-radius: ${0}; background-color: color-mix(in srgb, ${0} ${0}, transparent); will-change: background-color, opacity; animation: ripple ${0} linear; } .ripple.persistent.pressed { transform: scale(${0}); } .ripple.exit { transition: opacity ${0} cubic-bezier(0, 0, 0.2, 0.1); opacity: 0; } @keyframes ripple { to { transform: scale(${0}); } } @media (prefers-reduced-motion) { .ripple { transform: scale(${0}); animation-duration: 90ms; } .ripple.exit { transition-duration: 10ms; } } @media (forced-colors: active) { .ripple { display: none; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.shape.corner.full, $2795e4e0258f7c7d$var$RippleToken.color, $2795e4e0258f7c7d$var$RippleToken.opacity, $2795e4e0258f7c7d$var$RippleToken.enterDuration, $2795e4e0258f7c7d$var$RippleToken.scaleFactor, $2795e4e0258f7c7d$var$RippleToken.exitDuration, $2795e4e0258f7c7d$var$RippleToken.scaleFactor, $2795e4e0258f7c7d$var$RippleToken.scaleFactor);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
         type: Boolean,
@@ -5744,13 +5456,6 @@ $2795e4e0258f7c7d$var$_M3eRippleElement_handlePressedChange = function _M3eRippl
 $2795e4e0258f7c7d$export$4ab7a510e6d61011 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-ripple")
 ], $2795e4e0258f7c7d$export$4ab7a510e6d61011);
-/**
- * Determines whether a value is a `ScrollDividers`.
- * @param {unknown} value The value to test.
- * @returns Whether `value` is a `ScrollDividers`.
- */ function $2795e4e0258f7c7d$export$994a7321c6c5c099(value) {
-    return value === "above" || value === "below" || value === "above-below" || value === "none";
-}
 var $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler;
 /**
  * A vertically oriented content container which presents dividers above and below content when scrolled.
@@ -5786,10 +5491,6 @@ var $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler;
         super.disconnectedCallback();
         this.removeEventListener("scroll", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler, "f"));
     }
-    /** @inheritdoc */ willUpdate(_changedProperties) {
-        super.willUpdate(_changedProperties);
-        if (_changedProperties.has("dividers") && !$2795e4e0258f7c7d$export$994a7321c6c5c099(this.dividers)) this.dividers = "above-below";
-    }
     /** @inheritdoc */ update(changedProperties) {
         super.update(changedProperties);
         if (changedProperties.has("dividers")) {
@@ -5805,8 +5506,8 @@ var $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler;
     /** @private */ _updateScroll() {
         const before = (this.dividers === "above" || this.dividers === "above-below") && this.scrollTop > 0;
         const after = (this.dividers === "below" || this.dividers === "above-below") && this.scrollHeight - this.scrollTop - this.clientHeight > 1;
-        $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "--above", before);
-        $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "--below", after);
+        $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "-above", before);
+        $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b(this, "-below", after);
     }
     constructor(){
         super(...arguments);
@@ -5822,7 +5523,7 @@ var $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler;
     }
 };
 $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler = new WeakMap();
-/** The styles of the element. */ $2795e4e0258f7c7d$export$2da5fcece8f45700.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t16 || ($2795e4e0258f7c7d$var$t16 = $2795e4e0258f7c7d$var$_`:host { display: block; overflow-y: auto; position: relative; box-sizing: border-box; scrollbar-color: ${0}; border-top: var(--m3e-divider-thickness, 1px) solid transparent; border-bottom: var(--m3e-divider-thickness, 1px) solid transparent; outline-color: ${0}; outline-width: ${0}; outline-offset: ${0}; } :host([hidden]) { display: none; } :host([thin]) { scrollbar-width: ${0}; } :host(:not([thin])) { scrollbar-width: ${0}; } :host(:not(:focus-visible):is(:state(--above), :--above)) { border-top-color: var(--m3e-divider-color, ${0}); } :host(:not(:focus-visible):is(:state(--below), :--below)) { border-bottom-color: var(--m3e-divider-color, ${0}); } :host(:focus-visible) { outline-style: solid; animation: grow-shrink ${0}; } @keyframes grow-shrink { 50% { outline-width: calc(${0} * ${0}); } } @media (forced-colors: active) { :host { border-top: var(--m3e-divider-thickness, 1px) solid Canvas; border-bottom: var(--m3e-divider-thickness, 1px) solid Canvas; } :host(:not(:focus-visible):is(:state(--above), :--above)) { border-top-color: GrayText; } :host(:not(:focus-visible):is(:state(--below), :--below)) { border-bottom-color: GrayText; } } @media (prefers-reduced-motion) { :host(:focus-visible) { animation: none; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.scrollbar.color, $2795e4e0258f7c7d$var$FocusRingToken.color, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.outwardOffset, $2795e4e0258f7c7d$export$b6ce77d07cd22443.scrollbar.thinWidth, $2795e4e0258f7c7d$export$b6ce77d07cd22443.scrollbar.width, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.outlineVariant, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.outlineVariant, $2795e4e0258f7c7d$var$FocusRingToken.duration, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor);
+/** The styles of the element. */ $2795e4e0258f7c7d$export$2da5fcece8f45700.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t16 || ($2795e4e0258f7c7d$var$t16 = $2795e4e0258f7c7d$var$_`:host { display: block; overflow-y: auto; position: relative; box-sizing: border-box; scrollbar-color: ${0}; border-top: var(--m3e-divider-thickness, 1px) solid transparent; border-bottom: var(--m3e-divider-thickness, 1px) solid transparent; outline-color: ${0}; outline-width: ${0}; outline-offset: ${0}; } :host([thin]) { scrollbar-width: ${0}; } :host(:not([thin])) { scrollbar-width: ${0}; } :host(:not(:focus-visible):state(-above)) { border-top-color: var(--m3e-divider-color, ${0}); } :host(:not(:focus-visible):state(-below)) { border-bottom-color: var(--m3e-divider-color, ${0}); } :host(:focus-visible) { outline-style: solid; animation: grow-shrink ${0}; } @keyframes grow-shrink { 50% { outline-width: calc(${0} * ${0}); } } @media (forced-colors: active) { :host { border-top: var(--m3e-divider-thickness, 1px) solid Canvas; border-bottom: var(--m3e-divider-thickness, 1px) solid Canvas; } :host(:not(:focus-visible):state(-above)) { border-top-color: GrayText; } :host(:not(:focus-visible):state(-below)) { border-bottom-color: GrayText; } } @media (prefers-reduced-motion) { :host(:focus-visible) { animation: none; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.scrollbar.color, $2795e4e0258f7c7d$var$FocusRingToken.color, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.outwardOffset, $2795e4e0258f7c7d$export$b6ce77d07cd22443.scrollbar.thinWidth, $2795e4e0258f7c7d$export$b6ce77d07cd22443.scrollbar.width, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.outlineVariant, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.outlineVariant, $2795e4e0258f7c7d$var$FocusRingToken.duration, $2795e4e0258f7c7d$var$FocusRingToken.thickness, $2795e4e0258f7c7d$var$FocusRingToken.growthFactor);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)()
 ], $2795e4e0258f7c7d$export$2da5fcece8f45700.prototype, "dividers", void 0);
@@ -5838,162 +5539,6 @@ $2795e4e0258f7c7d$var$_M3eScrollContainerElement_scrollHandler = new WeakMap();
 $2795e4e0258f7c7d$export$2da5fcece8f45700 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-scroll-container")
 ], $2795e4e0258f7c7d$export$2da5fcece8f45700);
-var $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_pressedController, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_initStateLayer, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_handlePressedChange, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_handleAnimationEnd;
-/**
- * Provides selection, focus, and hover state layer treatment for an interactive element that supports selection.
- *
- * @description
- * The `m3e-selection-indicator` component is an absolute positioned element used to depict a selected state
- * including hover and focus overlays. The parenting element must be a relative positioned element.
- *
- * This element can be attached to an interactive element using the `for` attribute or programmatically using the `attach` method.
- * The indicator's state layer is displayed when the interactive element is either hovered or focused.  This can be disabled using
- * the `disabled` attribute.  The `selected` attribute controls whether to present a selected state.
- *
- * @tag m3e-selection-indicator
- *
- * @attr bounce - Whether the indicator presents a bounce animation when selected.
- * @attr centered - Whether the selection animation always originates from the center of the element's bounds, rather than originating from the location of the click event.
- * @attr disabled - Whether hover and focus events will not trigger the indicator's state layer. State layers can still be controlled manually using the `show` and `hide` methods.
- * @attr selected - Whether the indicator is selected.
- *
- * @cssprop --m3e-selection-indicator-color - Color of the indicator.
- * @cssprop --m3e-selection-indicator-state-layer-duration - Duration of state layer changes.
- * @cssprop --m3e-selection-indicator-state-layer-easing - Easing curve of state layer changes.
- * @cssprop --m3e-selection-indicator-state-layer-focus-color - Color on focus.
- * @cssprop --m3e-selection-indicator-state-layer-focus-opacity - Opacity on focus.
- * @cssprop --m3e-selection-indicator-state-layer-hover-color - Color on hover.
- * @cssprop --m3e-selection-indicator-state-layer-hover-opacity - Opacity on hover.
- * @cssprop --m3e-selection-indicator-state-layer-pressed-color - Color on pressed.
- * @cssprop --m3e-selection-indicator-state-layer-pressed-opacity - Opacity on pressed.
- */ let $2795e4e0258f7c7d$export$9c88f2b92fe14e5f = class M3eSelectionIndicatorElement extends $2795e4e0258f7c7d$export$7478c9754756300($2795e4e0258f7c7d$export$625d28f11806c030($2795e4e0258f7c7d$export$ccf21c713b2bbcbb($2795e4e0258f7c7d$export$46919bad18fb2f76($2795e4e0258f7c7d$export$282c9fa792fbac93((0, $08f2bff00ea64ee4$export$3f2f9f5909897157)), "none")))) {
-    /**
-   * Launches a manual state layer for the indicator.
-   * @param {"hover" | "focused" | "pressed"} state The state of the indicator's state layer to show.
-   */ show(state) {
-        var _this__stateLayer;
-        (_this__stateLayer = this._stateLayer) === null || _this__stateLayer === void 0 ? void 0 : _this__stateLayer.show(state);
-    }
-    /**
-   * Hides the state layer for the indicator.
-   * @param {"hover" | "focused" | "pressed"} state The state of the indicator's state layer to hide.
-   */ hide(state) {
-        var _this__stateLayer;
-        (_this__stateLayer = this._stateLayer) === null || _this__stateLayer === void 0 ? void 0 : _this__stateLayer.hide(state);
-    }
-    /** @inheritdoc */ attach(control) {
-        var _this__stateLayer;
-        super.attach(control);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_pressedController, "f").observe(control);
-        (_this__stateLayer = this._stateLayer) === null || _this__stateLayer === void 0 ? void 0 : _this__stateLayer.attach(control);
-    }
-    /** @inheritdoc */ detach() {
-        if (this.control) {
-            var _this__stateLayer;
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_pressedController, "f").unobserve(this.control);
-            (_this__stateLayer = this._stateLayer) === null || _this__stateLayer === void 0 ? void 0 : _this__stateLayer.detach();
-        }
-        super.detach();
-    }
-    /** @inheritdoc */ connectedCallback() {
-        this.ariaHidden = "true";
-        super.connectedCallback();
-    }
-    /** @inheritdoc */ reconnectedCallback() {
-        super.reconnectedCallback();
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_initStateLayer).call(this);
-    }
-    /** @inheritdoc */ firstUpdated(_changedProperties) {
-        super.firstUpdated(_changedProperties);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_initStateLayer).call(this);
-    }
-    /** @inheritdoc */ render() {
-        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t17 || ($2795e4e0258f7c7d$var$t17 = $2795e4e0258f7c7d$var$_`<div class="base" @animationend="${0}"><div class="indicator"></div><m3e-state-layer class="state-layer" enable-pressed ?disabled="${0}"></m3e-state-layer></div>`), (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_handleAnimationEnd), this.disabled);
-    }
-    constructor(){
-        super(...arguments);
-        $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances.add(this);
-        /** @private */ $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_pressedController.set(this, new $2795e4e0258f7c7d$export$1351ab2eef382c23(this, {
-            target: null,
-            isPressedKey: (key)=>key === " ",
-            callback: (pressed, point)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_handlePressedChange).call(this, pressed, point)
-        }));
-        /**
-     * Whether hover and focus events will not trigger the indicator's state layer. State layers can still
-     * be controlled manually using the `show` and `hide` methods.
-     * @default false
-     */ this.disabled = false;
-        /**
-     * Whether the indicator is selected.
-     * @default false
-     */ this.selected = false;
-        /**
-     * Whether the indicator presents a bounce animation when selected.
-     * @default false
-     */ this.bounce = false;
-        /**
-     * Whether the selection animation always originates from the center of the element's bounds,
-     * rather than originating from the location of the click event.
-     * @default false
-     */ this.centered = false;
-    }
-};
-$2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_pressedController = new WeakMap();
-$2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_instances = new WeakSet();
-$2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_initStateLayer = function _M3eSelectionIndicatorElement_initStateLayer() {
-    const stateLayer = this._stateLayer;
-    if (stateLayer && this.control !== stateLayer.control) {
-        if (this.control) stateLayer.attach(this.control);
-        else stateLayer.detach();
-    }
-};
-$2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_handlePressedChange = function _M3eSelectionIndicatorElement_handlePressedChange(pressed, point) {
-    if (this.disabled || this.selected || this.centered || $2795e4e0258f7c7d$export$ff7706047246b98b()) return;
-    const base = this._base;
-    if (pressed && base) {
-        const bounds = base.getBoundingClientRect();
-        const x = Math.min(Math.max(point.x - bounds.left, bounds.height), bounds.width - bounds.height);
-        base === null || base === void 0 ? void 0 : base.style.setProperty("--_pressed-origin-x", `${x}px`);
-    }
-};
-$2795e4e0258f7c7d$var$_M3eSelectionIndicatorElement_handleAnimationEnd = function _M3eSelectionIndicatorElement_handleAnimationEnd() {
-    var _this__base;
-    (_this__base = this._base) === null || _this__base === void 0 ? void 0 : _this__base.style.removeProperty("--_pressed-origin-x");
-};
-/** The styles of the element. */ $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t18 || ($2795e4e0258f7c7d$var$t18 = $2795e4e0258f7c7d$var$_`:host { display: block; } :host([hidden]) { display: none; } .state-layer { --m3e-state-layer-hover-color: var( --m3e-selection-indicator-state-layer-hover-color, ${0} ); --m3e-state-layer-hover-opacity: var( --m3e-selection-indicator-state-layer-hover-opacity, ${0} ); --m3e-state-layer-focus-color: var( --m3e-selection-indicator-state-layer-focus-color, ${0} ); --m3e-state-layer-focus-opacity: var( --m3e-selection-indicator-state-layer-focus-opacity, ${0} ); --m3e-state-layer-pressed-color: var( --m3e-selection-indicator-state-layer-pressed-color, ${0} ); --m3e-state-layer-pressed-opacity: var( --m3e-selection-indicator-state-layer-pressed-opacity, ${0} ); --m3e-state-layer-duration: var( --m3e-selection-indicator-state-layer-duration, ${0} ); --m3e-state-layer-easing: var( --m3e-selection-indicator-state-layer-easing, ${0} ); } :host, .base, .indicator { position: absolute; inset: 0; pointer-events: none; border-radius: inherit; } .indicator { opacity: 0; will-change: opacity; } :host(:not([disabled])) .indicator { background-color: var(--m3e-selection-indicator-color, ${0}); } :host(:not(:is(:state(--no-animate), :--no-animate))) .indicator { transition: ${0}; } .base { contain: layout style paint; } :host(:not([centered])) .base { transform-origin: var(--_pressed-origin-x, center) center; } :host([centered]) .base { transform-origin: center center; } :host([selected]:not([bounce]):not(:is(:state(--no-animate), :--no-animate))) .base { animation: ${0}; } :host([selected][bounce]:not(:is(:state(--no-animate), :--no-animate))) .base { animation: ${0}; } :host([selected]) .indicator { opacity: 1; transition: none; } :host(:not(:is(:state(--no-animate), :--no-animate))) .indicator { transition: ${0}; } @keyframes grow { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } } @keyframes grow-bounce { 0% { transform: scaleX(0); } 60% { transform: scaleX(1.05); } 100% { transform: scaleX(1); } } @media (prefers-reduced-motion) { :host(:not(:is(:state(--no-animate), :--no-animate))) .indicator { transition: none; } :host([selected]:not([bounce]):not(:is(:state(--no-animate), :--no-animate))) .base, :host([selected][bounce]:not(:is(:state(--no-animate), :--no-animate))) .base { animation: none; } }`), $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.state.hoverStateLayerOpacity, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.state.focusStateLayerOpacity, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface, $2795e4e0258f7c7d$export$b6ce77d07cd22443.state.pressedStateLayerOpacity, $2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1, $2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.secondaryContainer, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`opacity var(--m3e-selection-indicator-state-layer-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1}) var(--m3e-selection-indicator-state-layer-easing, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard})`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`grow ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium2} ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standardDecelerate}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`grow-bounce ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium2} ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standardDecelerate}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`opacity ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.short4} ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard}`));
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $f34c39adfc319163$export$2fa187e846a241c4)(".base")
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.prototype, "_base", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $f34c39adfc319163$export$2fa187e846a241c4)(".state-layer")
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.prototype, "_stateLayer", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        type: Boolean,
-        reflect: true
-    })
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.prototype, "disabled", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        type: Boolean,
-        reflect: true
-    })
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.prototype, "selected", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        type: Boolean,
-        reflect: true
-    })
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.prototype, "bounce", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        type: Boolean,
-        reflect: true
-    })
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f.prototype, "centered", void 0);
-$2795e4e0258f7c7d$export$9c88f2b92fe14e5f = (0, $ee430606400354b3$export$29e00dfd3077644b)([
-    $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-selection-indicator")
-], $2795e4e0258f7c7d$export$9c88f2b92fe14e5f);
 var $2795e4e0258f7c7d$var$_M3eSlideElement_instances, $2795e4e0258f7c7d$var$_M3eSlideElement_items, $2795e4e0258f7c7d$var$_M3eSlideElement_handleSlotChange, $2795e4e0258f7c7d$var$_M3eSlideElement_updateItems;
 /**
  * A carousel-like container used to horizontally cycle through slotted items.
@@ -6013,28 +5558,26 @@ var $2795e4e0258f7c7d$var$_M3eSlideElement_instances, $2795e4e0258f7c7d$var$_M3e
  *
  * @tag m3e-slide
  *
- * @slot - Renders the items through which to cycle.
- *
  * @attr selected-index - The zero-based index of the visible item.
  *
  * @cssprop --m3e-slide-animation-duration - The duration of transitions between slotted items.
  */ let $2795e4e0258f7c7d$export$84a19532d31c2af4 = class M3eSlideElement extends $2795e4e0258f7c7d$export$282c9fa792fbac93((0, $08f2bff00ea64ee4$export$3f2f9f5909897157)) {
     /** @inheritdoc */ connectedCallback() {
         super.connectedCallback();
-        $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--no-animate");
+        $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-no-animate");
     }
     /** @inheritdoc */ update(changedProperties) {
         super.update(changedProperties);
         if (changedProperties.has("selectedIndex")) {
-            if (this.selectedIndex === null) $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "--no-animate");
+            if (this.selectedIndex === null) $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8(this, "-no-animate");
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSlideElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSlideElement_updateItems).call(this);
-            if (this.selectedIndex !== null && $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "--no-animate")) requestAnimationFrame(()=>{
-                if (this.selectedIndex !== null) $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "--no-animate");
+            if (this.selectedIndex !== null && $2795e4e0258f7c7d$export$6bae5520ca265d22(this, "-no-animate")) requestAnimationFrame(()=>{
+                if (this.selectedIndex !== null) $2795e4e0258f7c7d$export$eda34dc61103d62e(this, "-no-animate");
             });
         }
     }
     /** @inheritdoc */ render() {
-        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t19 || ($2795e4e0258f7c7d$var$t19 = $2795e4e0258f7c7d$var$_`<slot @slotchange="${0}"></slot>`), (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSlideElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSlideElement_handleSlotChange));
+        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t17 || ($2795e4e0258f7c7d$var$t17 = $2795e4e0258f7c7d$var$_`<slot @slotchange="${0}"></slot>`), (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eSlideElement_instances, "m", $2795e4e0258f7c7d$var$_M3eSlideElement_handleSlotChange));
     }
     constructor(){
         super(...arguments);
@@ -6072,7 +5615,7 @@ $2795e4e0258f7c7d$var$_M3eSlideElement_updateItems = function _M3eSlideElement_u
         item.toggleAttribute("inert", i !== selectedIndex);
     }
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$84a19532d31c2af4.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t20 || ($2795e4e0258f7c7d$var$t20 = $2795e4e0258f7c7d$var$_`:host { display: flex; position: relative; overflow: hidden; } :host([hidden]) { display: none; } ::slotted(*) { width: 100%; top: 0; transition: ${0}; } ::slotted(.-before), ::slotted(.-after) { visibility: hidden; position: absolute; } ::slotted(.-before) { inset-inline-start: -100%; } ::slotted(.-after) { inset-inline-start: 100%; } ::slotted(:not(.-before):not(.-after)) { position: relative; inset-inline-start: 0; } :host(:is(:state(--no-animate), :--no-animate)) ::slotted(*) { transition: none; } @media (prefers-reduced-motion) { ::slotted(*) { transition: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`inset-inline-start var(--m3e-slide-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.long2}) ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
+/** The styles of the element. */ $2795e4e0258f7c7d$export$84a19532d31c2af4.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t18 || ($2795e4e0258f7c7d$var$t18 = $2795e4e0258f7c7d$var$_`:host { display: flex; position: relative; overflow: hidden; } ::slotted(*) { width: 100%; top: 0; transition: ${0}; } ::slotted(.-before), ::slotted(.-after) { visibility: hidden; position: absolute; } ::slotted(.-before) { inset-inline-start: -100%; } ::slotted(.-after) { inset-inline-start: 100%; } ::slotted(:not(.-before):not(.-after)) { position: relative; inset-inline-start: 0; } :host(:state(-no-animate)) ::slotted(*) { transition: none; } @media (prefers-reduced-motion) { ::slotted(*) { transition: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`inset-inline-start var(--m3e-slide-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.long2}) ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard},
         visibility var(--m3e-slide-animation-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.long2}) ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard} allow-discrete`));
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
@@ -6092,12 +5635,10 @@ $2795e4e0258f7c7d$export$84a19532d31c2af4 = (0, $ee430606400354b3$export$29e00df
     hoverOpacity: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-hover-opacity, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.state.hoverStateLayerOpacity})`),
     focusColor: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-focus-color, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface})`),
     focusOpacity: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-focus-opacity, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.state.focusStateLayerOpacity})`),
-    pressedColor: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-pressed-color, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSurface})`),
-    pressedOpacity: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-pressed-opacity, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.state.pressedStateLayerOpacity})`),
     duration: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-duration, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.duration.medium1})`),
     easing: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-state-layer-easing, ${$2795e4e0258f7c7d$export$b6ce77d07cd22443.motion.easing.standard})`)
 };
-var $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController, $2795e4e0258f7c7d$var$_M3eStateLayerElement_focusController, $2795e4e0258f7c7d$var$_M3eStateLayerElement_pressedController, $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleHoverChange, $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleFocusChange, $2795e4e0258f7c7d$var$_M3eStateLayerElement_handlePressedChange, $2795e4e0258f7c7d$var$_M3eStateLayerElement_updateHoverController, $2795e4e0258f7c7d$var$_M3eStateLayerElement_updatePressedController;
+var $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController, $2795e4e0258f7c7d$var$_M3eStateLayerElement_focusController, $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleHoverChange, $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleFocusChange;
 /**
  * Provides focus and hover state layer treatment for an interactive element.
  *
@@ -6124,42 +5665,37 @@ var $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, $2795e4e0258f7c7d$var
  *
  * @attr disabled - Whether hover and focus events will not trigger the state layer. State layers can still be controlled manually using the `show` and `hide` methods.
  * @attr disable-hover - Whether hover events will not trigger the state layer. State layers can still be controlled manually using the `show` and `hide` methods.
- * @attr enable-pressed - Whether pressed events will trigger the state layer. State layers can still be controlled manually using the `show` and `hide` methods.
  *
  * @cssprop --m3e-state-layer-duration - Duration of state layer changes.
  * @cssprop --m3e-state-layer-easing - Easing curve of state layer changes.
- * @cssprop --m3e-state-layer-focus-color - Color on focus.
+ * @cssprop --m3e-state-layer-focus-color - Color on hover.
  * @cssprop --m3e-state-layer-focus-opacity - Opacity on focus.
  * @cssprop --m3e-state-layer-hover-color - Color on hover.
  * @cssprop --m3e-state-layer-hover-opacity - Opacity on hover.
- * @cssprop --m3e-state-layer-pressed-color - Color on pressed.
- * @cssprop --m3e-state-layer-pressed-opacity - Opacity on pressed.
  */ let $2795e4e0258f7c7d$export$c4e02de320ba9d5f = class M3eStateLayerElement extends $2795e4e0258f7c7d$export$ccf21c713b2bbcbb($2795e4e0258f7c7d$export$46919bad18fb2f76((0, $08f2bff00ea64ee4$export$3f2f9f5909897157), "none")) {
     /**
    * Launches a manual state layer.
-   * @param {"hover" | "focused" | "pressed"} state The state of the layer to show.
+   * @param {"hover" | "focused"} state The state of the layer to show.
    */ show(state) {
         var _this__layer;
         (_this__layer = this._layer) === null || _this__layer === void 0 ? void 0 : _this__layer.classList.toggle(state, true);
     }
     /**
    * Hides the state layer.
-   * @param {"hover" | "focused" | "pressed"} state The state of the layer to hide.
+   * @param {"hover" | "focused"} state The state of the layer to hide.
    */ hide(state) {
         var _this__layer;
         (_this__layer = this._layer) === null || _this__layer === void 0 ? void 0 : _this__layer.classList.toggle(state, false);
     }
     /** @inheritdoc */ attach(control) {
         super.attach(control);
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController, "f").observe(control);
         (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_focusController, "f").observe(control);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, "m", $2795e4e0258f7c7d$var$_M3eStateLayerElement_updateHoverController).call(this);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, "m", $2795e4e0258f7c7d$var$_M3eStateLayerElement_updatePressedController).call(this);
     }
     /** @inheritdoc */ detach() {
         if (this.control) {
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController, "f").unobserve(this.control);
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_focusController, "f").unobserve(this.control);
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_pressedController, "f").unobserve(this.control);
         }
         super.detach();
     }
@@ -6178,17 +5714,10 @@ var $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, $2795e4e0258f7c7d$var
             this.hide("hover");
             this.hide("focused");
         }
-        if (_changedProperties.has("disableHover") && this.disableHover) {
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, "m", $2795e4e0258f7c7d$var$_M3eStateLayerElement_updateHoverController).call(this);
-            this.hide("hover");
-        }
-        if (_changedProperties.has("enablePressed") && !this.enablePressed) {
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, "m", $2795e4e0258f7c7d$var$_M3eStateLayerElement_updatePressedController).call(this);
-            this.hide("pressed");
-        }
+        if (_changedProperties.has("disableHover") && this.disableHover) this.hide("hover");
     }
     /** @inheritdoc */ render() {
-        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t21 || ($2795e4e0258f7c7d$var$t21 = $2795e4e0258f7c7d$var$_`<div class="layer"></div>`));
+        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t19 || ($2795e4e0258f7c7d$var$t19 = $2795e4e0258f7c7d$var$_`<div class="layer"></div>`));
     }
     constructor(){
         super(...arguments);
@@ -6201,13 +5730,6 @@ var $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, $2795e4e0258f7c7d$var
             target: null,
             callback: (_, focusVisible)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, "m", $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleFocusChange).call(this, focusVisible)
         }));
-        /** @private */ $2795e4e0258f7c7d$var$_M3eStateLayerElement_pressedController.set(this, new $2795e4e0258f7c7d$export$1351ab2eef382c23(this, {
-            target: null,
-            capture: true,
-            minPressedDuration: 225,
-            isPressedKey: (key)=>key === " ",
-            callback: (pressed)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, "m", $2795e4e0258f7c7d$var$_M3eStateLayerElement_handlePressedChange).call(this, pressed)
-        }));
         /**
      * Whether hover and focus events will not trigger the state layer. State layers can still
      * be controlled manually using the `show` and `hide` methods.
@@ -6218,16 +5740,10 @@ var $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances, $2795e4e0258f7c7d$var
      * be controlled manually using the `show` and `hide` methods.
      * @default false
      */ this.disableHover = false;
-        /**
-     * Whether pressed events will trigger the state layer. State layers can still
-     * be controlled manually using the `show` and `hide` methods.
-     * @default false
-     */ this.enablePressed = false;
     }
 };
 $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController = new WeakMap();
 $2795e4e0258f7c7d$var$_M3eStateLayerElement_focusController = new WeakMap();
-$2795e4e0258f7c7d$var$_M3eStateLayerElement_pressedController = new WeakMap();
 $2795e4e0258f7c7d$var$_M3eStateLayerElement_instances = new WeakSet();
 $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleHoverChange = function _M3eStateLayerElement_handleHoverChange(hovering) {
     if (!this.disabled && !this.disableHover) {
@@ -6241,23 +5757,7 @@ $2795e4e0258f7c7d$var$_M3eStateLayerElement_handleFocusChange = function _M3eSta
         else this.hide("focused");
     }
 };
-$2795e4e0258f7c7d$var$_M3eStateLayerElement_handlePressedChange = function _M3eStateLayerElement_handlePressedChange(pressed) {
-    if (!this.disabled && this.enablePressed) {
-        if (pressed) this.show("pressed");
-        else this.hide("pressed");
-    }
-};
-$2795e4e0258f7c7d$var$_M3eStateLayerElement_updateHoverController = function _M3eStateLayerElement_updateHoverController() {
-    if (!this.control) return;
-    if (this.disableHover) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController, "f").unobserve(this.control);
-    else (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_hoverController, "f").observe(this.control);
-};
-$2795e4e0258f7c7d$var$_M3eStateLayerElement_updatePressedController = function _M3eStateLayerElement_updatePressedController() {
-    if (!this.control) return;
-    if (this.enablePressed) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_pressedController, "f").observe(this.control);
-    else (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eStateLayerElement_pressedController, "f").unobserve(this.control);
-};
-/** The styles of the element. */ $2795e4e0258f7c7d$export$c4e02de320ba9d5f.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t22 || ($2795e4e0258f7c7d$var$t22 = $2795e4e0258f7c7d$var$_`:host { display: block; } :host([hidden]) { display: none; } :host, .layer { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; } .layer { contain: layout style paint; will-change: background-color; transition: ${0}; } .layer.focused { background-color: color-mix(in srgb, ${0} ${0}, transparent); } .layer.hover { background-color: color-mix(in srgb, ${0} ${0}, transparent); } .layer.pressed { background-color: color-mix( in srgb, ${0} ${0}, transparent ); } @media (prefers-reduced-motion) { .layer { transition: none; } } @media (forced-colors: active) { .layer { display: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${$2795e4e0258f7c7d$var$StateLayerToken.duration} ${$2795e4e0258f7c7d$var$StateLayerToken.easing}`), $2795e4e0258f7c7d$var$StateLayerToken.focusColor, $2795e4e0258f7c7d$var$StateLayerToken.focusOpacity, $2795e4e0258f7c7d$var$StateLayerToken.hoverColor, $2795e4e0258f7c7d$var$StateLayerToken.hoverOpacity, $2795e4e0258f7c7d$var$StateLayerToken.pressedColor, $2795e4e0258f7c7d$var$StateLayerToken.pressedOpacity);
+/** The styles of the element. */ $2795e4e0258f7c7d$export$c4e02de320ba9d5f.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t20 || ($2795e4e0258f7c7d$var$t20 = $2795e4e0258f7c7d$var$_`:host { display: block; } :host, .layer { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; border-radius: inherit; } .layer { will-change: background-color; transition: ${0}; } .layer.focused { background-color: color-mix(in srgb, ${0} ${0}, transparent); } .layer.hover { background-color: color-mix(in srgb, ${0} ${0}, transparent); } @media (prefers-reduced-motion) { .layer { transition: none; } } @media (forced-colors: active) { .layer { display: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${$2795e4e0258f7c7d$var$StateLayerToken.duration} ${$2795e4e0258f7c7d$var$StateLayerToken.easing}`), $2795e4e0258f7c7d$var$StateLayerToken.focusColor, $2795e4e0258f7c7d$var$StateLayerToken.focusOpacity, $2795e4e0258f7c7d$var$StateLayerToken.hoverColor, $2795e4e0258f7c7d$var$StateLayerToken.hoverOpacity);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $f34c39adfc319163$export$2fa187e846a241c4)(".layer")
 ], $2795e4e0258f7c7d$export$c4e02de320ba9d5f.prototype, "_layer", void 0);
@@ -6274,13 +5774,6 @@ $2795e4e0258f7c7d$var$_M3eStateLayerElement_updatePressedController = function _
         reflect: true
     })
 ], $2795e4e0258f7c7d$export$c4e02de320ba9d5f.prototype, "disableHover", void 0);
-(0, $ee430606400354b3$export$29e00dfd3077644b)([
-    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        attribute: "enable-pressed",
-        type: Boolean,
-        reflect: true
-    })
-], $2795e4e0258f7c7d$export$c4e02de320ba9d5f.prototype, "enablePressed", void 0);
 $2795e4e0258f7c7d$export$c4e02de320ba9d5f = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-state-layer")
 ], $2795e4e0258f7c7d$export$c4e02de320ba9d5f);
@@ -6308,18 +5801,18 @@ var $2795e4e0258f7c7d$var$M3eTextHighlightElement_1;
  * @slot - Renders the content to highlight.
  *
  * @attr case-sensitive - Whether matching is case sensitive.
- * @attr disabled - Whether text highlighting is disabled.
+ * @attr disabled - A value indicating whether text highlighting is disabled.
  * @attr mode - The mode in which to highlight text.
  * @attr term - The term to highlight.
  *
- * @fires highlight - Dispatched when content is highlighted.
+ * @fires highlight - Emitted when content is highlighted.
  *
  * @cssprop --m3e-text-highlight-container-color - Background color applied to highlighted text ranges.
  * @cssprop --m3e-text-highlight-color - Foreground color of highlighted text content.
  * @cssprop --m3e-text-highlight-decoration - Optional text decoration (e.g., underline, line-through) for highlighted text.
  * @cssprop --m3e-text-highlight-shadow - Optional text shadow for emphasis or contrast.
  */ let $2795e4e0258f7c7d$export$3d345992ff2fb87e = $2795e4e0258f7c7d$var$M3eTextHighlightElement_1 = class M3eTextHighlightElement extends (0, $08f2bff00ea64ee4$export$3f2f9f5909897157) {
-    /** Whether text highlighting is supported by the browser. */ get isSupported() {
+    /** A value indicating whether text highlighting is supported by the browser. */ get isSupported() {
         return !(0, $c7d93c12585fc7f5$export$6acf61af03e62db) && CSS.highlights ? true : false;
     }
     /** The ranges that match the current term. */ get ranges() {
@@ -6334,7 +5827,7 @@ var $2795e4e0258f7c7d$var$M3eTextHighlightElement_1;
         if (_changedProperties.has("term") || _changedProperties.has("caseSensitive") || _changedProperties.has("disabled")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_instances, "m", $2795e4e0258f7c7d$var$_M3eTextHighlightElement_highlight).call(this);
     }
     /** @inheritdoc */ render() {
-        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t23 || ($2795e4e0258f7c7d$var$t23 = $2795e4e0258f7c7d$var$_`<slot @slotchange="${0}"></slot>`), (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_instances, "m", $2795e4e0258f7c7d$var$_M3eTextHighlightElement_highlight));
+        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t21 || ($2795e4e0258f7c7d$var$t21 = $2795e4e0258f7c7d$var$_`<slot @slotchange="${0}"></slot>`), (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_instances, "m", $2795e4e0258f7c7d$var$_M3eTextHighlightElement_highlight));
     }
     constructor(){
         super();
@@ -6343,7 +5836,7 @@ var $2795e4e0258f7c7d$var$M3eTextHighlightElement_1;
         /** @private */ $2795e4e0258f7c7d$var$_M3eTextHighlightElement_ranges.set(this, new Array());
         /** @private */ $2795e4e0258f7c7d$var$_M3eTextHighlightElement_styles.set(this, null);
         /**
-     * Whether text highlighting is disabled.
+     * A value indicating whether text highlighting is disabled.
      * @default false
      */ this.disabled = false;
         /**
@@ -6360,7 +5853,7 @@ var $2795e4e0258f7c7d$var$M3eTextHighlightElement_1;
      */ this.mode = "contains";
         if (this.isSupported) {
             (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_styles, new CSSStyleSheet(), "f");
-            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_styles, "f").replaceSync((0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t24 || ($2795e4e0258f7c7d$var$t24 = $2795e4e0258f7c7d$var$_`::highlight(${0}) { background-color: var(--m3e-text-highlight-container-color, Highlight); color: var(--m3e-text-highlight-color, HighlightText); text-decoration: var(--m3e-text-highlight-decoration); text-shadow: var(--m3e-text-highlight-shadow); }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_id, "f"))).toString());
+            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_styles, "f").replaceSync((0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t22 || ($2795e4e0258f7c7d$var$t22 = $2795e4e0258f7c7d$var$_`::highlight(${0}) { background-color: var(--m3e-text-highlight-container-color, ${0}); color: var(--m3e-text-highlight-color, ${0}); text-decoration: var(--m3e-text-highlight-decoration); text-shadow: var(--m3e-text-highlight-shadow); }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $2795e4e0258f7c7d$var$_M3eTextHighlightElement_id, "f")), $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.secondaryContainer, $2795e4e0258f7c7d$export$b6ce77d07cd22443.color.onSecondaryContainer).toString());
         }
     }
 };
@@ -6481,7 +5974,7 @@ $2795e4e0258f7c7d$var$_M3eTextHighlightElement_highlight = function _M3eTextHigh
         composed: false
     }));
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$3d345992ff2fb87e.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t25 || ($2795e4e0258f7c7d$var$t25 = $2795e4e0258f7c7d$var$_`:host { display: contents; } :host([hidden]) { display: none; }`));
+/** The styles of the element. */ $2795e4e0258f7c7d$export$3d345992ff2fb87e.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t23 || ($2795e4e0258f7c7d$var$t23 = $2795e4e0258f7c7d$var$_`:host { display: contents; }`));
 /** @private */ $2795e4e0258f7c7d$export$3d345992ff2fb87e.__nextId = 0;
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
@@ -6530,10 +6023,10 @@ $2795e4e0258f7c7d$export$3d345992ff2fb87e = $2795e4e0258f7c7d$var$M3eTextHighlig
  * @slot - Renders the content to truncate with an ellipsis.
  */ let $2795e4e0258f7c7d$export$5aa27e0fcf302586 = class M3eTextOverflowElement extends (0, $08f2bff00ea64ee4$export$3f2f9f5909897157) {
     /** @inheritdoc */ render() {
-        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t26 || ($2795e4e0258f7c7d$var$t26 = $2795e4e0258f7c7d$var$_`<span class="base"><slot></slot></span>`));
+        return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($2795e4e0258f7c7d$var$t24 || ($2795e4e0258f7c7d$var$t24 = $2795e4e0258f7c7d$var$_`<span class="base"><slot></slot></span>`));
     }
 };
-/** The styles of the element. */ $2795e4e0258f7c7d$export$5aa27e0fcf302586.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t27 || ($2795e4e0258f7c7d$var$t27 = $2795e4e0258f7c7d$var$_`:host { flex: 1 1 auto; display: inline-flex; align-items: center; flex-wrap: nowrap; min-width: 0; } :host([hidden]) { display: none; } .base { flex: 1 1 auto; display: inline; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }`));
+/** The styles of the element. */ $2795e4e0258f7c7d$export$5aa27e0fcf302586.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($2795e4e0258f7c7d$var$t25 || ($2795e4e0258f7c7d$var$t25 = $2795e4e0258f7c7d$var$_`:host { flex: 1 1 auto; display: inline-flex; align-items: center; flex-wrap: nowrap; min-width: 0; } .base { flex: 1 1 auto; display: inline; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }`));
 $2795e4e0258f7c7d$export$5aa27e0fcf302586 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     $2795e4e0258f7c7d$export$da64fc29f17f9d0e("m3e-text-overflow")
 ], $2795e4e0258f7c7d$export$5aa27e0fcf302586);
@@ -6541,119 +6034,97 @@ $2795e4e0258f7c7d$export$5aa27e0fcf302586 = (0, $ee430606400354b3$export$29e00df
 
 let $d2bb940843202fcb$var$_ = (t)=>t, $d2bb940843202fcb$var$t, $d2bb940843202fcb$var$t1, $d2bb940843202fcb$var$t2, $d2bb940843202fcb$var$t3, $d2bb940843202fcb$var$t4, $d2bb940843202fcb$var$t5, $d2bb940843202fcb$var$t6, $d2bb940843202fcb$var$t7;
 /**
- * Determines whether a value is a `ButtonShape`.
- * @param {unknown} value The value to test.
- * @returns Whether `value` is a `ButtonShape`.
- */ function $d2bb940843202fcb$export$7e58ccbe306fbc6f(value) {
-    return value === "rounded" || value === "square";
-}
-/**
- * Determines whether a value is a `ButtonSize`.
- * @param {unknown} value The value to test.
- * @returns Whether `value` is a `ButtonSize`.
- */ function $d2bb940843202fcb$export$d117a176c0cc6cb4(value) {
-    return value === "extra-small" || value === "small" || value === "medium" || value === "large" || value === "extra-large";
-}
-/**
- * Determines whether a value is a `ButtonVariant`.
- * @param {unknown} value The value to test.
- * @returns Whether `value` is a `ButtonVariant`.
- */ function $d2bb940843202fcb$export$75bf653326ddf5a4(value) {
-    return value === "elevated" || value === "filled" || value === "tonal" || value === "outlined";
-}
-/**
  * Component design tokens that control the `M3eButtonElement` for all size variants.
  * @internal
  */ const $d2bb940843202fcb$var$ButtonSizeToken = {
     "extra-small": {
-        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-extra-small-container-height, var(--m3e-button-container-height, 32px)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
+        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-extra-small-container-height, var(--m3e-button-container-height, 2rem)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(0)})`),
         outlineThickness: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-small-outline-thickness, var(--m3e-button-outline-thickness, 1px))"),
         labelTextFontSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-label-text-font-size, var(--m3e-button-label-text-font-size, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.fontSize}))`),
         labelTextFontWeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-label-text-font-weight, var(--m3e-button-label-text-font-weight, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.fontWeight}))`),
         labelTextLineHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-label-text-line-height, var(--m3e-button-label-text-line-height, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.lineHeight}))`),
         labelTextTracking: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-label-text-tracking, var(--m3e-button-label-text-tracking, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.tracking}))`),
-        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-small-icon-size, var(--m3e-button-icon-size, 20px))"),
+        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-small-icon-size, var(--m3e-button-icon-size, 1.25rem))"),
         shapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-shape-round, var(--m3e-button-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-shape-square, var(--m3e-button-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.medium}))`),
         selectedShapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-selected-shape-round, var(--m3e-button-selected-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.medium}))`),
         selectedShapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-selected-shape-square, var(--m3e-button-selected-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapePressedMorph: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-shape-pressed-morph, var(--m3e-button-shape-pressed-morph, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.small}))`),
-        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-leading-space, var(--m3e-button-leading-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space150}))`),
-        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-trailing-space, var(--m3e-button-trailing-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space150}))`),
-        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-small-icon-label-space, var(--m3e-button-icon-label-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space100}))`)
+        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-small-leading-space, var(--m3e-button-leading-space, 0.75rem))"),
+        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-small-trailing-space, var(--m3e-button-trailing-space, 0.75rem))"),
+        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-small-icon-label-space, var(--m3e-button-icon-label-space, 0.5rem))")
     },
     small: {
-        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-small-container-height, var(--m3e-button-container-height, 40px)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
+        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-small-container-height, var(--m3e-button-container-height, 2.5rem)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-1)})`),
         outlineThickness: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-small-outline-thickness, var(--m3e-button-outline-thickness, 1px))"),
         labelTextFontSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-label-text-font-size, var(--m3e-button-label-text-font-size, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.fontSize}))`),
         labelTextFontWeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-label-text-font-weight, var(--m3e-button-label-text-font-weight, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.fontWeight}))`),
         labelTextLineHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-label-text-line-height, var(--m3e-button-label-text-line-height, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.lineHeight}))`),
         labelTextTracking: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-label-text-tracking, var(--m3e-button-label-text-tracking, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.label.large.tracking}))`),
-        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-small-icon-size, var(--m3e-button-icon-size, 20px))"),
+        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-small-icon-size, var(--m3e-button-icon-size, 1.25rem))"),
         shapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-shape-round, var(--m3e-button-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-shape-square, var(--m3e-button-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.medium}))`),
         selectedShapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-selected-shape-round, var(--m3e-button-selected-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.medium}))`),
         selectedShapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-selected-shape-square, var(--m3e-button-selected-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapePressedMorph: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-shape-pressed-morph, var(--m3e-button-shape-pressed-morph, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.small}))`),
-        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-leading-space, var(--m3e-button-leading-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space250}))`),
-        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-trailing-space, var(--m3e-button-trailing-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space250}))`),
-        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-small-icon-label-space, var(--m3e-button-icon-label-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space100}))`)
+        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-small-leading-space, var(--m3e-button-leading-space, 1rem))"),
+        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-small-trailing-space, var(--m3e-button-trailing-space, 1rem))"),
+        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-small-icon-label-space, var(--m3e-button-icon-label-space, 0.5rem))")
     },
     medium: {
-        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-medium-container-height, var(--m3e-button-container-height, 56px)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
+        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-medium-container-height, var(--m3e-button-container-height, 3.5rem)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-2)})`),
         outlineThickness: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-medium-outline-thickness, var(--m3e-button-outline-thickness, 1px))"),
         labelTextFontSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-label-text-font-size, var(--m3e-button-label-text-font-size, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.body.large.fontSize}))`),
         labelTextFontWeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-label-text-font-weight, var(--m3e-button-label-text-font-weight, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.body.large.fontWeight}))`),
         labelTextLineHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-label-text-line-height, var(--m3e-button-label-text-line-height, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.body.large.lineHeight}))`),
         labelTextTracking: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-label-text-tracking, var(--m3e-button-label-text-tracking, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.body.large.tracking}))`),
-        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-medium-icon-size, var(--m3e-button-icon-size, 24px))"),
+        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-medium-icon-size, var(--m3e-button-icon-size, 1.5rem))"),
         shapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-shape-round, var(--m3e-button-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-shape-square, var(--m3e-button-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.large}))`),
         selectedShapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-selected-shape-round, var(--m3e-button-selected-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.large}))`),
         selectedShapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-selected-shape-square, var(--m3e-button-selected-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapePressedMorph: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-shape-pressed-morph, var(--m3e-button-shape-pressed-morph, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.medium}))`),
-        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-leading-space, var(--m3e-button-leading-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space300}))`),
-        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-trailing-space, var(--m3e-button-trailing-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space300}))`),
-        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-medium-icon-label-space, var(--m3e-button-icon-label-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space100}))`)
+        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-medium-leading-space, var(--m3e-button-leading-space, 1.5rem))"),
+        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-medium-trailing-space, var(--m3e-button-trailing-space, 1.5rem))"),
+        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-medium-icon-label-space, var(--m3e-button-icon-label-space, 0.5rem))")
     },
     large: {
-        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-large-container-height, var(--m3e-button-container-height, 96px)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
+        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-large-container-height, var(--m3e-button-container-height, 6rem)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
         outlineThickness: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-large-outline-thickness, var(--m3e-button-outline-thickness, 2px))"),
         labelTextFontSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-label-text-font-size, var(--m3e-button-label-text-font-size, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.small.fontSize}))`),
         labelTextFontWeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-label-text-font-weight, var(--m3e-button-label-text-font-weight, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.small.fontWeight}))`),
         labelTextLineHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-label-text-line-height, var(--m3e-button-label-text-line-height, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.small.lineHeight}))`),
         labelTextTracking: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-label-text-tracking, var(--m3e-button-label-text-tracking, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.small.tracking}))`),
-        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-large-icon-size, var(--m3e-button-icon-size, 32px))"),
+        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-large-icon-size, var(--m3e-button-icon-size, 2rem))"),
         shapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-shape-round, var(--m3e-button-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-shape-square, var(--m3e-button-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.extraLarge}))`),
         selectedShapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-selected-shape-round, var(--m3e-button-selected-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.extraLarge}))`),
         selectedShapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-selected-shape-square, var(--m3e-button-selected-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapePressedMorph: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-shape-pressed-morph, var(--m3e-button-shape-pressed-morph, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.large}))`),
-        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-leading-space, var(--m3e-button-leading-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space600}))`),
-        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-trailing-space, var(--m3e-button-trailing-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space600}))`),
-        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-large-icon-label-space, var(--m3e-button-icon-label-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space150}))`)
+        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-large-leading-space, var(--m3e-button-leading-space, 3rem))"),
+        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-large-trailing-space, var(--m3e-button-trailing-space, 3rem))"),
+        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-large-icon-label-space, var(--m3e-button-icon-label-space, 0.75rem))")
     },
     "extra-large": {
-        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-extra-large-container-height, var(--m3e-button-container-height, 136px)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
+        containerHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`calc(var(--m3e-button-extra-large-container-height, var(--m3e-button-container-height, 8.5rem)) + ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).density.calc(-3)})`),
         outlineThickness: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-large-outline-thickness, var(--m3e-button-outline-thickness, 3px))"),
         labelTextFontSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-label-text-font-size, var(--m3e-button-label-text-font-size, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.large.fontSize}))`),
         labelTextFontWeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-label-text-font-weight, var(--m3e-button-label-text-font-weight, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.large.fontWeight}))`),
         labelTextLineHeight: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-label-text-line-height, var(--m3e-button-label-text-line-height, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.large.lineHeight}))`),
         labelTextTracking: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-label-text-tracking, var(--m3e-button-label-text-tracking, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).typescale.standard.headline.large.tracking}))`),
-        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-large-icon-size, var(--m3e-button-icon-size, 40px))"),
+        iconSize: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-large-icon-size, var(--m3e-button-icon-size, 2.5rem))"),
         shapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-shape-round, var(--m3e-button-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-shape-square, var(--m3e-button-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.extraLarge}))`),
         selectedShapeRound: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-selected-shape-round, var(--m3e-button-selected-shape-round, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.extraLarge}))`),
         selectedShapeSquare: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-selected-shape-square, var(--m3e-button-selected-shape-square, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.full}))`),
         shapePressedMorph: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-shape-pressed-morph, var(--m3e-button-shape-pressed-morph, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).shape.corner.large}))`),
-        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-leading-space, var(--m3e-button-leading-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space800}))`),
-        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-trailing-space, var(--m3e-button-trailing-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space800}))`),
-        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`var(--m3e-button-extra-large-icon-label-space, var(--m3e-button-icon-label-space, ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).measurement.space200}))`)
+        leadingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-large-leading-space, var(--m3e-button-leading-space, 4rem))"),
+        trailingSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-large-trailing-space, var(--m3e-button-trailing-space, 4rem))"),
+        iconLabelSpace: (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("var(--m3e-button-extra-large-icon-label-space, var(--m3e-button-icon-label-space, 1rem))")
     }
 };
 /** @private */ function $d2bb940843202fcb$var$buttonStyle(size) {
-    const selector = (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`:is(:state(--${size}), :--${size})`);
-    return (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t || ($d2bb940843202fcb$var$t = $d2bb940843202fcb$var$_`:host(${0}) .base { height: ${0}; } :host(${0}) .wrapper { padding-inline-start: calc(${0} - calc(var(--_adjacent-shrink, 0px) / 2)); padding-inline-end: calc(${0} - calc(var(--_adjacent-shrink, 0px) / 2)); column-gap: ${0}; } :host(${0}) .label { font-size: ${0}; font-weight: ${0}; line-height: ${0}; letter-spacing: ${0}; } :host(${0}) .icon { font-size: ${0}; --m3e-icon-size: ${0}; } :host(${0}) .base { outline-offset: calc(0px - ${0}); outline-width: ${0}; } :host(:not(:is(:state(--connected), :--connected))${0}:is(:state(--rounded), :--rounded)) .base { border-radius: var(--_button-shape, ${0}); } :host( :is(:state(--connected), :--connected)${0}:is(:state(--rounded), :--rounded)[toggle][selected]:not( :is(:state(--pressed), :--pressed) ) ) .base { border-radius: var(--_button-shape, ${0}); } :host( :not(:is(:state(--connected), :--connected))${0}:is(:state(--rounded), :--rounded)[toggle][selected]:not( :is(:state(--pressed), :--pressed) ) ) .base { border-radius: ${0}; } :host(:not(:is(:state(--connected), :--connected))${0}:is(:state(--square), :--square)) .base { border-radius: ${0}; } :host( :not(:is(:state(--connected), :--connected))${0}:is(:state(--square), :--square)[toggle][selected]:not( :is(:state(--pressed), :--pressed) ) ) .base { border-radius: var(--_button-shape, ${0}); } :host(:not(:is(:state(--connected), :--connected))${0}:is(:state(--pressed), :--pressed)) .base { border-radius: ${0}; } :host(:is(:state(--connected), :--connected)${0}:is(:state(--rounded), :--rounded):not([toggle][selected])) .base { border-start-start-radius: var( --_button-rounded-start-shape, var(--_button-shape, ${0}) ); border-end-start-radius: var( --_button-rounded-start-shape, var(--_button-shape, ${0}) ); border-start-end-radius: var( --_button-rounded-end-shape, var(--_button-shape, ${0}) ); border-end-end-radius: var( --_button-rounded-end-shape, var(--_button-shape, ${0}) ); } :host(:is(:state(--connected), :--connected)${0}:is(:state(--square), :--square)) .base { border-start-start-radius: var(--_button-square-start-shape, ${0}); border-end-start-radius: var(--_button-square-start-shape, ${0}); border-start-end-radius: var(--_button-square-end-shape, ${0}); border-end-end-radius: var(--_button-square-end-shape, ${0}); } :host( :is(:state(--connected), :--connected)${0}:is(:state(--square), :--square)[toggle][selected]:not( :is(:state(--pressed), :--pressed) ) ) .base { border-radius: var(--_button-shape, ${0}); } :host(:is(:state(--connected), :--connected)${0}:is(:state(--pressed), :--pressed)) .base { border-start-start-radius: var(--_button-start-shape-pressed-morph, ${0}); border-end-start-radius: var(--_button-start-shape-pressed-morph, ${0}); border-start-end-radius: var(--_button-end-shape-pressed-morph, ${0}); border-end-end-radius: var(--_button-end-shape-pressed-morph, ${0}); }`), selector, $d2bb940843202fcb$var$ButtonSizeToken[size].containerHeight, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].leadingSpace, $d2bb940843202fcb$var$ButtonSizeToken[size].trailingSpace, $d2bb940843202fcb$var$ButtonSizeToken[size].iconLabelSpace, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextFontSize, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextFontWeight, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextLineHeight, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextTracking, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].iconSize, $d2bb940843202fcb$var$ButtonSizeToken[size].iconSize, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].outlineThickness, $d2bb940843202fcb$var$ButtonSizeToken[size].outlineThickness, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].selectedShapeRound, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].selectedShapeSquare, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].selectedShapeSquare, selector, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph);
+    return (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t || ($d2bb940843202fcb$var$t = $d2bb940843202fcb$var$_`:host([size="${0}"]) .base { height: ${0}; } :host([size="${0}"]) .wrapper { padding-inline-start: ${0}; padding-inline-end: ${0}; column-gap: ${0}; } :host( [size="${0}"]:state(-grouped):not(:state(-connected)):state(-adjacent-pressed):not( :state(-pressed) ) ) .wrapper { padding-inline-start: calc( ${0} - calc( calc(var(--_adjacent-button-width) * var(--m3e-standard-button-group-width-multiplier, 0.15)) / 4.25 ) ); padding-inline-end: calc( ${0} - calc( calc(var(--_adjacent-button-width) * var(--m3e-standard-button-group-width-multiplier, 0.15)) / 4.25 ) ); } :host([size="${0}"]) .label { font-size: ${0}; font-weight: ${0}; line-height: ${0}; letter-spacing: ${0}; } :host([size="${0}"]) .icon { font-size: ${0}; --m3e-icon-size: ${0}; } :host([size="${0}"]) .base { outline-offset: calc(0px - ${0}); outline-width: ${0}; } :host(:not(:state(-connected))[size="${0}"][shape="rounded"]) .base { border-radius: var(--_button-shape, ${0}); } :host(:not(:state(-connected))[size="${0}"][shape="rounded"][toggle][selected]:not(:state(-pressed))) .base { border-radius: ${0}; } :host(:not(:state(-connected))[size="${0}"][shape="square"]) .base { border-radius: ${0}; } :host(:not(:state(-connected))[size="${0}"][shape="square"][toggle][selected]:not(:state(-pressed))) .base { border-radius: var(--_button-shape, ${0}); } :host(:not(:state(-connected))[size="${0}"]:state(-pressed)) .base { border-radius: ${0}; } :host(:state(-connected)[size="${0}"][shape="rounded"]) .base { border-start-start-radius: var( --_button-rounded-start-shape, var(--_button-shape, ${0}) ); border-end-start-radius: var( --_button-rounded-start-shape, var(--_button-shape, ${0}) ); border-start-end-radius: var( --_button-rounded-end-shape, var(--_button-shape, ${0}) ); border-end-end-radius: var( --_button-rounded-end-shape, var(--_button-shape, ${0}) ); } :host(:state(-connected)[size="${0}"][shape="square"]) .base { border-start-start-radius: var(--_button-square-start-shape, ${0}); border-end-start-radius: var(--_button-square-start-shape, ${0}); border-start-end-radius: var(--_button-square-end-shape, ${0}); border-end-end-radius: var(--_button-square-end-shape, ${0}); } :host(:state(-connected)[size="${0}"][shape="square"][toggle][selected]:not(:state(-pressed))) .base { border-radius: var(--_button-shape, ${0}); } :host(:state(-connected)[size="${0}"]:state(-pressed)) .base { border-start-start-radius: var(--_button-start-shape-pressed-morph, ${0}); border-end-start-radius: var(--_button-start-shape-pressed-morph, ${0}); border-start-end-radius: var(--_button-end-shape-pressed-morph, ${0}); border-end-end-radius: var(--_button-end-shape-pressed-morph, ${0}); }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].containerHeight, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].leadingSpace, $d2bb940843202fcb$var$ButtonSizeToken[size].trailingSpace, $d2bb940843202fcb$var$ButtonSizeToken[size].iconLabelSpace, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].leadingSpace, $d2bb940843202fcb$var$ButtonSizeToken[size].trailingSpace, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextFontSize, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextFontWeight, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextLineHeight, $d2bb940843202fcb$var$ButtonSizeToken[size].labelTextTracking, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].iconSize, $d2bb940843202fcb$var$ButtonSizeToken[size].iconSize, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].outlineThickness, $d2bb940843202fcb$var$ButtonSizeToken[size].outlineThickness, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].selectedShapeRound, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].selectedShapeSquare, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeRound, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, $d2bb940843202fcb$var$ButtonSizeToken[size].shapeSquare, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].selectedShapeSquare, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(size), $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph, $d2bb940843202fcb$var$ButtonSizeToken[size].shapePressedMorph);
 }
 /**
  * Size variant styles for `M3eButtonElement`.
@@ -6668,8 +6139,8 @@ let $d2bb940843202fcb$var$_ = (t)=>t, $d2bb940843202fcb$var$t, $d2bb940843202fcb
 /**
  * Baseline styles for `M3eButtonElement`.
  * @internal
- */ const $d2bb940843202fcb$var$ButtonStyle = (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t1 || ($d2bb940843202fcb$var$t1 = $d2bb940843202fcb$var$_`:host { display: inline-block; outline: none; user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); } :host([hidden]) { display: none; } .base { box-sizing: border-box; vertical-align: middle; display: inline-flex; align-items: center; justify-content: center; position: relative; width: 100%; transition: ${0}; } .touch { position: absolute; height: 48px; left: 0; right: 0; } :host(:is(:state(--pressed), :--pressed)) .base, :host(:is(:state(--resting), :--resting)) .base { transition: ${0}; } .wrapper { box-sizing: border-box; width: 100%; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; } .label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: ${0}; } .icon { transition: ${0}; } :host(:not(:disabled):not([disabled-interactive])) { cursor: pointer; } :host([disabled-interactive]) { cursor: not-allowed; } ::slotted([slot="icon"]), ::slotted([slot="selected-icon"]), ::slotted([slot="trailing-icon"]) { font-size: inherit !important; flex: none; } ::slotted(svg[slot="icon"]), ::slotted(svg[slot="selected-icon"]), ::slotted(svg[slot="trailing-icon"]) { width: 1em; height: 1em; } :host([toggle]:not([selected])) .base.with-selected-icon slot[name="selected-icon"], :host([toggle][selected]) .base.with-selected-icon slot[name="icon"] { display: none; } a { all: unset; display: block; position: absolute; top: 0px; left: 0px; right: 0px; bottom: 0px; z-index: 1; } :host(:is(:state(--grouped), :--grouped):is(:state(--connected), :--connected)) { flex: 1 1 auto; } :host(:is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected))) { transition: ${0}; } :host(:is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected))) .wrapper { transition: ${0}; } :host(:is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected))) { flex-shrink: 0; flex-grow: 0; } :host( :is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected)):not( :is(:state(--pressed), :--pressed, :state(--adjacent-pressed), :--adjacent-pressed) ) ) { width: var(--_button-width); } :host( :is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected)):not( :is(:state(--pressed), :--pressed) ):is(:state(--adjacent-pressed), :--adjacent-pressed) ) { width: calc(var(--_button-width) - var(--_adjacent-shrink, 0px)); } :host( :is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected)):is( :state(--pressed), :--pressed ):not([disabled-interactive]):not(:disabled) ) { width: calc( var(--_button-width) + calc(var(--_button-width) * var(--m3e-standard-button-group-width-multiplier, 0.15)) ); } :host( :is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected)):is( :state(--adjacent-pressed), :--adjacent-pressed ):not(:is(:state(--pressed), :--pressed)) ) .label { text-overflow: clip; } @media (forced-colors: active) { .base, .label, .icon { transition: none; } :host(:is(:state(--pressed), :--pressed)) .base, :host(:is(:state(--resting), :--resting)) .base { transition: ${0}; } :host(:not(:disabled):not([disabled-interactive]):not([toggle])) .base { background-color: ButtonFace !important; outline-color: ButtonText !important; } :host(:not(:disabled):not([disabled-interactive]):not([toggle])) .label, :host(:not(:disabled):not([disabled-interactive]):not([toggle])) .icon { color: ButtonText !important; } :host(:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .base { background-color: ButtonFace !important; outline-color: ButtonText !important; } :host(:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .label, :host(:hover:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .label, :host(:not(:disabled):not([disabled-interactive])[toggle]:not([selected]):focus) .label, :host(:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .icon, :host(:hover:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .icon, :host(:not(:disabled):not([disabled-interactive])[toggle]:not([selected]):focus) .icon { color: ButtonText !important; } :host(:not(:disabled):not([disabled-interactive])[toggle][selected]) .base { background-color: ButtonText !important; outline: none !important; } :host(:not(:disabled):not([disabled-interactive])[toggle][selected]) .label, :host(:hover:not(:disabled):not([disabled-interactive])[toggle][selected]) .label, :host(:not(:disabled):not([disabled-interactive])[toggle][selected]:focus) .label, :host(:not(:disabled):not([disabled-interactive])[toggle][selected]) .icon, :host(:hover:not(:disabled):not([disabled-interactive])[toggle][selected]) .icon, :host(:not(:disabled):not([disabled-interactive])[toggle][selected]:focus) .icon { forced-color-adjust: none; color: ButtonFace !important; background-color: ButtonText !important; } :host(:disabled) .base, :host([disabled-interactive]) .base { outline-color: GrayText !important; background-color: unset !important; } :host(:disabled) .label, :host([disabled-interactive]) .label, :host(:disabled) .icon, :host([disabled-interactive]) .icon { color: GrayText !important; } .base { outline-style: solid; } :host(:is(:state(--extra-small), :--extra-small)) .base { outline-offset: calc(0px - var(--m3e-button-extra-small-outline-thickness, 1px)); outline-width: var(--m3e-button-extra-small-outline-thickness, 1px); } :host(:is(:state(--small), :--small)) .base { outline-offset: calc(0px - var(--m3e-button-small-outline-thickness, 1px)); outline-width: var(--m3e-button-small-outline-thickness, 1px); } :host(:is(:state(--medium), :--medium)) .base { outline-offset: calc(0px - var(--m3e-button-medium-outline-thickness, 1px)); outline-width: var(--m3e-button-medium-outline-thickness, 1px); } :host(:is(:state(--large), :--large)) .base { outline-offset: calc(0px - var(--m3e-button-large-outline-thickness, 2px)); outline-width: var(--m3e-button-large-outline-thickness, 2px); } :host(:is(:state(--extra-large), :--extra-large)) .base { outline-offset: calc(0px - var(--m3e-button-extra-large-outline-thickness, 3px)); outline-width: var(--m3e-button-extra-large-outline-thickness, 3px); } } @media (prefers-reduced-motion) { :host(:is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected))), :host(:is(:state(--grouped), :--grouped):not(:is(:state(--connected), :--connected))) .wrapper, :host(:is(:state(--pressed), :--pressed)) .base, :host(:is(:state(--resting), :--resting)) .base, .base, .label, .icon { transition: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard},
-          border-radius ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`width ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`padding-inline ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`border-radius ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`));
+ */ const $d2bb940843202fcb$var$ButtonStyle = (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t1 || ($d2bb940843202fcb$var$t1 = $d2bb940843202fcb$var$_`:host { display: inline-block; outline: none; user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); } .base { box-sizing: border-box; vertical-align: middle; display: inline-flex; align-items: center; justify-content: center; position: relative; width: 100%; transition: ${0}; } .touch { position: absolute; height: 3rem; left: 0; right: 0; } :host(:state(-pressed)) .base, :host(:state(-resting)) .base { transition: ${0}; } .wrapper { width: 100%; overflow: hidden; display: inline-flex; align-items: center; } .label { justify-self: center; flex: 1 1 auto; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: ${0}; } .icon { transition: ${0}; } :host(:not(:disabled):not([disabled-interactive])) { cursor: pointer; } :host([disabled-interactive]) { cursor: not-allowed; } ::slotted([slot="icon"]), ::slotted([slot="selected-icon"]), ::slotted([slot="trailing-icon"]) { font-size: inherit !important; flex: none; } ::slotted(svg[slot="icon"]), ::slotted(svg[slot="selected-icon"]), ::slotted(svg[slot="trailing-icon"]) { width: 1em; height: 1em; } :host([toggle]:not([selected])) .base.with-selected-icon slot[name="selected-icon"], :host([toggle][selected]) .base.with-selected-icon slot[name="icon"] { display: none; } a { all: unset; display: block; position: absolute; top: 0px; left: 0px; right: 0px; bottom: 0px; z-index: 1; } :host(:state(-grouped):state(-connected)) { flex: 1 1 auto; } :host(:state(-grouped):not(:state(-connected))) { transition: ${0}; } :host(:state(-grouped):not(:state(-connected)):not(:state(-adjacent-pressed)):not(:state(-pressed))) { flex-shrink: 0; flex-grow: 0; } :host(:state(-grouped):not(:state(-connected)):state(-adjacent-pressed):not(:state(-pressed))) { flex-shrink: 1; min-width: 0; } :host(:state(-grouped):not(:state(-connected)):state(-adjacent-pressed):not(:state(-pressed))) .label { text-overflow: clip; } :host(:state(-grouped):not(:state(-connected)):state(-pressed):not([disabled-interactive]):not(:disabled)) { flex-shrink: 0; flex-basis: calc( var(--_button-width) + calc(var(--_button-width) * var(--m3e-standard-button-group-width-multiplier, 0.15)) ); } @media (forced-colors: active) { .base, .label, .icon { transition: none; } :host(:state(-pressed)) .base, :host(:state(-resting)) .base { transition: ${0}; } :host([variant]:not(:disabled):not([disabled-interactive]):not([toggle])) .base { background-color: ButtonFace; outline-color: ButtonText; } :host([variant]:not(:disabled):not([disabled-interactive]):not([toggle])) .label, :host([variant]:not(:disabled):not([disabled-interactive]):not([toggle])) .icon { color: ButtonText; } :host([variant]:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .base { background-color: ButtonFace; outline-color: ButtonText; } :host([variant]:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .label, :host([variant]:not(:disabled):not([disabled-interactive])[toggle]:not([selected])) .icon { color: ButtonText; } :host([variant]:not(:disabled):not([disabled-interactive])[toggle][selected]) .base { background-color: ButtonText; outline: none; } :host([variant]:not(:disabled):not([disabled-interactive])[toggle][selected]) .label, :host([variant]:not(:disabled):not([disabled-interactive])[toggle][selected]) .icon { forced-color-adjust: none; color: ButtonFace; background-color: ButtonText; } :host([variant]:disabled) .base, :host([variant][disabled-interactive]) .base { outline-color: GrayText; background-color: unset; } :host([variant]:disabled) .label, :host([variant][disabled-interactive]) .label, :host([variant]:disabled) .icon, :host([variant][disabled-interactive]) .icon { color: GrayText; } .base { outline-style: solid; } :host([size="extra-small"]) .base { outline-offset: calc(0px - var(--m3e-button-extra-small-outline-thickness, 1px)); outline-width: var(--m3e-button-extra-small-outline-thickness, 1px); } :host([size="small"]) .base { outline-offset: calc(0px - var(--m3e-button-small-outline-thickness, 1px)); outline-width: var(--m3e-button-small-outline-thickness, 1px); } :host([size="medium"]) .base { outline-offset: calc(0px - var(--m3e-button-medium-outline-thickness, 1px)); outline-width: var(--m3e-button-medium-outline-thickness, 1px); } :host([size="large"]) .base { outline-offset: calc(0px - var(--m3e-button-large-outline-thickness, 2px)); outline-width: var(--m3e-button-large-outline-thickness, 2px); } :host([size="extra-large"]) .base { outline-offset: calc(0px - var(--m3e-button-extra-large-outline-thickness, 3px)); outline-width: var(--m3e-button-extra-large-outline-thickness, 3px); } } @media (prefers-reduced-motion) { :host(:state(-pressed)) .base, :host(:state(-resting)) .base, .base, .label, .icon { transition: none; } }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`background-color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard},
+          border-radius ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`color ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.duration.short4} ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.easing.standard}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`padding-inline ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`border-radius ${(0, $2795e4e0258f7c7d$export$b6ce77d07cd22443).motion.spring.fastEffects}`));
 /**
  * Component design tokens that control the appearance variants of `M3eButtonElement`.
  * @internal
@@ -6966,9 +6437,8 @@ let $d2bb940843202fcb$var$_ = (t)=>t, $d2bb940843202fcb$var$t, $d2bb940843202fcb
     }
 };
 /** @private */ function $d2bb940843202fcb$var$buttonVariantStyle(variant) {
-    const selector = (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(`:is(:state(--${variant}), :--${variant})`);
     var _ButtonVariantToken_variant_containerColor, _ButtonVariantToken_variant_containerElevation, _ButtonVariantToken_variant_hover_containerElevation, _ButtonVariantToken_variant_focus_containerElevation, _ButtonVariantToken_variant_pressed_containerElevation, _ButtonVariantToken_variant_unselectedContainerColor, _ButtonVariantToken_variant_selectedContainerColor, _ButtonVariantToken_variant_outlineColor, _ButtonVariantToken_variant_focus_outlineColor, _ButtonVariantToken_variant_hover_outlineColor, _ButtonVariantToken_variant_pressed_outlineColor, _ButtonVariantToken_variant_disabled_containerElevation, _ButtonVariantToken_variant_disabled_outlineColor;
-    return (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t2 || ($d2bb940843202fcb$var$t2 = $d2bb940843202fcb$var$_`:host(${0}:not(:disabled):not([disabled-interactive])) .base { background-color: ${0}; --m3e-state-layer-hover-color: ${0}; --m3e-state-layer-hover-opacity: ${0}; --m3e-state-layer-focus-color: ${0}; --m3e-state-layer-focus-opacity: ${0}; --m3e-ripple-color: ${0}; --m3e-ripple-opacity: ${0}; --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; --m3e-elevation-focus-level: ${0}; --m3e-elevation-pressed-level: ${0}; } :host(${0}[toggle]:not([selected]):not(:disabled):not([disabled-interactive])) .base { background-color: ${0}; --m3e-state-layer-hover-color: ${0}; --m3e-state-layer-focus-color: ${0}; --m3e-ripple-color: ${0}; } :host(${0}[toggle][selected]:not(:disabled):not([disabled-interactive])) .base { background-color: ${0}; --m3e-state-layer-hover-color: ${0}; --m3e-state-layer-focus-color: ${0}; --m3e-ripple-color: ${0}; } :host(${0}:not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host(${0}:focus:not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host(${0}:hover:not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host(${0}:is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host(${0}:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}[toggle]:not([selected]):not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}[toggle][selected]:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}:focus:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}[toggle]:not([selected]):focus:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}[toggle][selected]:focus:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}:hover:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}[toggle]:not([selected]):hover:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}[toggle][selected]:hover:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}:is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host( ${0}[toggle]:not([selected]):is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive]) ) .label { color: ${0}; } :host(${0}[toggle][selected]:is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host(${0}:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}[toggle]:not([selected]):not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}[toggle][selected]:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}:focus:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}[toggle]:not([selected]):focus:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}[toggle][selected]:focus:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}:hover:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}[toggle]:not([selected]):hover:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}[toggle][selected]:hover:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}:is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host( ${0}[toggle]:not([selected]):is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive]) ) .icon { color: ${0}; } :host(${0}[toggle][selected]:is(:state(--pressed), :--pressed):not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host(${0}:disabled) .base, :host(${0}[disabled-interactive]) .base { --m3e-elevation-level: ${0}; outline-color: ${0}; background-color: color-mix( in srgb, ${0} ${0}, transparent ); } :host(${0}:disabled) .label, :host(${0}[disabled-interactive]) .label { color: color-mix( in srgb, ${0} ${0}, transparent ); } :host(${0}:disabled) .icon, :host(${0}[disabled-interactive]) .icon { color: color-mix( in srgb, ${0} ${0}, transparent ); }`), selector, (_ButtonVariantToken_variant_containerColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].containerColor) !== null && _ButtonVariantToken_variant_containerColor !== void 0 ? _ButtonVariantToken_variant_containerColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.stateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.stateLayerOpacity, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.stateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.stateLayerOpacity, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.stateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.stateLayerOpacity, (_ButtonVariantToken_variant_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].containerElevation) !== null && _ButtonVariantToken_variant_containerElevation !== void 0 ? _ButtonVariantToken_variant_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_hover_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.containerElevation) !== null && _ButtonVariantToken_variant_hover_containerElevation !== void 0 ? _ButtonVariantToken_variant_hover_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_focus_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.containerElevation) !== null && _ButtonVariantToken_variant_focus_containerElevation !== void 0 ? _ButtonVariantToken_variant_focus_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_pressed_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.containerElevation) !== null && _ButtonVariantToken_variant_pressed_containerElevation !== void 0 ? _ButtonVariantToken_variant_pressed_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), selector, (_ButtonVariantToken_variant_unselectedContainerColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].unselectedContainerColor) !== null && _ButtonVariantToken_variant_unselectedContainerColor !== void 0 ? _ButtonVariantToken_variant_unselectedContainerColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.unselectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.unselectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.unselectedStateLayerColor, selector, (_ButtonVariantToken_variant_selectedContainerColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].selectedContainerColor) !== null && _ButtonVariantToken_variant_selectedContainerColor !== void 0 ? _ButtonVariantToken_variant_selectedContainerColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.selectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.selectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.selectedStateLayerColor, selector, (_ButtonVariantToken_variant_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].outlineColor) !== null && _ButtonVariantToken_variant_outlineColor !== void 0 ? _ButtonVariantToken_variant_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), selector, (_ButtonVariantToken_variant_focus_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.outlineColor) !== null && _ButtonVariantToken_variant_focus_outlineColor !== void 0 ? _ButtonVariantToken_variant_focus_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), selector, (_ButtonVariantToken_variant_hover_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.outlineColor) !== null && _ButtonVariantToken_variant_hover_outlineColor !== void 0 ? _ButtonVariantToken_variant_hover_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), selector, (_ButtonVariantToken_variant_pressed_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.outlineColor) !== null && _ButtonVariantToken_variant_pressed_outlineColor !== void 0 ? _ButtonVariantToken_variant_pressed_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].labelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].unselectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].selectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.labelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.unselectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.selectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.labelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.unselectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.selectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.labelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.unselectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.selectedLabelTextColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].iconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].unselectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].selectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.iconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.unselectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.selectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.iconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.unselectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.selectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.iconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.unselectedIconColor, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.selectedIconColor, selector, selector, (_ButtonVariantToken_variant_disabled_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.containerElevation) !== null && _ButtonVariantToken_variant_disabled_containerElevation !== void 0 ? _ButtonVariantToken_variant_disabled_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_disabled_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.outlineColor) !== null && _ButtonVariantToken_variant_disabled_outlineColor !== void 0 ? _ButtonVariantToken_variant_disabled_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.containerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.containerOpacity, selector, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.labelTextColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.labelTextOpacity, selector, selector, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.iconColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.iconOpacity);
+    return (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t2 || ($d2bb940843202fcb$var$t2 = $d2bb940843202fcb$var$_`:host([variant="${0}"]:not(:disabled):not([disabled-interactive])) .base { background-color: ${0}; --m3e-state-layer-hover-color: ${0}; --m3e-state-layer-hover-opacity: ${0}; --m3e-state-layer-focus-color: ${0}; --m3e-state-layer-focus-opacity: ${0}; --m3e-ripple-color: ${0}; --m3e-ripple-opacity: ${0}; --m3e-elevation-level: ${0}; --m3e-elevation-hover-level: ${0}; --m3e-elevation-focus-level: ${0}; --m3e-elevation-pressed-level: ${0}; } :host([variant="${0}"][toggle]:not([selected]):not(:disabled):not([disabled-interactive])) .base { background-color: ${0}; --m3e-state-layer-hover-color: ${0}; --m3e-state-layer-focus-color: ${0}; --m3e-ripple-color: ${0}; } :host([variant="${0}"][toggle][selected]:not(:disabled):not([disabled-interactive])) .base { background-color: ${0}; --m3e-state-layer-hover-color: ${0}; --m3e-state-layer-focus-color: ${0}; --m3e-ripple-color: ${0}; } :host([variant="${0}"]:not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host([variant="${0}"]:focus:not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host([variant="${0}"]:hover:not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host([variant="${0}"]:state(-pressed):not(:disabled):not([disabled-interactive])) .base { outline-color: ${0}; } :host([variant="${0}"]:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"][toggle]:not([selected]):not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"][toggle][selected]:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"]:focus:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"][toggle]:not([selected]):focus:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"][toggle][selected]:focus:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"]:hover:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"][toggle]:not([selected]):hover:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"][toggle][selected]:hover:not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host([variant="${0}"]:state(-pressed):not(:disabled):not([disabled-interactive])) .label { color: ${0}; } :host( [variant="${0}"][toggle]:not([selected]):state(-pressed):not(:disabled):not( [disabled-interactive] ) ) .label { color: ${0}; } :host( [variant="${0}"][toggle][selected]:state(-pressed):not(:disabled):not([disabled-interactive]) ) .label { color: ${0}; } :host([variant="${0}"]:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"][toggle]:not([selected]):not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"][toggle][selected]:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"]:focus:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"][toggle]:not([selected]):focus:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"][toggle][selected]:focus:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"]:hover:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"][toggle]:not([selected]):hover:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"][toggle][selected]:hover:not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host([variant="${0}"]:state(-pressed):not(:disabled):not([disabled-interactive])) .icon { color: ${0}; } :host( [variant="${0}"][toggle]:not([selected]):state(-pressed):not(:disabled):not( [disabled-interactive] ) ) .icon { color: ${0}; } :host( [variant="${0}"][toggle][selected]:state(-pressed):not(:disabled):not([disabled-interactive]) ) .icon { color: ${0}; } :host([variant="${0}"]:disabled) .base, :host([variant="${0}"][disabled-interactive]) .base { --m3e-elevation-level: ${0}; outline-color: ${0}; background-color: color-mix( in srgb, ${0} ${0}, transparent ); } :host([variant="${0}"]:disabled) .label, :host([variant="${0}"][disabled-interactive]) .label { color: color-mix( in srgb, ${0} ${0}, transparent ); } :host([variant="${0}"]:disabled) .icon, :host([variant="${0}"][disabled-interactive]) .icon { color: color-mix( in srgb, ${0} ${0}, transparent ); }`), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_containerColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].containerColor) !== null && _ButtonVariantToken_variant_containerColor !== void 0 ? _ButtonVariantToken_variant_containerColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.stateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.stateLayerOpacity, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.stateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.stateLayerOpacity, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.stateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.stateLayerOpacity, (_ButtonVariantToken_variant_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].containerElevation) !== null && _ButtonVariantToken_variant_containerElevation !== void 0 ? _ButtonVariantToken_variant_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_hover_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.containerElevation) !== null && _ButtonVariantToken_variant_hover_containerElevation !== void 0 ? _ButtonVariantToken_variant_hover_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_focus_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.containerElevation) !== null && _ButtonVariantToken_variant_focus_containerElevation !== void 0 ? _ButtonVariantToken_variant_focus_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_pressed_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.containerElevation) !== null && _ButtonVariantToken_variant_pressed_containerElevation !== void 0 ? _ButtonVariantToken_variant_pressed_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_unselectedContainerColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].unselectedContainerColor) !== null && _ButtonVariantToken_variant_unselectedContainerColor !== void 0 ? _ButtonVariantToken_variant_unselectedContainerColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.unselectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.unselectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.unselectedStateLayerColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_selectedContainerColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].selectedContainerColor) !== null && _ButtonVariantToken_variant_selectedContainerColor !== void 0 ? _ButtonVariantToken_variant_selectedContainerColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.selectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.selectedStateLayerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.selectedStateLayerColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].outlineColor) !== null && _ButtonVariantToken_variant_outlineColor !== void 0 ? _ButtonVariantToken_variant_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_focus_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.outlineColor) !== null && _ButtonVariantToken_variant_focus_outlineColor !== void 0 ? _ButtonVariantToken_variant_focus_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_hover_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.outlineColor) !== null && _ButtonVariantToken_variant_hover_outlineColor !== void 0 ? _ButtonVariantToken_variant_hover_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_pressed_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.outlineColor) !== null && _ButtonVariantToken_variant_pressed_outlineColor !== void 0 ? _ButtonVariantToken_variant_pressed_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].labelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].unselectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].selectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.labelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.unselectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.selectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.labelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.unselectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.selectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.labelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.unselectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.selectedLabelTextColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].iconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].unselectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].selectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.iconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.unselectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].focus.selectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.iconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.unselectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].hover.selectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.iconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.unselectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].pressed.selectedIconColor, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (_ButtonVariantToken_variant_disabled_containerElevation = $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.containerElevation) !== null && _ButtonVariantToken_variant_disabled_containerElevation !== void 0 ? _ButtonVariantToken_variant_disabled_containerElevation : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), (_ButtonVariantToken_variant_disabled_outlineColor = $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.outlineColor) !== null && _ButtonVariantToken_variant_disabled_outlineColor !== void 0 ? _ButtonVariantToken_variant_disabled_outlineColor : (0, $c60305268e0a629a$export$8d80f9cac07cdb3)("unset"), $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.containerColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.containerOpacity, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.labelTextColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.labelTextOpacity, (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), (0, $c60305268e0a629a$export$8d80f9cac07cdb3)(variant), $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.iconColor, $d2bb940843202fcb$var$ButtonVariantToken[variant].disabled.iconOpacity);
 }
 /**
  * Appearance variant styles for `M3eButtonElement`.
@@ -6979,9 +6449,9 @@ let $d2bb940843202fcb$var$_ = (t)=>t, $d2bb940843202fcb$var$t, $d2bb940843202fcb
     $d2bb940843202fcb$var$buttonVariantStyle("outlined"),
     $d2bb940843202fcb$var$buttonVariantStyle("filled"),
     $d2bb940843202fcb$var$buttonVariantStyle("tonal"),
-    (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t3 || ($d2bb940843202fcb$var$t3 = $d2bb940843202fcb$var$_`:host(:is(:state(--outlined), :--outlined):not([toggle][selected]):not(:disabled):not([disabled-interactive])) .base { outline-style: solid; }`))
+    (0, $c60305268e0a629a$export$dbf350e5966cf602)($d2bb940843202fcb$var$t3 || ($d2bb940843202fcb$var$t3 = $d2bb940843202fcb$var$_`:host([variant="outlined"]:not([toggle][selected]):not(:disabled):not([disabled-interactive])) .base { outline-style: solid; }`))
 ];
-var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3eButtonElement_clickHandler, $d2bb940843202fcb$var$_M3eButtonElement_applyVariant, $d2bb940843202fcb$var$_M3eButtonElement_applyShape, $d2bb940843202fcb$var$_M3eButtonElement_applySize, $d2bb940843202fcb$var$_M3eButtonElement_handleClick, $d2bb940843202fcb$var$_M3eButtonElement_handleSelectedIconSlotChange, $d2bb940843202fcb$var$_M3eButtonElement_updateButtonShape, $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange, $d2bb940843202fcb$var$_M3eButtonElement_cleanupAdjacentPressed;
+var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3eButtonElement_clickHandler, $d2bb940843202fcb$var$_M3eButtonElement_handleClick, $d2bb940843202fcb$var$_M3eButtonElement_handleSelectedIconSlotChange, $d2bb940843202fcb$var$_M3eButtonElement_updateButtonShape, $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange;
 /**
  * A button users interact with to perform an action.
  *
@@ -7016,7 +6486,7 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
  *
  * @attr disabled - Whether the element is disabled.
  * @attr disabled-interactive - Whether the element is disabled and interactive.
- * @attr download - Whether the `target` of the link button will be downloaded, optionally specifying the new name of the file.
+ * @attr download - A value indicating whether the `target` of the link button will be downloaded, optionally specifying the new name of the file.
  * @attr href - The URL to which the link button points.
  * @attr name - The name of the element, submitted as a pair with the element's `value` as part of form data, when the element is used to submit a form.
  * @attr rel - The relationship between the `target` of the link button and the document.
@@ -7029,10 +6499,9 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
  * @attr value - The value associated with the element's name when it's submitted with form data.
  * @attr variant - The appearance variant of the button.
  *
- * @fires beforeinput - Dispatched before a toggle button's selected state changes.
  * @fires input - Dispatched when a toggle button's selected state changes.
  * @fires change - Dispatched when a toggle button's selected state changes.
- * @fires click - Dispatched when the element is clicked.
+ * @fires click - Emitted when the element is clicked.
  *
  * @cssprop --m3e-button-container-height - Height of the button container, for all size variants.
  * @cssprop --m3e-button-outline-thickness - Thickness of the button outline, for all size variants.
@@ -7421,7 +6890,7 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
  * @cssprop --m3e-text-button-pressed-selected-state-layer-color - Pressed selected state layer color, for the text variant.
  */ let $d2bb940843202fcb$export$df1260532f1fcc98 = class M3eButtonElement extends (0, $2795e4e0258f7c7d$export$d564d59935f4debe)((0, $2795e4e0258f7c7d$export$29d11c0fe2fc51d8)((0, $2795e4e0258f7c7d$export$f7d03dabd73ead6b)((0, $2795e4e0258f7c7d$export$35a3bebf7ef2d934)((0, $2795e4e0258f7c7d$export$3d1d3384b4efc6c3)((0, $2795e4e0258f7c7d$export$9a986b15f53d6d10)((0, $2795e4e0258f7c7d$export$282c9fa792fbac93)((0, $2795e4e0258f7c7d$export$46919bad18fb2f76)((0, $08f2bff00ea64ee4$export$3f2f9f5909897157), "button"), true))))))) {
     /** Whether the button is contained by a button group. */ get grouped() {
-        return (0, $2795e4e0258f7c7d$export$6bae5520ca265d22)(this, "--grouped");
+        return (0, $2795e4e0258f7c7d$export$6bae5520ca265d22)(this, "-grouped");
     }
     /** @inheritdoc */ render() {
         return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($d2bb940843202fcb$var$t7 || ($d2bb940843202fcb$var$t7 = $d2bb940843202fcb$var$_`<div class="base"><m3e-elevation class="elevation" ?disabled="${0}"></m3e-elevation><m3e-state-layer class="state-layer" ?disabled="${0}"></m3e-state-layer><m3e-focus-ring class="focus-ring" ?disabled="${0}"></m3e-focus-ring><m3e-ripple class="ripple" ?disabled="${0}"></m3e-ripple><div class="touch" aria-hidden="true"></div>${0}<div class="wrapper">${0}<slot class="icon" name="icon" aria-hidden="true"></slot><div class="label">${0}</div><slot class="icon" name="trailing-icon" aria-hidden="true"></slot></div></div>`), this.disabled || this.disabledInteractive, this.disabled || this.disabledInteractive, this.disabled, this.disabled || this.disabledInteractive, this[0, $2795e4e0258f7c7d$export$6118a8e97d251010](), this.toggle ? (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($d2bb940843202fcb$var$t4 || ($d2bb940843202fcb$var$t4 = $d2bb940843202fcb$var$_`<slot class="icon" name="selected-icon" aria-hidden="true" @slotchange="${0}"></slot>`), (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_handleSelectedIconSlotChange)) : (0, $5e4f263f2dad39fc$export$45b790e32b2810ee), this.toggle && this.selected ? (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($d2bb940843202fcb$var$t5 || ($d2bb940843202fcb$var$t5 = $d2bb940843202fcb$var$_`<slot name="selected"><slot></slot></slot>`)) : (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($d2bb940843202fcb$var$t6 || ($d2bb940843202fcb$var$t6 = $d2bb940843202fcb$var$_`<slot></slot>`)));
@@ -7429,30 +6898,21 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
     /** @inheritdoc */ connectedCallback() {
         super.connectedCallback();
         this.addEventListener("click", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_clickHandler, "f"));
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_applyVariant).call(this);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_applyShape).call(this);
-        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_applySize).call(this);
     }
     /** @inheritdoc */ disconnectedCallback() {
         var _this__base;
         super.disconnectedCallback();
         [
-            "--pressed",
-            "--resting",
-            "--grouped",
-            "--connected"
+            "-pressed",
+            "-resting",
+            "-grouped",
+            "-connected"
         ].forEach((x)=>(0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, x));
         (_this__base = this._base) === null || _this__base === void 0 ? void 0 : _this__base.style.removeProperty("--_button-shape");
         this.style.removeProperty("--_button-width");
-        this.style.removeProperty("--_adjacent-shrink");
-        (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, "--adjacent-pressed");
+        this.style.removeProperty("--_adjacent-button-width");
+        (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, "-adjacent-pressed");
         this.removeEventListener("click", (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_clickHandler, "f"));
-    }
-    /** @inheritdoc */ willUpdate(_changedProperties) {
-        super.willUpdate(_changedProperties);
-        if (_changedProperties.has("variant")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_applyVariant).call(this);
-        if (_changedProperties.has("shape")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_applyShape).call(this);
-        if (_changedProperties.has("size")) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_applySize).call(this);
     }
     /** @inheritdoc */ firstUpdated(_changedProperties) {
         super.firstUpdated(_changedProperties);
@@ -7466,8 +6926,8 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
     /** @inheritdoc */ updated(_changedProperties) {
         super.updated(_changedProperties);
         if (_changedProperties.has("disabled") && this.disabled || _changedProperties.has("disabledInteractive") && this.disabledInteractive) {
-            (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, "--pressed");
-            (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, "--resting");
+            (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, "-pressed");
+            (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(this, "-resting");
         }
         if (_changedProperties.has("toggle") || _changedProperties.has("selected")) {
             this.ariaPressed = this.toggle ? `${this.selected}` : null;
@@ -7475,15 +6935,14 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
         }
     }
     /** @private */ _handleResize() {
-        if (this.grouped && !(0, $2795e4e0258f7c7d$export$6bae5520ca265d22)(this, "--no-resize") && this !== document.activeElement) {
-            this.style.setProperty("--_button-width", `${this.getBoundingClientRect().width}px`);
+        if (this.grouped && !(0, $2795e4e0258f7c7d$export$6bae5520ca265d22)(this, "-pressed")) {
+            this.style.setProperty("--_button-width", `${this.clientWidth}px`);
             (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_updateButtonShape).call(this, true);
         }
     }
     constructor(){
         super();
         $d2bb940843202fcb$var$_M3eButtonElement_instances.add(this);
-        /** @internal */ this._adjacentPressedTimeout = -1;
         /** @private */ $d2bb940843202fcb$var$_M3eButtonElement_clickHandler.set(this, (e)=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_handleClick).call(this, e));
         /**
      * The appearance variant of the button.
@@ -7506,7 +6965,9 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
      * @default false
      */ this.selected = false;
         new (0, $2795e4e0258f7c7d$export$8ba29cfbcbd8efc8)(this, {
-            callback: ()=>this._handleResize()
+            callback: ()=>{
+                if (this.grouped) this._handleResize();
+            }
         });
         new (0, $2795e4e0258f7c7d$export$766c876d58dec02e)(this, {
             callback: (focused)=>{
@@ -7516,12 +6977,13 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
         });
         new (0, $2795e4e0258f7c7d$export$1351ab2eef382c23)(this, {
             isPressedKey: (key)=>key === " ",
-            minPressedDuration: 225,
+            minPressedDuration: 150,
             callback: (pressed)=>{
                 if (!this.disabled && !this.disabledInteractive) {
                     if (pressed) {
                         (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_updateButtonShape).call(this);
-                        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange).call(this, true);
+                        if ((0, $2795e4e0258f7c7d$export$ff7706047246b98b)()) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange).call(this, true);
+                        else requestAnimationFrame(()=>(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange).call(this, true));
                     } else (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange).call(this, false);
                 }
             }
@@ -7530,36 +6992,23 @@ var $d2bb940843202fcb$var$_M3eButtonElement_instances, $d2bb940843202fcb$var$_M3
 };
 $d2bb940843202fcb$var$_M3eButtonElement_clickHandler = new WeakMap();
 $d2bb940843202fcb$var$_M3eButtonElement_instances = new WeakSet();
-$d2bb940843202fcb$var$_M3eButtonElement_applyVariant = function _M3eButtonElement_applyVariant() {
-    if (!$d2bb940843202fcb$export$75bf653326ddf5a4(this.variant)) this.variant = "text";
-    (0, $2795e4e0258f7c7d$export$14685f959036e909)(this, this.variant, "elevated", "filled", "outlined", "text", "tonal");
-};
-$d2bb940843202fcb$var$_M3eButtonElement_applyShape = function _M3eButtonElement_applyShape() {
-    if (!$d2bb940843202fcb$export$7e58ccbe306fbc6f(this.shape)) this.shape = "rounded";
-    (0, $2795e4e0258f7c7d$export$14685f959036e909)(this, this.shape, "rounded", "square");
-};
-$d2bb940843202fcb$var$_M3eButtonElement_applySize = function _M3eButtonElement_applySize() {
-    if (!$d2bb940843202fcb$export$d117a176c0cc6cb4(this.size)) this.size = "small";
-    (0, $2795e4e0258f7c7d$export$14685f959036e909)(this, this.size, "extra-large", "extra-small", "large", "medium", "small");
-};
 $d2bb940843202fcb$var$_M3eButtonElement_handleClick = function _M3eButtonElement_handleClick(e) {
     if (this.disabled || this.disabledInteractive) {
         e.preventDefault();
         e.stopImmediatePropagation();
     }
     if (this.toggle && !e.defaultPrevented) {
-        if (this.dispatchEvent(new Event("beforeinput", {
+        this.selected = !this.selected;
+        // Dispatch an input event and if not prevented, dispatch a change event.
+        // Otherwise, reset the selected state.
+        if (this.dispatchEvent(new Event("input", {
             bubbles: true,
+            composed: true,
             cancelable: true
-        }))) {
-            this.selected = !this.selected;
-            this.dispatchEvent(new Event("input", {
-                bubbles: true
-            }));
-            this.dispatchEvent(new Event("change", {
-                bubbles: true
-            }));
-        }
+        }))) this.dispatchEvent(new Event("change", {
+            bubbles: true
+        }));
+        else this.selected = !this.selected;
     }
 };
 $d2bb940843202fcb$var$_M3eButtonElement_handleSelectedIconSlotChange = function _M3eButtonElement_handleSelectedIconSlotChange(e) {
@@ -7576,59 +7025,28 @@ $d2bb940843202fcb$var$_M3eButtonElement_updateButtonShape = function _M3eButtonE
     }
 };
 $d2bb940843202fcb$var$_M3eButtonElement_handlePressedChange = function _M3eButtonElement_handlePressedChange(pressed) {
-    const clientWidth = this.getBoundingClientRect().width;
+    (0, $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b)(this, "-pressed", pressed);
+    (0, $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b)(this, "-resting", !pressed);
     const group = this.closest("m3e-button-group");
-    if (group && group.variant === "standard") {
+    if (group) {
+        const clientWidth = this.getBoundingClientRect().width;
         const buttons = [
             ...group.querySelectorAll("m3e-button,m3e-icon-button")
         ];
-        for (const button of buttons){
-            clearTimeout(button._adjacentPressedTimeout);
-            button._adjacentPressedTimeout = -1;
-        }
         const index = buttons.indexOf(this);
-        if (pressed) {
-            const multiplier = parseFloat(getComputedStyle(this).getPropertyValue("--m3e-standard-button-group-width-multiplier") || "0.15");
-            let adjacentShrink = clientWidth * multiplier;
-            if (index > 0 && index < buttons.length - 1) adjacentShrink /= 2;
-            for(let i = 0; i < buttons.length; i++){
-                if (i == index - 1 || i == index + 1) {
-                    (0, $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8)(buttons[i], "--no-resize");
-                    buttons[i].style.setProperty("--_adjacent-shrink", `${adjacentShrink}px`);
-                    (0, $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8)(buttons[i], "--adjacent-pressed");
-                } else if (i == index) {
-                    (0, $2795e4e0258f7c7d$export$ddd0a0ac12dd84d8)(buttons[i], "--no-resize");
-                    buttons[i].style.removeProperty("--_adjacent-shrink");
-                    (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(buttons[i], "--adjacent-pressed");
-                } else {
-                    (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(buttons[i], "--no-resize");
-                    buttons[i].style.removeProperty("--_adjacent-shrink");
-                    (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(buttons[i], "--adjacent-pressed");
-                }
+        for(let i = 0; i < buttons.length; i++){
+            const button = buttons[i];
+            if (i === index - 1) {
+                button.style.setProperty("--_adjacent-button-width", `${clientWidth}px`);
+                (0, $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b)(button, "-adjacent-pressed", pressed);
+            } else if (i === index + 1) {
+                button.style.setProperty("--_adjacent-button-width", `${clientWidth}px`);
+                (0, $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b)(button, "-adjacent-pressed", pressed);
+            } else {
+                button.style.removeProperty("--_adjacent-button-width");
+                (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(button, "-adjacent-pressed");
             }
-        } else {
-            for(let i = 0; i < buttons.length; i++)if (i == index - 1 || i == index + 1) buttons[i].style.setProperty("--_adjacent-shrink", "0px");
-            if (!(0, $2795e4e0258f7c7d$export$ff7706047246b98b)()) this.addEventListener("transitionend", (e)=>{
-                if (e.propertyName === "width") this._adjacentPressedTimeout = setTimeout(()=>{
-                    // Pressed timeout is tested to ensure this runs only when the button
-                    // is no longer pressed. This handles changes to pressed state in
-                    // quick succession.
-                    if (this._adjacentPressedTimeout > -1) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_cleanupAdjacentPressed).call(this, buttons);
-                }, 600);
-            }, {
-                once: true
-            });
-            else (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $d2bb940843202fcb$var$_M3eButtonElement_instances, "m", $d2bb940843202fcb$var$_M3eButtonElement_cleanupAdjacentPressed).call(this, buttons);
         }
-    }
-    (0, $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b)(this, "--pressed", pressed);
-    (0, $2795e4e0258f7c7d$export$a6b7fbc1acf03e5b)(this, "--resting", !pressed);
-};
-$d2bb940843202fcb$var$_M3eButtonElement_cleanupAdjacentPressed = function _M3eButtonElement_cleanupAdjacentPressed(buttons) {
-    for (const button of buttons){
-        (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(button, "--adjacent-pressed");
-        (0, $2795e4e0258f7c7d$export$eda34dc61103d62e)(button, "--no-resize");
-        button.style.removeProperty("--_adjacent-shrink");
     }
 };
 /** The styles of the element. */ $d2bb940843202fcb$export$df1260532f1fcc98.styles = [
@@ -7653,20 +7071,17 @@ $d2bb940843202fcb$var$_M3eButtonElement_cleanupAdjacentPressed = function _M3eBu
 ], $d2bb940843202fcb$export$df1260532f1fcc98.prototype, "_ripple", void 0);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        reflect: true,
-        useDefault: true
+        reflect: true
     })
 ], $d2bb940843202fcb$export$df1260532f1fcc98.prototype, "variant", void 0);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        reflect: true,
-        useDefault: true
+        reflect: true
     })
 ], $d2bb940843202fcb$export$df1260532f1fcc98.prototype, "shape", void 0);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
-        reflect: true,
-        useDefault: true
+        reflect: true
     })
 ], $d2bb940843202fcb$export$df1260532f1fcc98.prototype, "size", void 0);
 (0, $ee430606400354b3$export$29e00dfd3077644b)([
@@ -7687,6 +7102,240 @@ $d2bb940843202fcb$var$_M3eButtonElement_cleanupAdjacentPressed = function _M3eBu
 $d2bb940843202fcb$export$df1260532f1fcc98 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
     (0, $2795e4e0258f7c7d$export$da64fc29f17f9d0e)("m3e-button")
 ], $d2bb940843202fcb$export$df1260532f1fcc98);
+
+
+/**
+ * @license MIT
+ * Copyright (c) 2025–2026 matraic
+ * See LICENSE file in the project root for full license text.
+ */ 
+
+
+
+let $986e1f1d9cf2435b$var$_ = (t)=>t, $986e1f1d9cf2435b$var$t, $986e1f1d9cf2435b$var$t1, $986e1f1d9cf2435b$var$t2, $986e1f1d9cf2435b$var$t3;
+var $986e1f1d9cf2435b$var$_a, $986e1f1d9cf2435b$var$_IconRegistry_icons, $986e1f1d9cf2435b$var$_IconRegistry_observers, $986e1f1d9cf2435b$var$_IconRegistry_createKey, $986e1f1d9cf2435b$var$_IconRegistry_validateSvgIconInfo;
+/** @private */ const $986e1f1d9cf2435b$var$PATH_DATA_PATTERN = /^[MmLlHhVvCcSsQqTtAaZz0-9.,\s-]+$/;
+/** @private */ const $986e1f1d9cf2435b$var$VIEW_BOX_PATTERN = /^-?\d+(\.\d+)?\s+-?\d+(\.\d+)?\s+-?\d+(\.\d+)?\s+-?\d+(\.\d+)?$/;
+/**
+ * Service to register and display icons used by the `m3e-icon` component.
+ * @internal
+ */ class $986e1f1d9cf2435b$var$IconRegistry {
+    /**
+   * Adds an icon to the registry for the given variant and weight.
+   * @param {string} name The name of the icon.
+   * @param {IconVariant} variant The variant of the icon.
+   * @param {SvgIconFillSet} fillSet The SVG data for both fill states (outlined and filled) of the icon.
+   */ static addIcon(name, variant, fillSet) {
+        const trustOutlinedViewBox = typeof fillSet.outlined === "string";
+        const trustFilledViewBox = typeof fillSet.filled === "string";
+        if (typeof fillSet.outlined === "string") fillSet.outlined = {
+            viewBox: "0 -960 960 960",
+            path: fillSet.outlined
+        };
+        if (typeof fillSet.filled === "string") fillSet.filled = {
+            viewBox: "0 -960 960 960",
+            path: fillSet.filled
+        };
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "m", $986e1f1d9cf2435b$var$_IconRegistry_validateSvgIconInfo).call(this, name, variant, fillSet.outlined, trustOutlinedViewBox);
+        (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "m", $986e1f1d9cf2435b$var$_IconRegistry_validateSvgIconInfo).call(this, name, variant, fillSet.filled, trustFilledViewBox);
+        if (window !== undefined) {
+            var __classPrivateFieldGet_get;
+            const key = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "m", $986e1f1d9cf2435b$var$_IconRegistry_createKey).call(this, name, variant);
+            (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_icons).set(key, {
+                outlined: (0, $5e4f263f2dad39fc$export$7ed1367e7fa1ad68)($986e1f1d9cf2435b$var$t || ($986e1f1d9cf2435b$var$t = $986e1f1d9cf2435b$var$_`<svg viewBox="${0}"><path d="${0}"/></svg>`), fillSet.outlined.viewBox, fillSet.outlined.path),
+                filled: (0, $5e4f263f2dad39fc$export$7ed1367e7fa1ad68)($986e1f1d9cf2435b$var$t1 || ($986e1f1d9cf2435b$var$t1 = $986e1f1d9cf2435b$var$_`<svg viewBox="${0}"><path d="${0}"/></svg>`), fillSet.filled.viewBox, fillSet.filled.path)
+            });
+            (__classPrivateFieldGet_get = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_observers).get(key)) === null || __classPrivateFieldGet_get === void 0 ? void 0 : __classPrivateFieldGet_get.forEach((x)=>x());
+        }
+    }
+    /**
+   * Determines whether an icon is registered for the given variant.
+   * @param {string} name The name of the icon.
+   * @param {IconVariant} variant The variant of the icon.
+   * @returns {boolean} Whether `icon` is registered for the given `variant`.
+   */ static isIconRegistered(name, variant) {
+        return window !== undefined && (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_icons).has((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "m", $986e1f1d9cf2435b$var$_IconRegistry_createKey).call(this, name, variant));
+    }
+    /**
+   * Renders an icon from the registry.
+   * @param {string} name The name of the icon.
+   * @param {IconVariant} variant The variant of the icon.
+   * @param {boolean} filled Whether to render a filled variant of the icon.
+   * @returns {SVGTemplateResult | undefined} A `SVGTemplateResult` used to render the icon.
+   */ static renderIcon(name, variant, filled) {
+        const data = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_icons).get((0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "m", $986e1f1d9cf2435b$var$_IconRegistry_createKey).call(this, name, variant));
+        return filled ? data === null || data === void 0 ? void 0 : data.filled : data === null || data === void 0 ? void 0 : data.outlined;
+    }
+    /**
+   * Begins observing registration for the specified icon.
+   * @param {string} name The name of the icon to observe.
+   * @param {IconVariant} variant The variant of the icon to observe.
+   * @param {() => void} callback Callback invoked when the specified icon is registered for the given variant.
+   * @returns {() => void} Function used to stop observing.
+   */ static observe(name, variant, callback) {
+        var __classPrivateFieldGet_get;
+        if (window === undefined) return ()=>{};
+        const key = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "m", $986e1f1d9cf2435b$var$_IconRegistry_createKey).call(this, name, variant);
+        if (!(0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_observers).has(key)) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_observers).set(key, [
+            callback
+        ]);
+        else (__classPrivateFieldGet_get = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_observers).get(key)) === null || __classPrivateFieldGet_get === void 0 ? void 0 : __classPrivateFieldGet_get.push(callback);
+        return ()=>{
+            const callbacks = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_observers).get(key);
+            if (callbacks) {
+                const index = callbacks.indexOf(callback);
+                if (index >= 0) callbacks.splice(index, 1);
+                if (callbacks.length == 0) (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_a, "f", $986e1f1d9cf2435b$var$_IconRegistry_observers).delete(key);
+            }
+        };
+    }
+}
+$986e1f1d9cf2435b$var$_a = $986e1f1d9cf2435b$var$IconRegistry, $986e1f1d9cf2435b$var$_IconRegistry_createKey = function _IconRegistry_createKey(name, variant) {
+    return `${variant}-${name}`;
+}, $986e1f1d9cf2435b$var$_IconRegistry_validateSvgIconInfo = function _IconRegistry_validateSvgIconInfo(name, variant, info, trustViewBox = false) {
+    if (!trustViewBox && !$986e1f1d9cf2435b$var$VIEW_BOX_PATTERN.test(info.viewBox)) throw new Error(`Unable to register icon '${name}' for variant '${variant}'. Invalid viewbox data.`);
+    if (!$986e1f1d9cf2435b$var$PATH_DATA_PATTERN.test(info.path)) throw new Error(`Unable to register icon '${name}' for variant '${variant}'. Invalid path data.`);
+};
+/** @private */ $986e1f1d9cf2435b$var$_IconRegistry_icons = {
+    value: new Map()
+};
+/** @private */ $986e1f1d9cf2435b$var$_IconRegistry_observers = {
+    value: new Map()
+};
+var $986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve;
+/**
+ * A small symbol used to easily identify an action or category.
+ *
+ * @description
+ * The `m3e-icon` component makes it easier to use Material Symbols in your application. Material Symbols are Google's newest icons supporting
+ * a range of design variants. For more information, see:
+ * - {@link https://developers.google.com/fonts/docs/material_symbols|Material Symbol Guide}
+ * - {@link https://fonts.google.com/icons|Material Symbol Library}
+ *
+ * The Material Symbols font is the easiest way to incorporate Material Symbols into your application. Using the
+ * {@link https://developers.google.com/fonts/docs/css2#forming_api_urls|Fonts CSS API}, you can use variable fonts to optimize icon
+ * usage within your application. See {@link https://caniuse.com/variable-fonts|Can I Use's Variable Fonts} to determine whether
+ * your user's browser support variable fonts.
+ *
+ * @example
+ * The following example illustrates showing the `home` icon. The `name` attribute specifies the icon to present.
+ * ```html
+ * <m3e-icon name="home"></m3e-icon>
+ * ```
+ * @example
+ * The next example illustrates a link used to download a variable font for outlined icons with fill support.
+ * ```html
+ * <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0" rel="stylesheet"/>
+ * ```
+ *
+ * @tag m3e-icon
+ *
+ * @attr filled - Whether the icon is filled.
+ * @attr grade - The grade of the icon.
+ * @attr optical-size - A value from 20 to 48 indicating the optical size of the icon.
+ * @attr name - The name of the icon.
+ * @attr variant - The appearance variant of the icon.
+ * @attr weight - A value from 100 to 700 indicating the weight of the icon.
+ */ let $986e1f1d9cf2435b$export$521789ae1e669672 = class M3eIconElement extends (0, $2795e4e0258f7c7d$export$46919bad18fb2f76)((0, $08f2bff00ea64ee4$export$3f2f9f5909897157), "img") {
+    /** @inheritdoc */ connectedCallback() {
+        if (!this.hasAttribute("aria-label") && !this.hasAttribute("aria-labelledby") && !this.hasAttribute("aria-hidden")) this.ariaHidden = "true";
+        super.connectedCallback();
+    }
+    /** @inheritdoc */ disconnectedCallback() {
+        var __classPrivateFieldGet1;
+        super.disconnectedCallback();
+        (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this);
+    }
+    /** @inheritdoc */ willUpdate(_changedProperties) {
+        super.willUpdate(_changedProperties);
+        if (_changedProperties.has("name") && !$986e1f1d9cf2435b$var$IconRegistry.isIconRegistered(this.name, this.variant)) (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve, $986e1f1d9cf2435b$var$IconRegistry.observe(this.name, this.variant, ()=>{
+            var __classPrivateFieldGet1;
+            this.requestUpdate();
+            (__classPrivateFieldGet1 = (0, $ee430606400354b3$export$d5dcaf168c640c35)(this, $986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve, "f")) === null || __classPrivateFieldGet1 === void 0 ? void 0 : __classPrivateFieldGet1.call(this);
+            (0, $ee430606400354b3$export$d40a35129aaff81f)(this, $986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve, undefined, "f");
+        }), "f");
+    }
+    /** @inheritdoc */ updated(_changedProperties) {
+        var _this__icon, _this__icon1, _this__icon2, _this__icon3;
+        super.updated(_changedProperties);
+        if (_changedProperties.has("filled")) (_this__icon = this._icon) === null || _this__icon === void 0 ? void 0 : _this__icon.style.setProperty("--_icon-fill", this.filled ? "1" : "0");
+        if (_changedProperties.has("grade")) (_this__icon1 = this._icon) === null || _this__icon1 === void 0 ? void 0 : _this__icon1.style.setProperty("--_icon-grade", this.grade === "low" ? "-25" : this.grade === "high" ? "200" : "0");
+        if (_changedProperties.has("weight")) (_this__icon2 = this._icon) === null || _this__icon2 === void 0 ? void 0 : _this__icon2.style.setProperty("--_icon-weight", `${this.weight}`);
+        if (_changedProperties.has("opticalSize")) (_this__icon3 = this._icon) === null || _this__icon3 === void 0 ? void 0 : _this__icon3.style.setProperty("--_icon-optical-size", `${this.opticalSize}`);
+    }
+    /** @inheritdoc */ render() {
+        return $986e1f1d9cf2435b$var$IconRegistry.isIconRegistered(this.name, this.variant) ? $986e1f1d9cf2435b$var$IconRegistry.renderIcon(this.name, this.variant, this.filled) : (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($986e1f1d9cf2435b$var$t2 || ($986e1f1d9cf2435b$var$t2 = $986e1f1d9cf2435b$var$_`<div class="icon" aria-hidden="true">${0}</div>`), this.name);
+    }
+    constructor(){
+        super(...arguments);
+        /** @private */ $986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve.set(this, void 0);
+        /** The name of the icon. */ this.name = "";
+        /**
+     * The appearance variant of the icon.
+     * @default "outlined"
+     */ this.variant = "outlined";
+        /**
+     * Whether the icon is filled.
+     * @default false
+     */ this.filled = false;
+        /**
+     * The grade of the icon.
+     * @default "medium"
+     */ this.grade = "medium";
+        /**
+     * A value from 100 to 700 indicating the weight of the icon.
+     * @default 400
+     */ this.weight = 400;
+        /**
+     * A value from 20 to 48 indicating the optical size of the icon.
+     * @default 24
+     */ this.opticalSize = 24;
+    }
+};
+$986e1f1d9cf2435b$var$_M3eIconElement_iconRegistryUnobserve = new WeakMap();
+/** The styles of the element. */ $986e1f1d9cf2435b$export$521789ae1e669672.styles = (0, $c60305268e0a629a$export$dbf350e5966cf602)($986e1f1d9cf2435b$var$t3 || ($986e1f1d9cf2435b$var$t3 = $986e1f1d9cf2435b$var$_`:host { display: inline-block; user-select: none; font-size: var(--m3e-icon-size, 1.5rem); width: 1em; height: 1em; vertical-align: middle; overflow: hidden; } .icon { font-weight: normal; font-style: normal; line-height: 1; letter-spacing: normal; text-transform: none; white-space: nowrap; word-wrap: normal; direction: ltr; font-feature-settings: "liga"; -webkit-font-smoothing: antialiased; width: inherit; height: inherit; vertical-align: inherit; font-variation-settings: "FILL" var(--_icon-fill, 0), "wght" var(--_icon-weight, 400), "GRAD" var(--_icon-grade, 0), "opsz" var(--_icon-optical-size, 24); } :host([variant="outlined"]) .icon { font-family: "Material Symbols Outlined"; } :host([variant="rounded"]) .icon { font-family: "Material Symbols Rounded"; } :host([variant="sharp"]) .icon { font-family: "Material Symbols Sharp"; } svg { font-size: inherit; width: 1em; height: 1em; }`));
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $f34c39adfc319163$export$2fa187e846a241c4)(".icon")
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "_icon", void 0);
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)()
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "name", void 0);
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
+        reflect: true
+    })
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "variant", void 0);
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
+        type: Boolean,
+        reflect: true
+    })
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "filled", void 0);
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)()
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "grade", void 0);
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
+        type: Number
+    })
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "weight", void 0);
+(0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $e48c8bdf0d6f523c$export$d541bacb2bda4494)({
+        attribute: "optical-size",
+        type: Number
+    })
+], $986e1f1d9cf2435b$export$521789ae1e669672.prototype, "opticalSize", void 0);
+$986e1f1d9cf2435b$export$521789ae1e669672 = (0, $ee430606400354b3$export$29e00dfd3077644b)([
+    (0, $2795e4e0258f7c7d$export$da64fc29f17f9d0e)("m3e-icon")
+], $986e1f1d9cf2435b$export$521789ae1e669672);
+/**
+ * Registers an SVG icon to the internal icon registry used by `m3e-icon`.
+ * @param {string} name The name of the icon.
+ * @param {IconVariant} variant The variant of the icon.
+ * @param data The outlined and filled SVG information of the icon.
+ */ function $986e1f1d9cf2435b$export$b7ff5f03e6b8b5e0(name, variant, data) {
+    $986e1f1d9cf2435b$var$IconRegistry.addIcon(name, variant, data);
+}
 
 
 let $7515c80633f2d174$var$_ = (t)=>t, $7515c80633f2d174$var$t, $7515c80633f2d174$var$t1, $7515c80633f2d174$var$t2, $7515c80633f2d174$var$t3, $7515c80633f2d174$var$t4;
@@ -7843,6 +7492,8 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
             if (lang) spa.searchParams.set("lang", lang);
             // Transmission du flag d'onboarding
             if (this.showOnboarding) spa.searchParams.set("showOnboarding", "true");
+            // Transmission du flag de renommage de fichier
+            if (this.renameFile) spa.searchParams.set("renameFile", "true");
             this._spaWindow.location.href = spa.toString();
             this._status = "idle";
         } catch (e) {
@@ -7863,7 +7514,7 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
         if (e.source !== this._spaWindow) return;
         const expectedOrigin = new URL(this.spaUrl).origin;
         if (e.origin !== expectedOrigin) return;
-        const { type: type, callbackId: callbackId, documentId: documentId } = e.data || {};
+        const { type: type, callbackId: callbackId, documentId: documentId, fileName: fileName } = e.data || {};
         if (callbackId !== this._callbackId) return;
         if (type === "televerse-ready") {
             // Cible explicite plutôt que `'*'` : le popup garde sa barre d'URL,
@@ -7883,7 +7534,8 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
                 bubbles: true,
                 composed: true,
                 detail: {
-                    documentId: documentId
+                    documentId: documentId,
+                    fileName: fileName || "document.pdf"
                 }
             }));
         }
@@ -7900,7 +7552,7 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
         if (this._status === "blocked") return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($7515c80633f2d174$var$t1 || ($7515c80633f2d174$var$t1 = $7515c80633f2d174$var$_`
                 <div class="message">
                     <p>Le navigateur a bloqué la fenêtre de téléversement. Autorisez les fenêtres pop-up pour ce site, puis réessayez.</p>
-                    <m3e-button variant="filled-tonal" @click=${0}>
+                    <m3e-button variant="tonal" @click=${0}>
                         Réessayer
                     </m3e-button>
                 </div>
@@ -7908,17 +7560,20 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
         if (this._status === "error") return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($7515c80633f2d174$var$t2 || ($7515c80633f2d174$var$t2 = $7515c80633f2d174$var$_`
                 <div class="message">
                     <p>${0}</p>
-                    <m3e-button variant="filled-tonal" @click=${0}>
+                    <m3e-button variant="tonal" @click=${0}>
                         Réessayer
                     </m3e-button>
                 </div>
             `), this._errorMessage, this._retry);
         return (0, $5e4f263f2dad39fc$export$c0bb0b647f701bb5)($7515c80633f2d174$var$t3 || ($7515c80633f2d174$var$t3 = $7515c80633f2d174$var$_`
             <m3e-button
-                variant="filled-tonal"
+                variant="outlined"
                 @click=${0}
                 ?disabled=${0}
-            >${0}</m3e-button>
+            >
+                <m3e-icon slot="icon" name="upload"></m3e-icon>
+                ${0}
+            </m3e-button>
         `), this._openSpa, !this.spaUrl || this._status === "creating", this.label);
     }
     constructor(){
@@ -7927,6 +7582,7 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
         this.apiUrl = "";
         this.label = "Ajouter un document";
         this.showOnboarding = false;
+        this.renameFile = false;
         this._status = "idle";
         this._errorMessage = "";
         /** @type {Window|null} */ this._spaWindow = null;
@@ -7954,6 +7610,10 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
         type: Boolean,
         attribute: "show-onboarding"
     },
+    /** Activer le renommage du fichier fusionné dans la SPA de téléversement. */ renameFile: {
+        type: Boolean,
+        attribute: "rename-file"
+    },
     /** État du flux de création : idle | creating | busy | blocked | error. */ _status: {
         state: true
     },
@@ -7969,6 +7629,21 @@ class $7515c80633f2d174$export$cff1808d08d476ff extends (0, $08f2bff00ea64ee4$ex
                devient pas rectangulaire au clic (cf. theme.css). */
             --m3e-button-shape-pressed-morph: var(--md-sys-shape-corner-full, 9999px);
             --m3e-icon-button-shape-pressed-morph: var(--md-sys-shape-corner-full, 9999px);
+
+            /* M3 classique (non-expressive) : texte, icône et ripple en primary pour le bouton outlined */
+            --m3e-outlined-button-label-text-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-icon-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-outline-color: var(--md-sys-color-outline);
+            --m3e-outlined-button-hover-label-text-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-hover-icon-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-hover-state-layer-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-focus-label-text-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-focus-icon-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-focus-outline-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-focus-state-layer-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-pressed-label-text-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-pressed-icon-color: var(--md-sys-color-primary);
+            --m3e-outlined-button-pressed-state-layer-color: var(--md-sys-color-primary);
         }
         .message {
             display: flex;

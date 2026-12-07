@@ -1,8 +1,9 @@
 import axios from 'axios';
 import useUploadStore from '../store/uploadStore';
+import { getApiBaseUrl } from '../utils/config';
 
 const api = axios.create({
-    baseURL: process.env.API_BASE_URL || '/api',
+    baseURL: getApiBaseUrl(),
     timeout: 30_000,
 });
 

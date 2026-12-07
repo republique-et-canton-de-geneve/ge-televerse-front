@@ -160,6 +160,16 @@
     "startNew": "Neue Sitzung starten",
     "createFailed": "Sitzung kann nicht erstellt werden"
   },
+  "renameDialog": {
+    "title": "Bitte benennen Sie dieses Dokument",
+    "description": "Überprüfen Sie den Namen Ihres Dokuments und ändern Sie ihn bei Bedarf: Ein präziser Name erleichtert die Identifizierung und Bearbeitung",
+    "inputLabel": "Dokumentname",
+    "skip": "Überspringen",
+    "confirm": "Bestätigen",
+    "errorInvalidChars": "Nicht erlaubte Zeichen: . / \\ : * ? \" ' < > |",
+    "errorInvalidName": "Bitte geben Sie einen gültigen Dateinamen ein.",
+    "errorTooLong": "Der Dateiname darf 100 Zeichen nicht überschreiten."
+  },
   "sessionExpiry": {
     "title": "Ihre Sitzung läuft bald ab",
     "question": "Möchten Sie auf dieser Seite bleiben?",

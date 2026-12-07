@@ -10,6 +10,7 @@ const attachmentStatus = document.getElementById('attachment-status');
 const attachmentStatusLabel = document.getElementById('attachment-status-label');
 const successPane = document.getElementById('success');
 const successName = document.getElementById('success-name');
+const successFileName = document.getElementById('success-file-name');
 const successDocId = document.getElementById('success-doc-id');
 const restartBtn = document.getElementById('restart-btn');
 
@@ -44,11 +45,19 @@ customElements.whenDefined('ge-televerse').then(() => {
 });
 
 let documentId = null;
+let fileName = null;
+
+window.addEventListener('message', (e) => {
+    if (e.origin === window.location.origin && e.data?.type === 'televerse-complete' && e.data?.fileName) {
+        fileName = e.data.fileName;
+    }
+}, { capture: true });
 
 televerse.addEventListener('televerse-complete', (e) => {
     documentId = e.detail.documentId;
+    fileName = e.detail.fileName || fileName || 'document.pdf';
     attachmentStatus.hidden = false;
-    attachmentStatusLabel.textContent = `Document reçu — réf. ${documentId}`;
+    attachmentStatusLabel.textContent = `Document reçu : ${fileName} (réf. ${documentId})`;
 });
 
 form.addEventListener('submit', (e) => {
@@ -68,6 +77,7 @@ form.addEventListener('submit', (e) => {
     form.hidden = true;
     successPane.hidden = false;
     successName.textContent = `${firstName} ${lastName}`.trim();
+    if (successFileName) successFileName.textContent = fileName || 'document.pdf';
     successDocId.textContent = documentId;
 });
 
@@ -80,6 +90,7 @@ submitBtn.addEventListener('click', () => {
 restartBtn.addEventListener('click', () => {
     form.reset();
     documentId = null;
+    fileName = null;
     attachmentStatus.hidden = true;
     attachmentStatusLabel.textContent = '';
     successPane.hidden = true;
