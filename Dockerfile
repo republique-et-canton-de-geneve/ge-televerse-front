@@ -33,7 +33,7 @@ COPY --chmod=755 ./docker/40-generate-config.sh /docker-entrypoint.d/40-generate
 
 # Sortie de `yarn build`. Elle contient les deux entrées : l'application à la
 # racine et la page de démonstration sous demo/.
-COPY ./build/ /usr/share/nginx/html/
+COPY --chown=101:101 ./build/ /usr/share/nginx/html/
 
 EXPOSE 8080 8443
 
